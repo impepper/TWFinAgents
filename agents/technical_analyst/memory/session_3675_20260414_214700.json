@@ -1,0 +1,18 @@
+{
+  "symbol": "3675",
+  "trend": "中期高檔箱型整理",
+  "indicators": {
+    "close": 194.5,
+    "ma5": 195.6,
+    "ma20": 197.37,
+    "ma60": 171.9,
+    "rsi": 48.55,
+    "macd": 3.5,
+    "macd_histogram": -1.56
+  },
+  "support_resistance": {
+    "box_top": 224.0,
+    "box_bottom": 177.0
+  },
+  "analysis": "股價跌破五日與十日均線，目前在月線附近盤整。MACD 柱狀體出現負值擴大，顯示短線整理壓力仍大。RSI 近 50 中值，無明顯趨勢方向，短期以震盪盤整為主。"
+}

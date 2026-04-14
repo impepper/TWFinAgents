@@ -118,6 +118,7 @@ hard_constraints:
 | 漲跌幅合規 | ✅/❌ | 委託 X元，漲停 X，跌停 X |
 | 集中度上限 | ✅/❌ | 預計佔組合 X%（上限 20%） |
 | T+2 交割 | ✅/❌ | 加計負債後剩 X元 |
+| 策略合理性 | ✅/❌ | 進場價位符合 Box/Wave 策略建議位階 |
 
 ### 風控調整（若有）
 - 原始: {數量} 張 @ {價格}
@@ -163,7 +164,7 @@ hard_constraints:
 
 ```
 memory_write(
-  key="{SID}_risk_decision_{YYYYMMDD}_{HHMMSS}",
+  key="memory/session_{SID}_{YYYYMMDD}_{HHMMSS}.json",
   content=<審核報告>,
   tags=["risk", "decision", "{SID}", "approved/rejected"]
 )

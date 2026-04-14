@@ -1,0 +1,22 @@
+{
+  "symbol": "3675",
+  "trend": "長多短空 (整理中)",
+  "indicators": {
+    "close": 194.5,
+    "ma5": 195.6,
+    "ma20": 197.3,
+    "ma60": 171.9,
+    "rsi": 48.55,
+    "macd": 3.49,
+    "macd_histogram": -1.56,
+    "wave_stage": "上升趨勢"
+  },
+  "support_resistance": {
+    "box_top": 224.0,
+    "box_bottom": 177.0,
+    "pullback_support": 178.8,
+    "take_profit_target": 294.5,
+    "stop_loss": 173.5
+  },
+  "analysis": "目前股價跌破 MA5 與 MA20，MACD 柱狀圖為負，RSI 48.5 呈現中性偏弱。但整體長天期波浪仍處於上升趨勢，季線 (171.9) 與箱底 (177.0) 提供強力下檔支撐。"
+}

@@ -56,8 +56,14 @@ Step 2: 讀取投資組合狀態
   memory_read("portfolio_state")
   → effective_cash, current_positions, t2_locked_amount
 
-Step 3: 計算建議分配比例
+Step 3: 計算建議分配比例與進場點
   net_sentiment = bullish_score - bearish_score  (0 ~ 10 各)
+  
+  # 整合 Box/Wave 理論之建議位階
+  target_entry = technical.breakout_chase if net_sentiment > 6 else technical.pullback_support
+  stop_loss = technical.stop_loss
+  take_profit = technical.take_profit
+
   if net_sentiment > 4:  BUY，配置 = min(net_sentiment * 2%, 資產集中度上限)
   if net_sentiment < -2: SELL，部分或全部減碼
   else: HOLD

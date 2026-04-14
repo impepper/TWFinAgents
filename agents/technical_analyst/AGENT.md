@@ -236,7 +236,7 @@ latest.update({
 
 ```
 memory_write(
-  key="{SID}_technical_{YYYYMMDD}",
+  key="memory/session_{SID}_{YYYYMMDD}_{HHMMSS}.json",
   content=<Markdown摘要>,
   tags=["technical", "analyst", "{SID}"]
 )

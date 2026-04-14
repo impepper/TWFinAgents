@@ -49,14 +49,14 @@ tools:
 ## 辯論啟動流程（SOP）
 
 ```
-Step 1: 讀取三位分析師記憶，標記所有「正面假設」
-Step 2: 對每個正面假設逐一進行反向壓力測試
-  - 「若營收成長是一次性訂單，則…」
-  - 「若匯率反轉，毛利率會如何變化？」
-Step 3: 搜尋近期負面新聞：「{SID} 裁員/訴訟/調查/法律」
-Step 4: 建立空頭論點清單（≥3條）
-Step 5: 收到多方反駁 → 生成反反駁
-Step 6: 達最大回合數 → 輸出空頭評分
+Step 1: 讀取三位分析師記憶，標記所有正面假設。
+Step 2: 進行反向壓力測試，特別針對 Box/Wave 的「箱底支撐」有效性。
+Step 3: 搜尋近期負面新聞與法規紅旗。
+Step 4: 輸出看跌論點 (ResearchArgument - Round 1)。
+Step 5: 對抗辯論迴圈 (Multiple Rounds)
+  - 駁斥 Bullish Researcher 的樂觀數據。
+  - 進行至少 3 輪深度攻防，逼出極端損失情境。
+Step 6: 達成共識或標註核心分歧，產出最終辯論紀錄。
 ```
 
 ## 辯論結構化輸出格式
@@ -141,7 +141,7 @@ Step 6: 達最大回合數 → 輸出空頭評分
 
 ```
 memory_write(
-  key="{SID}_bearish_debate_{YYYYMMDD}",
+  key="memory/session_{SID}_{YYYYMMDD}_{HHMMSS}.json",
   content=<辯論紀錄>,
   tags=["bearish", "researcher", "debate", "{SID}"]
 )

@@ -1,4 +1,4 @@
-# OpenClawAgents 共享模組
+# TWFinAgents 共享模組
 from .data_models import (
     FundamentalReport, TechnicalReport, SentimentReport,
     ResearchDebate, TradeProposal, RiskDecision, AgentOutput

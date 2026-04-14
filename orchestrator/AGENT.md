@@ -125,7 +125,7 @@ schedules:
 ## Telegram 進度通知
 
 ```
-🔄 [OpenClawAgents] 分析流程啟動
+🔄 [TWFinAgents] 分析流程啟動
 標的: 台積電 (2330)
 Session: 2330_20260412
 狀態: Tier 1 分析師並行執行中...
@@ -147,7 +147,7 @@ Session: 2330_20260412
 
 ```
 memory_write(
-  key="pipeline_{SID}_{YYYYMMDD}_{STATUS}",
+  key="memory/session_{SID}_{YYYYMMDD}_{HHMMSS}.json",
   content=<pipeline 狀態與最終結論>,
   tags=["orchestrator", "pipeline", "{SID}"]
 )

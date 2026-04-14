@@ -1,4 +1,4 @@
-# OpenClawAgents — 台股多智能體量化交易分析系統
+# TWFinAgents — 台股多智能體量化交易分析系統
 
 [![OpenClaw](https://img.shields.io/badge/框架-OpenClaw-blue)]()
 [![Python](https://img.shields.io/badge/語言-Python_3.11+-green)]()
@@ -77,7 +77,7 @@ OpenClaw 中每個 Agent 都是一個**物理隔離的獨立虛拟工作者**，
 **本倉庫中對應的來源文件**（部署時複製至上述目錄）：
 
 ```
-c:\My\OpenclawAgents\
+c:\My\TWFinAgents\
 └── agents\fundamental_analyst\
     ├── SOUL.md    → workspace-fundamental-analyst/SOUL.md
     └── AGENT.md   → workspace-fundamental-analyst/AGENTS.md
@@ -127,7 +127,7 @@ c:\My\OpenclawAgents\
 ### 2.2 本倉庫完整檔案結構
 
 ```
-c:\My\OpenclawAgents\
+c:\My\TWFinAgents\
 ├── README.md                        # ← 本文件
 ├── DECISION_FLOW.md                 # 完整 Mermaid 流程圖 + 時間軸
 │
@@ -268,7 +268,7 @@ pip install twstock yfinance pandas numpy fastapi uvicorn httpx
 MCP Server 是所有 Agent 存取台股數據的**統一入口**，內建 Token Bucket 限流保護，防止觸發 TWSE 反爬蟲機制。
 
 ```bash
-cd c:\My\OpenclawAgents\mcp_server
+cd c:\My\TWFinAgents\mcp_server
 # 若有安裝 Redis，MCP Server 會自動偵測並調用
 python twstock_mcp_server.py --use-redis
 ```
@@ -331,8 +331,8 @@ openclaw agent create fundamental-analyst
 # 這會在 ~/.openclaw/workspace-fundamental-analyst/ 建立空工作區
 
 # 複製 SOUL.md 與 AGENTS.md（對應本倉庫的 AGENT.md）
-copy "c:\My\OpenclawAgents\agents\fundamental_analyst\SOUL.md"  "%USERPROFILE%\.openclaw\workspace-fundamental-analyst\SOUL.md"
-copy "c:\My\OpenclawAgents\agents\fundamental_analyst\AGENT.md" "%USERPROFILE%\.openclaw\workspace-fundamental-analyst\AGENTS.md"
+copy "c:\My\TWFinAgents\agents\fundamental_analyst\SOUL.md"  "%USERPROFILE%\.openclaw\workspace-fundamental-analyst\SOUL.md"
+copy "c:\My\TWFinAgents\agents\fundamental_analyst\AGENT.md" "%USERPROFILE%\.openclaw\workspace-fundamental-analyst\AGENTS.md"
 ```
 
 **所有 Agent 的建立腳本（Windows PowerShell）**：
@@ -349,7 +349,7 @@ $agents = @(
   @{ id="risk-manager";           src="agents\risk_manager" }
 )
 
-$base    = "c:\My\OpenclawAgents"
+$base    = "c:\My\TWFinAgents"
 $ocBase  = "$env:USERPROFILE\.openclaw"
 
 foreach ($a in $agents) {

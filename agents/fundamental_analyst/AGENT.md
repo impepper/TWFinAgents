@@ -50,6 +50,7 @@ tools:
 ## 分析流程（SOP）
 
 ```
+Step 0: 初步盡職調查 — 釐清該公司的「主要營業項目」與「護城河優勢」，作為評估基礎
 Step 1: 從 MCP twstock 取得過去一個月股價歷史
 Step 2: 搜尋「{SID} {公司名} 財報 EPS ROE 最新」獲取財務數據
 Step 3: 搜尋「{SID} 法說會 {年度} 展望」取得管理層前瞻指引
@@ -105,7 +106,7 @@ Step 6: 輸出 FundamentalReport JSON
 分析完成後，執行：
 ```
 memory_write(
-  key="{SID}_fundamental_{YYYYMMDD}",
+  key="memory/session_{SID}_{YYYYMMDD}_{HHMMSS}.json",
   content=<Markdown摘要>,
   tags=["fundamental", "analyst", "{SID}"]
 )

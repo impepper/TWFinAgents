@@ -1,0 +1,315 @@
+{
+  "fundamental": {
+    "sid": "2330.TW",
+    "company_name": "TSMC",
+    "analysis_date": "2026-04-14T22:40:49.174704",
+    "pe_ratio": null,
+    "pb_ratio": null,
+    "eps_ttm": 0.0,
+    "revenue_yoy_growth": 0.0,
+    "roe": 0.0,
+    "operating_margin": null,
+    "net_margin": null,
+    "intrinsic_value_estimate": 0.0,
+    "current_price": 2055.0,
+    "mispricing_pct": 0.0,
+    "stance": "HOLD",
+    "key_positives": [],
+    "key_risks": [],
+    "summary": "基本面評估：2330.TW 的 Graham 內在價值為 0.00。現價 2055.0，安全邊際為 0.0%。建議姿態為 HOLD。",
+    "confidence": 0.5,
+    "data_sources": [],
+    "raw_data": {}
+  },
+  "technical": {
+    "error": ""
+  },
+  "sentiment": {
+    "sid": "2330.TW",
+    "analysis_date": "2026-04-14T22:40:49.160704",
+    "overall_sentiment_score": 0.0,
+    "news_sentiment_score": 0.0,
+    "social_sentiment_score": 0.0,
+    "institutional_sentiment_score": 0.0,
+    "bullish_factors": [],
+    "bearish_factors": [],
+    "key_news_headlines": [
+      "台積電強勢上攻"
+    ],
+    "related_supply_chain": [],
+    "sox_impact": "",
+    "ai_theme_relevance": 0.0,
+    "stance": "HOLD",
+    "summary": "新聞情緒分析：共分析 1 則新聞，平均情緒分數 0.00。市場目前偏向 Stance.HOLD。",
+    "confidence": 0.5,
+    "data_sources": []
+  },
+  "debate": {
+    "sid": "2330.TW",
+    "debate_date": "2026-04-14T22:40:51.776325",
+    "bullish_arguments": [
+      {
+        "stance": "BULLISH",
+        "thesis": "基於基本面定價錯誤與技術面支撐，2330.TW 具備顯著的上行潛力。",
+        "key_evidence": [
+          "內在價值估計為 0.00，具有安全邊際",
+          "技術面波浪階段：穩定盤整",
+          "箱底支撐 0 展現強勁防禦性",
+          "新聞情緒正面 (0.00)"
+        ],
+        "risk_factors": [],
+        "confidence": 0.6,
+        "rebuttal_to": ""
+      },
+      {
+        "stance": "BULLISH",
+        "thesis": "針對空方提到的風險，我方認為數據顯示其已被過度反應，且箱底支撐依然穩固。",
+        "key_evidence": [
+          "內在價值估計為 0.00，具有安全邊際",
+          "技術面波浪階段：穩定盤整",
+          "箱底支撐 0 展現強勁防禦性",
+          "新聞情緒正面 (0.00)",
+          "反駁空方：即便對方提到 RSI 超買，但波浪位階顯示目前仍在主升段起始點。"
+        ],
+        "risk_factors": [],
+        "confidence": 0.7,
+        "rebuttal_to": ""
+      },
+      {
+        "stance": "BULLISH",
+        "thesis": "針對空方提到的風險，我方認為數據顯示其已被過度反應，且箱底支撐依然穩固。",
+        "key_evidence": [
+          "內在價值估計為 0.00，具有安全邊際",
+          "技術面波浪階段：穩定盤整",
+          "箱底支撐 0 展現強勁防禦性",
+          "新聞情緒正面 (0.00)",
+          "反駁空方：即便對方提到 RSI 超買，但波浪位階顯示目前仍在主升段起始點。"
+        ],
+        "risk_factors": [],
+        "confidence": 0.8,
+        "rebuttal_to": ""
+      }
+    ],
+    "bearish_arguments": [
+      {
+        "stance": "BEARISH",
+        "thesis": "考量到宏觀不確定性與技術面壓力，我方認為 2330.TW 當前風險大於機會。",
+        "key_evidence": [
+          "目前 P/E 估值偏高，若營收成長不如預期將面臨下殺",
+          "技術面警示：盤整未明",
+          "箱頂壓力位 0 尚未放量突破，存在回檔風險",
+          "地緣政治風險可能導致外資撤離"
+        ],
+        "risk_factors": [],
+        "confidence": 0.65,
+        "rebuttal_to": ""
+      },
+      {
+        "stance": "BEARISH",
+        "thesis": "多方所謂的「安全邊際」過於樂觀。我方認為應以更嚴苛的箱底 0 跌破作為轉折點。",
+        "key_evidence": [
+          "目前 P/E 估值偏高，若營收成長不如預期將面臨下殺",
+          "技術面警示：盤整未明",
+          "箱頂壓力位 0 尚未放量突破，存在回檔風險",
+          "地緣政治風險可能導致外資撤離",
+          "反駁多方：對方提到的成長故事缺乏現金流支撐，且 RSI 顯示目前仍有過熱嫌疑。"
+        ],
+        "risk_factors": [],
+        "confidence": 0.7,
+        "rebuttal_to": ""
+      },
+      {
+        "stance": "BEARISH",
+        "thesis": "多方所謂的「安全邊際」過於樂觀。我方認為應以更嚴苛的箱底 0 跌破作為轉折點。",
+        "key_evidence": [
+          "目前 P/E 估值偏高，若營收成長不如預期將面臨下殺",
+          "技術面警示：盤整未明",
+          "箱頂壓力位 0 尚未放量突破，存在回檔風險",
+          "地緣政治風險可能導致外資撤離",
+          "反駁多方：對方提到的成長故事缺乏現金流支撐，且 RSI 顯示目前仍有過熱嫌疑。"
+        ],
+        "risk_factors": [],
+        "confidence": 0.75,
+        "rebuttal_to": ""
+      }
+    ],
+    "debate_history": [
+      {
+        "round": 1,
+        "agent": "bullish",
+        "content": {
+          "stance": "BULLISH",
+          "thesis": "基於基本面定價錯誤與技術面支撐，2330.TW 具備顯著的上行潛力。",
+          "key_evidence": [
+            "內在價值估計為 0.00，具有安全邊際",
+            "技術面波浪階段：穩定盤整",
+            "箱底支撐 0 展現強勁防禦性",
+            "新聞情緒正面 (0.00)"
+          ],
+          "risk_factors": [],
+          "confidence": 0.6,
+          "rebuttal_to": ""
+        }
+      },
+      {
+        "round": 1,
+        "agent": "bearish",
+        "content": {
+          "stance": "BEARISH",
+          "thesis": "考量到宏觀不確定性與技術面壓力，我方認為 2330.TW 當前風險大於機會。",
+          "key_evidence": [
+            "目前 P/E 估值偏高，若營收成長不如預期將面臨下殺",
+            "技術面警示：盤整未明",
+            "箱頂壓力位 0 尚未放量突破，存在回檔風險",
+            "地緣政治風險可能導致外資撤離"
+          ],
+          "risk_factors": [],
+          "confidence": 0.65,
+          "rebuttal_to": ""
+        }
+      },
+      {
+        "round": 2,
+        "agent": "bullish",
+        "content": {
+          "stance": "BULLISH",
+          "thesis": "針對空方提到的風險，我方認為數據顯示其已被過度反應，且箱底支撐依然穩固。",
+          "key_evidence": [
+            "內在價值估計為 0.00，具有安全邊際",
+            "技術面波浪階段：穩定盤整",
+            "箱底支撐 0 展現強勁防禦性",
+            "新聞情緒正面 (0.00)",
+            "反駁空方：即便對方提到 RSI 超買，但波浪位階顯示目前仍在主升段起始點。"
+          ],
+          "risk_factors": [],
+          "confidence": 0.7,
+          "rebuttal_to": ""
+        }
+      },
+      {
+        "round": 2,
+        "agent": "bearish",
+        "content": {
+          "stance": "BEARISH",
+          "thesis": "多方所謂的「安全邊際」過於樂觀。我方認為應以更嚴苛的箱底 0 跌破作為轉折點。",
+          "key_evidence": [
+            "目前 P/E 估值偏高，若營收成長不如預期將面臨下殺",
+            "技術面警示：盤整未明",
+            "箱頂壓力位 0 尚未放量突破，存在回檔風險",
+            "地緣政治風險可能導致外資撤離",
+            "反駁多方：對方提到的成長故事缺乏現金流支撐，且 RSI 顯示目前仍有過熱嫌疑。"
+          ],
+          "risk_factors": [],
+          "confidence": 0.7,
+          "rebuttal_to": ""
+        }
+      },
+      {
+        "round": 3,
+        "agent": "bullish",
+        "content": {
+          "stance": "BULLISH",
+          "thesis": "針對空方提到的風險，我方認為數據顯示其已被過度反應，且箱底支撐依然穩固。",
+          "key_evidence": [
+            "內在價值估計為 0.00，具有安全邊際",
+            "技術面波浪階段：穩定盤整",
+            "箱底支撐 0 展現強勁防禦性",
+            "新聞情緒正面 (0.00)",
+            "反駁空方：即便對方提到 RSI 超買，但波浪位階顯示目前仍在主升段起始點。"
+          ],
+          "risk_factors": [],
+          "confidence": 0.8,
+          "rebuttal_to": ""
+        }
+      },
+      {
+        "round": 3,
+        "agent": "bearish",
+        "content": {
+          "stance": "BEARISH",
+          "thesis": "多方所謂的「安全邊際」過於樂觀。我方認為應以更嚴苛的箱底 0 跌破作為轉折點。",
+          "key_evidence": [
+            "目前 P/E 估值偏高，若營收成長不如預期將面臨下殺",
+            "技術面警示：盤整未明",
+            "箱頂壓力位 0 尚未放量突破，存在回檔風險",
+            "地緣政治風險可能導致外資撤離",
+            "反駁多方：對方提到的成長故事缺乏現金流支撐，且 RSI 顯示目前仍有過熱嫌疑。"
+          ],
+          "risk_factors": [],
+          "confidence": 0.75,
+          "rebuttal_to": ""
+        }
+      }
+    ],
+    "final_consensus": "HOLD",
+    "bullish_score": 6.999999999999998,
+    "bearish_score": 7.000000000000001,
+    "fundamental_summary": "基本面評估：2330.TW 的 Graham 內在價值為 0.00。現價 2055.0，安全邊際為 0.0%。建議姿態為 HOLD。",
+    "technical_summary": "",
+    "sentiment_summary": "新聞情緒分析：共分析 1 則新聞，平均情緒分數 0.00。市場目前偏向 Stance.HOLD。",
+    "technical_report": {
+      "error": ""
+    }
+  },
+  "proposal": {
+    "sid": "2330.TW",
+    "proposal_date": "2026-04-14T22:40:52.045607",
+    "company_name": "",
+    "action": "HOLD",
+    "quantity": 0,
+    "proposed_price": 100.0,
+    "is_limit_order": true,
+    "capital_allocation_pct": 0.0,
+    "commission_estimate": 0.0,
+    "stop_loss_price": 93.0,
+    "take_profit_price": 114.99999999999999,
+    "max_holding_days": 20,
+    "settlement_date": "",
+    "unsettled_amount": 0.0,
+    "rationale": "整合辯論共識(HOLD)與技術面 Box/Wave 目標。停損位設於 93.0，停利位設於 114.99999999999999。",
+    "based_on_debate_score": 0.0,
+    "risk_level": "MEDIUM",
+    "limit_up_price": 110.00000000000001,
+    "limit_down_price": null,
+    "price_within_limits": false
+  },
+  "decision": {
+    "sid": "2330.TW",
+    "decision_date": "2026-04-14T22:40:52.315178",
+    "status": "APPROVED",
+    "original_proposal": {
+      "sid": "2330.TW",
+      "proposal_date": "2026-04-14T22:40:52.045607",
+      "company_name": "",
+      "action": "HOLD",
+      "quantity": 0,
+      "proposed_price": 100.0,
+      "is_limit_order": true,
+      "capital_allocation_pct": 0.0,
+      "commission_estimate": 0.0,
+      "stop_loss_price": 93.0,
+      "take_profit_price": 114.99999999999999,
+      "max_holding_days": 20,
+      "settlement_date": "",
+      "unsettled_amount": 0.0,
+      "rationale": "整合辯論共識(HOLD)與技術面 Box/Wave 目標。停損位設於 93.0，停利位設於 114.99999999999999。",
+      "based_on_debate_score": 0.0,
+      "risk_level": "MEDIUM",
+      "limit_up_price": 110.00000000000001,
+      "limit_down_price": null,
+      "price_within_limits": false
+    },
+    "adjusted_price": null,
+    "adjusted_quantity": null,
+    "adjusted_allocation_pct": null,
+    "capital_check_passed": true,
+    "price_limit_check_passed": true,
+    "concentration_check_passed": true,
+    "settlement_check_passed": true,
+    "rejection_reasons": [],
+    "adjustment_notes": "",
+    "final_rationale": "風險管控審核完成。",
+    "approved_by": "RiskManager",
+    "requires_human_confirmation": false
+  }
+}

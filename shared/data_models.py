@@ -1,5 +1,5 @@
 """
-OpenClawAgents 標準化資料模型
+# TWFinAgents 標準化資料模型
 ==========================================
 定義所有 Agent 間傳遞的結構化資料格式。
 使用 dataclass 確保欄位的型別與文件同步。
@@ -70,6 +70,7 @@ class FundamentalReport:
     key_risks: List[str] = field(default_factory=list)
     summary: str = ""
     confidence: float = 0.5        # 0.0～1.0
+    thoughts: str = ""             # 思考推導邏輯 (sequential-thinking)
 
     # 原始數據來源
     data_sources: List[str] = field(default_factory=list)
@@ -125,6 +126,7 @@ class TechnicalReport:
     take_profit: Optional[float] = None
     summary: str = ""
     confidence: float = 0.5
+    thoughts: str = ""
     data_sources: List[str] = field(default_factory=list)
 
 
@@ -153,6 +155,7 @@ class SentimentReport:
     stance: Stance = Stance.UNKNOWN
     summary: str = ""
     confidence: float = 0.5
+    thoughts: str = ""
     data_sources: List[str] = field(default_factory=list)
 
 
@@ -169,6 +172,7 @@ class ResearchArgument:
     risk_factors: List[str] = field(default_factory=list)
     confidence: float = 0.5
     rebuttal_to: str = ""           # 針對對方的反駁
+    thoughts: str = ""
 
 
 @dataclass
@@ -235,6 +239,7 @@ class TradeProposal:
     limit_up_price: Optional[float] = None
     limit_down_price: Optional[float] = None
     price_within_limits: bool = False
+    thoughts: str = ""
 
 
 @dataclass
@@ -265,6 +270,7 @@ class RiskDecision:
     # 最終確認
     approved_by: str = "RiskManager"
     requires_human_confirmation: bool = False  # Telegram 二次確認旗標
+    thoughts: str = ""
 
 
 # ─────────────────────────────────────────

@@ -44,6 +44,12 @@ def audit_trade(proposal_data: Dict[str, Any], risk_state: Dict[str, Any]) -> Ri
         status = DecisionStatus.REJECTED
         reasons.append("禁止以漲停價追價買入")
 
+    thoughts = (
+        f"1. 邊界檢查：資金充足性={available_cash >= required_cash}, 單一上限({max_pos_pct}%)檢核={p.capital_allocation_pct <= max_pos_pct}。\n"
+        f"2. 異常檢查：除權息/漲跌幅異常檢查={p.proposed_price < limit_up if p.proposed_price else True}。\n"
+        f"3. 審核結論：目前的審核狀態為 {status.value}。理由：{', '.join(reasons) if reasons else '無異常'}。"
+    )
+
     decision = RiskDecision(
         sid=p.sid,
         decision_date=datetime.now().isoformat(),
@@ -54,7 +60,8 @@ def audit_trade(proposal_data: Dict[str, Any], risk_state: Dict[str, Any]) -> Ri
         concentration_check_passed=(p.capital_allocation_pct <= max_pos_pct),
         settlement_check_passed=True, # 簡化
         rejection_reasons=reasons,
-        final_rationale="風險管控審核完成。" if status == DecisionStatus.APPROVED else "觸發風險邊界限制。"
+        final_rationale="風險管控審核完成。" if status == DecisionStatus.APPROVED else "觸發風險邊界限制。",
+        thoughts=thoughts
     )
     
     return decision

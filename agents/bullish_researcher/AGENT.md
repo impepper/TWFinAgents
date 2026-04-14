@@ -131,7 +131,7 @@ Step 6: 達到最大辯論回合數（預設3輪）→ 停止
 
 ```
 memory_write(
-  key="{SID}_bullish_debate_{YYYYMMDD}",
+  key="memory/session_{SID}_{YYYYMMDD}_{HHMMSS}.json",
   content=<辯論紀錄>,
   tags=["bullish", "researcher", "debate", "{SID}"]
 )

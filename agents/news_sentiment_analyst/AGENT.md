@@ -132,7 +132,7 @@ overall_sentiment_score = (
 
 ```
 memory_write(
-  key="{SID}_sentiment_{YYYYMMDD}",
+  key="memory/session_{SID}_{YYYYMMDD}_{HHMMSS}.json",
   content=<Markdown摘要>,
   tags=["sentiment", "news", "analyst", "{SID}"]
 )

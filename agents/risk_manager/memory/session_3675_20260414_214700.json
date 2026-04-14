@@ -1,0 +1,7 @@
+{
+  "symbol": "3675",
+  "decision": "CONDITIONAL_BUY",
+  "risk_rating": "Medium-High",
+  "max_allocation_pct": 5,
+  "rationale": "短線技術指標（MACD Histogram）轉負且股價位於均線糾結處。雖長線基本面看好 AI 與車用轉型，但短線攻擊動能減弱，建議等待回測月線 (190) 或季線 (171.9) 附近支撐有效後，分批低接。若跌破 170 則需停損。"
+}

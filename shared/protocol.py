@@ -1,5 +1,5 @@
 """
-OpenClawAgents 通訊協定
+# TWFinAgents 通訊協定
 ==========================================
 Agent 間的標準化訊息格式與發布/訂閱機制。
 確保關鍵資訊在上下文傳遞中不被遺漏。
@@ -62,7 +62,7 @@ class AgentMessage:
 class MessageBus:
     """
     簡易發布/訂閱機制。
-    在 OpenClaw 的 memory_write/memory_search 無法直接使用時，
+    在 TWFinAgents 的 memory_write/memory_search 無法直接使用時，
     此 Python MessageBus 作為本地端備用通訊通道。
     """
 
