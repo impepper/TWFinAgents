@@ -10,6 +10,7 @@ venv/
 *.log
 sessions/
 memo/
+**/memory/*.json
 
 # IDE
 .vscode/
