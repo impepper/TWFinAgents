@@ -1,0 +1,11 @@
+{
+  "agent": "Risk Manager",
+  "stock": "6282",
+  "timestamp": "2026-04-20T17:39:00Z",
+  "findings": {
+    "decision": "APPROVED",
+    "risk_level": "High (Turnaround)",
+    "entry_strategy": "Scale-in between 48.5 and 49.8.",
+    "sl": 45.0
+  }
+}

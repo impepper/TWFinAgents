@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "reports",
+			"path": "../reports"
+		},
+		{
+			"name": "TWFinAgents-Skill",
+			"path": "."
+		}
+	],
+	"settings": {}
+}

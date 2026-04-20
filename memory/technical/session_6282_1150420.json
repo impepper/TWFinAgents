@@ -1,0 +1,12 @@
+{
+  "agent": "Technical Analyst",
+  "stock": "6282",
+  "timestamp": "2026-04-20T17:35:30Z",
+  "findings": {
+    "volume_peak": "103,055,185 on 2026-04-15",
+    "recent_close": 49.75,
+    "ma20": 46.5,
+    "resistance": 53.8,
+    "support": 45.0
+  }
+}

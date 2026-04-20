@@ -1,0 +1,19 @@
+# TWFinAgents Git Ignore
+# Ignore sensitive agent memory (Session data)
+agents/*/memory/*.json
+
+# Node modules
+node_modules/
+dist/
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store

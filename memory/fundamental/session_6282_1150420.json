@@ -1,0 +1,14 @@
+{
+  "agent": "Fundamental Analyst",
+  "stock": "6282",
+  "timestamp": "2026-04-20T17:35:00Z",
+  "findings": {
+    "revenue_mar_115": 3146256,
+    "mom_growth": 15.42,
+    "yoy_growth": 18.03,
+    "margin_114Q4": 25.75,
+    "pb_ratio": 1.93,
+    "key_event": "OmniOn synergy realization",
+    "ritual_step": "Step 5 completed: Valuation check done."
+  }
+}
