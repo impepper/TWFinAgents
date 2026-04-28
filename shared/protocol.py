@@ -38,8 +38,8 @@ class MessageType(str, Enum):
 @dataclass
 class AgentMessage:
     """Agent 間標準化訊息格式"""
-    sender: str                     # e.g. "fundamental_analyst"
-    receiver: str                   # e.g. "bullish_researcher" 或 "broadcast"
+    sender: str                     # e.g. "FundamentalAnalyst"
+    receiver: str                   # e.g. "BullishResearcher" 或 "broadcast"
     msg_type: MessageType
     payload: Any = None
     session_id: str = ""            # 同一輪分析的 session ID（e.g. "2330_20260412"）

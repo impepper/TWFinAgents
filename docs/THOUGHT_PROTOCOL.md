@@ -23,14 +23,14 @@
 
 2. **Agent 記憶與進化數據 (.json / .md)**：
    - **目的**：維持 Agent 狀態、記錄歷史思維、驅動 Evolution 閉環。
-   - **路徑**：`agents/{agent_name}/memory/session_{ticker}_{timestamp}.json`。
-   - **進化紀錄**：`agents/{agent_name}/EVOLUTION.md`。
+   - 路徑：`agents/{AgentName}/memory/session_{ticker}_{timestamp}.json`。
+   - 進化紀錄：`agents/{AgentName}/Evolution.md`。
 
 ## 3. 辯論與決策規則
 
 - **衝突處理**：若看多與看空研究員各執一詞，風險管理員必須依據「當前大盤位階（Market Position）」進行權重調整。
 - **停損優先**：所有投資策略必須包含技術性停損位，若建議中缺乏停損機制，則該報告無效。
-- **進化機制**：每次任務結束後，各 Agent 必須在 `EVOLUTION.md` 中記錄「本次發現的邏輯缺陷」與「未來改進方案」。
+- **進化機制**：每次任務結束後，各 Agent 必須在 `Evolution.md` 中記錄「本次發現的邏輯缺陷」與「未來改進方案」。
 
 ## 4. 角色角色扮演 (Roleplay)
 
