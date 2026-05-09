@@ -10,3 +10,18 @@
     - **Refinement**: Following record revenue in March, the system recognized a 'structural shift' from RJ-45 to 800G.
     - **Future Focus**: Monitor the 2.5G+ revenue ratio. If it falls below 25%, downgrade high-speed connector thesis.
     - **Feedback to Tech Analyst**: Box Theory range [95.7 - 146] is highly accurate for this stock; continue using 20-day window.
+
+## 20260430 - 4951
+- 發現: 面對妖股/飆股(連續漲停)，箱型理論的底部會過深，導致停損風險過大。
+- 改進: 對於RSI > 85的極端多頭標的，Trader的停損應改用短均線(如MA5)或前日低點，而非傳統箱底。
+
+## 2026-05-08 - 5243
+- **發現**: 「短鏈供應」優勢在美中對峙下已成為機構件廠的核心護城河，墨西哥產能的權重應在評分中提升。
+- **改進**: 未來產業報告應加入「全球產能分散度」指標。
+
+## 2026-05-08 - 2426
+- **發現**: 光通訊晶片雖佔比低，但其在 AI 資料中心供應鏈的戰略地位能帶動整體估值乘數（Multiplier）的結構性改變。
+- **改進**: 產業分析應區分「獲利貢獻佔比」與「估值帶動佔比」。
+
+## 2026-05-08 - 3162
+- **發現**: 鋁合金壓鑄技術在 AI 液冷機櫃中的橫向應用，是傳統製造業切入高算力供應鏈的有效路徑。

@@ -1,1 +1,0 @@
-[{"role":"user","content":[{"type":"text","text":"使用 twfin-analyzing 分析 6117"}],"ts":1777133639791},{"role":"assistant","content":[{"type":"text","text":"我將為您分析股票代號 6117。讓我先取得該股票的基本資訊。<tool_call>\n<function=twstock_get_company_profile>\n<parameter=code>\n6117\n</parameter>\n</function>\n</tool_call>"}],"ts":1777133646653}]

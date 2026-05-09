@@ -9,11 +9,23 @@ dist/
 # Environment
 .env
 .env.local
+config.json
 
 # IDE
 .vscode/
 .idea/
+.spec-workflow/
+.agent/
 
 # OS
 Thumbs.db
 .DS_Store
+
+# VS Code Workspace
+*.code-workspace
+
+# Skill Reports
+reports/
+
+# Scratch Scripts
+scratch/

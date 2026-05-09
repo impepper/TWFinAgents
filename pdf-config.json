@@ -1,4 +1,4 @@
-{
+﻿{
   "pdf_options": {
     "margin": {
       "top": "20mm",
@@ -6,5 +6,13 @@
       "left": "15mm",
       "right": "15mm"
     }
+  },
+  "launch_options": {
+    "args": [
+      "--no-sandbox",
+      "--disable-setuid-sandbox",
+      "--disable-dev-shm-usage",
+      "--disable-gpu"
+    ]
   }
 }
