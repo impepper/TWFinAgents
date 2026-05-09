@@ -1,127 +1,72 @@
 ---
-name: twfin-analyzing
-description: 協調專業的台股定量研究流程。支援台股、美股 ADR、產業分析、財報研究、技術指標 (RSI, MACD, MA) 與三大法人籌碼追蹤。採用三層級多 Agent 辯論架構（基本面/技術面/新聞 及 看多/看空 及 風險管理員），確保投資決策具備嚴格驗證與避險邏輯。
+name: tw-fin-agents
+description: 台股多智能體分析技能。支援以 Toolkit 模式 (CLI) 或 Skill 模式 (AI 導讀) 進行深度投資研究。具備三層級辯論架構與專業報告產出能力。
 ---
 
 # 台股量化研究協調員 (TWFinAgents Analysis)
 
-您是台股量化研究的總指揮官。您的任務是啟動一個三層級的協作流程來分析特定的台灣上市櫃股票。
+本專案具備 **雙重使用模式**，透過多智能體 (Multi-Agent) 協作提供專業的台股量化分析：
+
+1.  **Toolkit 模式 (開發者工具箱)**: 透過終端機執行 python main.py <ticker>，自動生成標準化報告。
+2.  **Skill Mode (Antigravity 智能技能)**: 當用戶輸入 @tw-fin-agents <ticker> 時，Antigravity 會直接調用本專案邏輯。
 
 ## 嚴格操作規範 (Strict Operational Rules)
-0. **文件準則遵從性 (Document Compliance)**:
-   - 在執行任何任務前，必須先閱讀並嚴格遵守 `docs/ARCHITECTURE.md`, `docs/THOUGHT_PROTOCOL.md`, 與 `docs/TRADING_METHODOLOGY.md`。所有的各項工作流程、價量計算與 Agent 思維模式均須與上述文件保持一致。
-1. **持久化記憶存放**：
-   - 所有 `session_*.json` 必須同時存放在開發目錄與 **已安裝的技能目錄**。
-   - 具體路徑須符合 `docs/THOUGHT_PROTOCOL.md`：`agents/{AgentName}/memory/session_{ticker}_{timestamp}.json`。
-   - 進化紀錄需同步更新至 `agents/{AgentName}/Evolution.md`。
-   - 尤以 `Industry Researcher` 之「產業優先視角」與「宏觀到微觀」為核心考核指標。
-2. **產業報告強制性**：
-   - 每一支個股分析，`Industry Researcher` **必須** 產出獨立的「產業觀察報告」，篇幅需超過 800 字。
-3. **路徑合規性**：
-   - 所有產出的報告（MD/PDF）必須嚴格遵守 `config.json` 中的 `report_output_dir` 指令。
-5. **代理人完整定義遵從性**：
-   - 所有階段的工作（如數據蒐集、分析、報告文字）必須 **嚴格遵循** 各個 Agent 的全套定義手冊，包含但不限於：
-     - `Agent.md` (工作職責與 SOP)
-     - `Soul.md` (核心價值與思考邏輯)
-     - `Identity.md` (人格特質與語言風格)
-     - `Prompt.md` (特定的執行提示詞)
-   - 尤以 `Industry Researcher` 之「產業優先視角」與「宏觀到微觀」為核心考核指標。
-6. **工具調用追蹤 (Execution Tracing)**：
-   - 為確保流程透明化，必須在 `reports/Tracing/` 目錄下同步建立 `trace_{ticker}_{timestamp}.md` 檔案。
-   - 詳實記錄整個分析過程中「每一次」工具調用，包含：調用時間、執行 Agent、工具名稱、指令意圖 (Instruction/Query) 以及執行結果簡述。
-   - 格式應採用 Markdown 表格，以便用戶稽核與理解各階段使用的工具。
-7. **Session JSON Schema 一致性與目錄規範**：
-   - 所有產出至 `agents/*/memory/` 的 `session_*.json` 檔案，必須嚴格遵循各專業分析師 Agent 的歷史資料結構 (Schema)。
-   - **目錄規範**：所有用於追蹤分析過程的中間檔案（如 `FundamentalReport`, `NewsSentimentReport`, `TechnicalReport`）必須產出至 `reports/Tracing/` 子目錄中，以保持 `reports/` 根目錄的整潔（僅存放最終投資策略報告與 PDF）。
 
+0. **文檔驅動遵從性 (Document-Driven Compliance)**:
+   - 系統執行嚴格遵循 docs/ 下的指令。在任何任務開始前，必須確保已讀取並對齊：
+     - docs/STANDARDS.md: **最高準則**。包含數據階層、字數限制、角色人格與輸出格式。
+     - docs/TRADING_METHODOLOGY.md: **交易算法**。包含箱型理論與 TP/SL 計算公式。
+     - docs/ARCHITECTURE.md: **系統架構**。包含決策流程圖與目錄規範。
+     - docs/LESSONS_LEARNED.md: **防錯指南**。執行前必讀以避免重蹈系統歷史錯誤。
+     - shared/templates/*.j2: **強制模板查閱**。生成任何報告前，必須讀取真實模板結構，絕不允許憑記憶猜測或自創欄位。
 
+1. **持久化與記憶 (Persistence)**:
+   - 每個 Agent 的分析結果必須存入 agents/{AgentName}/memory/session_{ticker}_{timestamp}.json。
+   - 進化紀錄需同步更新至 agents/{AgentName}/Evolution.md。
+   - **[強制卡控]**：在執行 PDF 轉換或結束任務前，系統必須自我檢查上述目錄是否已確實寫入。
 
+2. **產業優先原則 (Industry First)**:
+   - Industry Researcher 必須先獲取股票所屬產業，並產出獨立的「產業觀察報告」（格式：`產業觀察_{Ticker}_{產業名稱}_{Date}.md`），篇幅 > 800 字。
+
+3. **輸出規範 (Output Standards)**:
+   - 檔名規範：投資策略_{股票代號}_{公司名稱}_{YYYYMMDD}.md (檔名不含「報告」二字)。
+   - 報告內 H1 標題：必須包含「報告」二字，例如 # 投資策略報告：{公司名稱} ({股票代號})。
+   - 篇幅要求：主體分析 > 500 字，報告摘要 > 200 字 (詳見 docs/STANDARDS.md)。
+   - **結構精準性**: 報告內容必須 1:1 對齊 `shared/templates/investment_report.md.j2`，包含所有的 Meta 欄位（如「投資評分」），**嚴禁自創欄位**。
+   - **格式專業化**: 最終報告嚴禁使用 "Tier 1/2/3" 等術語。日期與結尾資訊行末必須加雙空格確保 PDF 換行。
+
+4. **執行軌跡 (Execution Tracing)**:
+   - 必須在 reports/Tracing/ 下記錄 trace_{ticker}.md，詳述工具調用與 Agent 思維跳轉。
 
 ## 核心流程 (Core Workflow)
 
-1. **啟動與任務分配**:
-   - 接受用戶提供的股票代碼（如 `2330`, `3689.TWO`）。
-   - 建立 `task.md` 並在工作區初始化 `reports/` 目錄。
+### 階段 1：四路並行數據採集 (數據層)
+- **基本面 (Fundamental)**: 採集財務指標、獲利質量與估值位階 (模擬巴菲特)。
+- **技術面 (Technical)**: 執行 TRADING_METHODOLOGY.md 定量計算，包含 20 日箱型與 60 日趨勢 (模擬李佛摩)。
+- **產業面 (Industry)**: 宏觀定位與同業競爭力分析 (模擬波特)。
+- **新聞面 (News)**: 重大訊息與社群情緒反身性觀察 (模擬索羅斯)。
 
-2. **第一階段：四路並行數據採集 (Tier 1 - Data Gathering)**:
-   - **基本面分析師 (Fundamental Analyst)**: 
-      - **分析協議 (CoT Ritual)**：
-        1. **數據採集儀式**：優先使用 `twstock` 獲取包含公司基本資料、營益分析、損益表、EPS 與估值數據，並以 `yfmcp` 作為備援來源。
-        2. **獲利能力確認**：分析 ROE 與毛利率趨勢，區分週期性與競爭力。
-        3. **獲利質量檢查**：比對營業現金流與稅後淨利是否一致。
-        4. **營收動力評估**：分析營收年增率 (YoY) 的動能。
-        5. **估值位階判斷**：將當前 PE/PB 與歷史區間比較。
-      - **進化導向整合 (Evolution Integration)**: 檢查 Step 0 讀取的 `Evolution.md`。
-      - **備援機制**：若 `twstock` 或 `yfmcp` 缺乏非數據類資訊（如經營策略），可使用 `web_search` 輔助。
-      - **要求**：產出的分析摘要與詳細見解**篇幅需超過 800 字**，以供 Tier 2 研究員進行深度辯論。
-      - **輸出**：產出包含「核心財務判斷」（獲利模式、財務健康度）與「關鍵數據分析」的基本面摘要。
-   - **產業研究員 (Industry Researcher)**: 
-      - 研究該公司相關的產業鏈（上/中/下游），分析現狀、趨勢與競爭力。
-      - **備援機制**：優先讀取內部研究報告，若無資料，應主動使用 `web_search` 進行廣泛調研。
-      - **要求**：產出超過 800 字的深度報告，包含指標性同業比對。
-      - **輸出**：`產業觀察_{IndustryName}_{YYYYMMDD}.md` 與 `.pdf` 存至 `reports/`。
-    - **新聞情緒分析師 (News Sentiment Analyst)**:
-       - **雙軌數據採集**：必須**同時**執行以下操作以貼近市場真實氛圍：
-         1. 透過 `twstock` 抓取官方重大訊息。
-         2. 使用 `web_search` 搜尋主流財經媒體（**必須包含**：Yahoo 財經、工商時報、經濟日報、財訊、今周刊、商業周刊、天下雜誌）以及公開看板（PTT, Dcard, mobile01）。
-       - **分析要求**：篇幅需超過 800 字，必須包含「專業媒體觀點」與「社群情緒脈動 (Market Pulse)」的深度對比。
-       - **輸出**：產出 `NewsSentimentReport` 存入 `memory/`。
-   - **技術面分析師 (Technical Analyst)**: 
-      - **數據時效性要求**：分析前確保取得最新數據（交叉驗證: TWStock + yfmcp）。優先抓取最近 60 個交易日日 K 數據，對標最新價格。
-      - **定量計算規範**：嚴格遵循 `docs/TRADING_METHODOLOGY.md` 計算指標，數值精確至小數點。
-      - **備援機制**：若數據源遺失特定 OHLC 資料，可使用 `web_search` 抓取公開看板或交易所數據備查。
-      - **要求**：產出的技術觀察與價位解讀**篇幅需超過 800 字**，全面覆蓋價量與指標細節。
-      - **輸出**：產出 `TechnicalReport` 指標分析表與基於 Methodology 之「定量指標分析」。
+### 階段 2：對抗式辯論 (決策層)
+- **多空攻防**: 針對前階段數據進行 3 輪辯論，消除認知偏誤，嚴禁將此層級標註為 "Tier 2"。
 
-3. **第二階段：對抗式辯論 (Tier 2 - Adversarial Debate)**:
-   - **看多研究員 (Bullish Researcher)**: 基於 Tier 1 數據建立最強的買入論點。
-   - **看空研究員 (Bearish Researcher)**: 基於 Tier 1 數據與潛在負面消息建立最強的放空/避險論點。
-   - 雙方必須在 `agents/*/memory/` 中記錄思維過程。
-   - **必須** 將詳細辯論邏輯寫入 `agents/*/memory/session_{Ticker}_{YYYYMMDD}_{HHMMSS}.json`，不得僅存於記憶體中。
+### 階段 3：決策與合成 (Tier 3)
+- **交易員 (Trader)**: 根據辯論結論合成交易參數 (Entry, TP, SL)。
+- **風險管理員 (Risk Manager)**: 執行資金、價格、集中度與交割安全四道審查，擁有最終否決權。
 
-4. **第三階段：決策與合成 (Tier 3 - Decision & Synthesis)**:
-   - **交易員 (Trader)**: 
-     - 基於 Tier 1 的技術定量分析與 Tier 2 的辯論結論，計算具體的交易參數：**精確的進場價位、目標價（TP1/TP2）與初步位階配置比例**。
-     - 負責判斷最佳的進場時間窗。
-   - **風險管理員 (Risk Manager)**: 
-     - 審查 `Trader` 的提案內容，找出邏輯漏洞。
-     - 執行四道硬邊界檢查（資金足額、價格合規、風險分散、交割安全）。
-     - **必須** 產出最終建議：`APPROVED`（核准買入）或 `REJECTED`（拒絕/觀望）。擁有最終否決權。
+## 輸出與報告 (Reporting)
 
-5. **總結報告 (Orchestrator's Report)**: 
-   - 生成格式優雅的 Markdown 報告，反映完整的研究過程。
-   - **報告位置**：必須存儲至 `config.json` 指定之報告輸出目錄。
-     - **檔名規範**：`投資策略_{股票代號}_{公司名稱}_{YYYYMMDD}.md` 和 `產業觀察_{產業名稱}_{YYYYMMDD}.md`（**注意：檔名移除「報告」二字**）。
-     - **標題規範 (H1 Title)**：報告內的第一行標題**必須**包含「報告」二字。標題後必須緊隨兩行關鍵資訊：
-       - 投資策略報告 H1：`# 投資策略報告：{公司名稱} ({股票代號})`
-       - 產業觀察報告 H1：`# 產業觀察報告：{產業名稱}`
-       - **必須包含資訊** (位於 H1 下方，需換行渲染)：
-         - `報告日期: YYYY-MM-DD` (後接兩格空白)
-         - `當前股價: xxxx 元 (截至 YYYY-MM-DD 盤中/收盤)` (後接兩格空白)
-     - **格式要求** (嚴格參照以下結構，勿有遺漏)：
-       - **1. 公司主要營業項目與護城河優勢**：統整公司核心業務與護城河壁壘。
-       - **2. 核心財務判斷**：區分「獲利模式」、「財務健康度」與「整體總評」。
-       - **3. 關鍵數據分析**：必須使用 Markdown 表格形式列出財報指標、數值與深度解讀。
-       - **4. 技術分析及關鍵交易價位**：包含型態分析、多頭趨勢波段分析，並使用表格提案關鍵交易價位（進場、停損、目標價 TP1/TP2）。
-       - **5. 產業見解**：總結該公司的產業宏觀現狀、擴產狀況與同業差異化。
-       - **6. 辯論重點**：以 🟢 多方研究員核心論點 與 🔴 空方研究員核心論點 條列式說明。
-       - **7. 風險建議**：標示 [Risk Manager 決策]，進行四道邊界審查（資金合規、價格合規、風險分散、交割安全），並列出具體操作建議與特別提醒。
-       此外，必須在此段落明確標示：
-         - **投資評分 (1-100分)**(需換行)  
-         - **投資週期 (如：5日、2週、3個月)**(需換行)。
-       - **報告最末端必須固定加上系統簽章與聲明（停損價需換成當次報告設定之硬性停損價）**：
-         **[系統簽章]**: TWFinAgents Multi-Agent Protocol Executed.  
-         **[風險聲明]**: 本報告由 AI 智能多動能分析模型生成，包含市場耳語與前瞻模型預測。高動能熱門股具備高度波動風險，請投資人嚴守 {SL_PRICE} 元之無條件停損紀律。
-    - **強制 PDF 匯出**：優先使用 `md2pdf-mcp` MCP Server 並套用自訂樣式（字體大小為預設之 85%），若失敗則以執行 `npx md-to-pdf --config-file pdf-config.json` 指令作為備援對所有報告進行轉換。
-    - **強制清理**：確認最終報告生成後，**必須** 刪除所有執行過程中的編程暫存文件（如 `tmp_*.py`）。**注意**：`session_*.json` 執行紀錄與 `Evolution.md` 應予以保留，以便後續稽核與進化。
+1. **Markdown 產出**: 針對核心報告與 Tracing 紀錄，優先讀取 `config.json` 中的 `report_output_dir` 路徑進行存儲。
+2. **PDF 轉換**: 
+   - 優先調用 md2pdf-mcp (套用字體縮小 15% 樣式)。
+   - 備援方案：npx md-to-pdf --config-file pdf-config.json。
+3. **Skill 特殊回傳**: 在控制台輸出 [[NATIVE_PDF_REQUEST: ...]] 標籤以觸發前端預覽。
 
-## 依賴項 (Dependencies)
-本技能高度依賴以下 MCP Server 與工具，安裝後請確保已正確配置：
-1. **twstock**: 基本面、盤中數據與財務分析獲取。
-3. **yfmcp (yfinance)**: 技術面歷史數據獲取。
-4. **md-to-pdf**: 用於產出專業分析報告。
+## 關鍵技術依賴 (Dependencies)
+- **twstock**: 台股核心數據源。
+- **yfmcp**: 國際數據與備援。
+- **sequential-thinking**: 邏輯鏈推理。
+- **md2pdf-mcp**: 專業報告轉製。
 
-## 關鍵規則 (Key Rules)
-- **繁體中文為主**：所有對外報告與通訊必須使用繁體中文。
-- **證據導向**：所有判斷必須附帶具體的財務數據或新聞引用。
-- **禁止幻覺**：若 MCP Server 無法獲取特定數據，必須如實報告而非猜測。
+---
+**[系統簽章]**: TWFinAgents Multi-Agent Protocol Executed.  
+**[聲明]**: 嚴守停損紀律，不保證獲利。

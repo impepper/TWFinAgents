@@ -1,0 +1,72 @@
+# 投資分析報告 - {{ session.metadata.company_name }}（{{ session.metadata.ticker }}）
+
+> **報告日期**: {{ session.metadata.timestamp.split('T')[0] }}  
+> **最新股價**: {{ session.metadata.current_price }}（根據 {{ session.metadata.price_date }} 收盤價格）  
+> **決策狀態**: {{ session.tier3_synthesis.risk_manager.status }}  
+> **投資評分**: {{ session.tier3_synthesis.trader.investment_score }} / 100  
+> **建議持有**: {{ session.tier3_synthesis.trader.holding_period }}
+
+---
+
+## 🎯 執行摘要 (Executive Summary)
+{{ session.tier3_synthesis.trader.logic_summary }}
+
+---
+
+## 🛠️ 專家深度分析
+### 📊 基本面 (Fundamental)
+{{ session.tier1_data.fundamental.summary }}
+
+### 📉 技術面 (Technical)
+{{ session.tier1_data.technical.summary }}
+
+### 🏢 產業動態 (Industry)
+{{ session.tier1_data.industry.summary }}
+
+### 🎭 市場情緒 (Sentiment)
+{{ session.tier1_data.news_sentiment.summary }}
+
+---
+
+## ⚔️ 多空對抗辯論
+### 🟢 多頭立場 (Bullish Thesis)
+**立論**:
+{{ session.tier2_debate.round_1.bull_thesis }}
+
+**Round 2 反擊**:
+{{ session.tier2_debate.round_2.bull_rebuttal }}
+
+### 🔴 空頭立場 (Bearish Antithesis)
+**立論**:
+{{ session.tier2_debate.round_1.bear_antithesis }}
+
+**Round 2 反攻**:
+{{ session.tier2_debate.round_2.bear_rebuttal }}
+
+---
+
+## 💰 交易策略建議
+| 參數 | 建議值 |
+| :--- | :--- |
+| **策略建議** | {{ session.tier3_synthesis.trader.recommendation }} |
+| **進場價格** | {{ session.tier3_synthesis.trader.entry_price }} |
+| **目標價格** | {{ session.tier3_synthesis.trader.target_price }} |
+| **停損價格** | {{ session.tier3_synthesis.trader.stop_loss }} |
+| **風報比 (RR)** | {{ session.tier3_synthesis.trader.rr_ratio }} |
+| **建議倉位** | {{ session.tier3_synthesis.trader.position_size }} |
+
+---
+
+## 🛡️ 最終風險審核 (Risk Audit)
+**風險等級**: {{ session.tier3_synthesis.risk_manager.risk_level }}
+
+### 審核細節:
+- **流動性**: {{ session.tier3_synthesis.risk_manager.audit_details.liquidity_check }}
+- **波動率**: {{ session.tier3_synthesis.risk_manager.audit_details.volatility_check }}
+- **事件風險**: {{ session.tier3_synthesis.risk_manager.audit_details.event_risk }}
+
+**風控建議**:
+{{ session.tier3_synthesis.risk_manager.mitigation_advice }}
+
+---
+*本報告由 TWFinAgents 自動生成，僅供參考，投資有風險，入市需謹慎。*
