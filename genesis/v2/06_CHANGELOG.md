@@ -1,0 +1,14 @@
+# 變更日誌 - Genesis v2
+
+> 此文件記錄本版本迭代過程中的微調變更（由 /change 處理）。新增功能/任務需創建新版本（由 /genesis 處理）。
+
+## 格式說明
+- **[CHANGE]** 微調已有任務
+- **[FIX]** 修正問題
+- **[REMOVE]** 移除內容
+
+---
+
+## 2026-05-11 - 初始化
+- [ADD] 啟動 Genesis v2 版本：FinMind 原生化與多策略掃描系統。
+- [ADD] 基於探索報告 `20260511_FinMind_Native_Skill_and_Turnaround_Scanner_Design.md` 啟動設計。
