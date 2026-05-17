@@ -5,6 +5,7 @@ from typing import Dict, Any, Optional
 
 from shared.base_agent import BaseAgent
 from shared.models import AnalysisSession, SentimentOutput
+from shared.data_gateway import gateway
 
 class NewsSentimentAnalyst(BaseAgent):
     """
@@ -22,7 +23,8 @@ class NewsSentimentAnalyst(BaseAgent):
         ticker = session.metadata.ticker
         self.log_step(session, "Initialization", f"Running NewsSentimentAnalyst for {ticker}...")
 
-        # 1. 檢索事實
+        # 1. 檢索最新新聞與情緒 (由 DataGateway 供應)
+        news_data = gateway.get_news_sentiment(ticker)
         facts = self.memory_mgr.get_stock_facts(self.agent_name, ticker)
         
         # 2. 合成 Prompt
@@ -38,6 +40,7 @@ class NewsSentimentAnalyst(BaseAgent):
         
         ### 當前任務數據:
         Ticker: {ticker}
+        Latest News Context: {news_data}
         Known Facts: {facts}
         
         ### 具體執行 SOP:

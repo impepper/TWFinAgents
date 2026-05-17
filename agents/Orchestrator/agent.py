@@ -1,17 +1,20 @@
-import os
+﻿import os
 import asyncio
-from typing import Tuple
+import logging
+from typing import Tuple, List, Dict, Any
 from shared.base_agent import BaseAgent
 from shared.models import AnalysisSession, create_test_session
 from shared.tier1_engine import Tier1Engine
 from shared.debate_engine import DebateEngine
 from shared.synthesis_engine import SynthesisEngine
-from shared.report_generator import ReportGenerator
+from shared.report_assembler import assembler
+
+logger = logging.getLogger(__name__)
 
 class Orchestrator(BaseAgent):
     """
-    總管代理人 (Orchestrator Agent)
-    負責完整工作流的編排與執行。
+    總管代理人 (Orchestrator Agent) - V2 統一調度版
+    負責 V1 (個股深研) 與 V2 (市場掃描) 的判斷與分流。
     """
 
     def __init__(self, agents_dir: str = None):
@@ -19,79 +22,75 @@ class Orchestrator(BaseAgent):
         self.tier1_engine = Tier1Engine()
         self.debate_engine = DebateEngine()
         self.synthesis_engine = SynthesisEngine()
-        self.report_generator = ReportGenerator()
 
-    def run(self, session: AnalysisSession, output_dir: str = "reports") -> AnalysisSession:
-        """
-        執行完整的三層分析流程
-        """
-        self.log_step(session, "Workflow Start", f"Starting full pipeline for {session.metadata.ticker}")
-        
-        # 1. Tier 1
-        print("[Orchestrator] Step 1: Gathering Expert Data...")
-        session = self.tier1_engine.run_all(session)
-        
-        # 2. Tier 2
-        print("[Orchestrator] Step 2: Initiating Adversarial Debate...")
-        session = self.debate_engine.run_debate(session)
-        
-        # 3. Tier 3
-        print("[Orchestrator] Step 3: Synthesis and Risk Audit...")
-        session = self.synthesis_engine.run_synthesis(session)
-        
-        # 4. Reports
-        print("[Orchestrator] Step 4: Generating Formal Reports...")
-        md_path = self.report_generator.save_report(session, output_dir=output_dir)
-        
-        # 生成產業觀察報告
-        industry_name = "相關產業" # 預設值
-        # 注意：IndustryOutput 結構目前沒有 .data 屬性，我們從 summary 或 report 中提取，或者未來擴展模型
-        # 目前暫時維持為相關產業，直到數據採集層能正確解析產業別
-        ind_report_content = session.tier1_data.industry.report
-        ind_path = self.report_generator.save_industry_report(
-            ticker=session.metadata.ticker,
-            industry_name=industry_name,
-            report_content=ind_report_content,
-            output_dir=output_dir
-        )
-        
-        # 5. 觸發 PDF 轉換
-        print("[Orchestrator] Step 5: Converting to PDF...")
-        self.report_generator.convert_to_pdf(md_path)
-        self.report_generator.convert_to_pdf(ind_path)
-        
-        self.log_step(session, "Workflow End", f"Analysis completed. Reports saved to {output_dir}")
+    def run(self, session: AnalysisSession) -> AnalysisSession:
+        if session.metadata.ticker and session.metadata.ticker.lower() != "scan":
+            return self._run_v1(session)
         return session
 
-    async def run_from_ticker(self, ticker: str, output_dir: str = "reports") -> Tuple[str, str]:
-        """
-        CLI 專用進入點
-        """
-        session = create_test_session(ticker)
-        session = self.run(session, output_dir=output_dir)
+    def _run_v1(self, session: AnalysisSession) -> AnalysisSession:
+        ticker = session.metadata.ticker
+        self.log_step(session, "V1 Workflow", f"Starting standardized research for {ticker}")
         
-        # 取得儲存路徑
-        date_str = session.metadata.timestamp.split('T')[0].replace("-", "")
-        md_path = os.path.join(output_dir, f"投資建議_{ticker}_{date_str}.md")
+        # 1. Tier 1 - 專家數據採集
+        session = self.tier1_engine.run_all(session)
         
-        # 產業觀察報告的名稱
-        industry_name = "相關產業"
-        ind_path = os.path.join(output_dir, f"產業觀察_{ticker}_{industry_name}_{date_str}.md")
+        # 2. Tier 2 - 對抗式辯論
+        session = self.debate_engine.run_debate(session)
         
-        return md_path, ind_path
+        # 3. Tier 3 - 決策合成
+        session = self.synthesis_engine.run_synthesis(session)
+        
+        # 4. 統一報告組裝 (V2 流程導入)
+        # 生成投資建議報告
+        tag_inv = assembler.assemble_investment_report(session)
+        print(tag_inv) # 輸出 PDF 標籤
+        
+        # 生成產業觀察報告
+        ind_content = session.tier1_data.industry.report
+        tag_ind = assembler.assemble_industry_observation(
+            ticker=ticker,
+            industry_name="相關產業",
+            content=ind_content
+        )
+        print(tag_ind) # 輸出 PDF 標籤
+        
+        return session
 
-    def log_event(self, event_type: str, message: str):
-        """
-        紀錄執行事件 (不使用 Emoji 以保持兼容)
-        """
-        print(f"[{event_type}] {message}")
+    def run_v2(self, strategy_name: str = "turnaround") -> str:
+        from strategies.turnaround_strategy import TurnaroundStrategy
+        from agents.IndustryResearcher.v2.researcher import IndustryResearcherV2
+        
+        print(f"\n[Orchestrator] Starting V2 Market Scan (Strategy: {strategy_name})")
+        
+        ts = TurnaroundStrategy()
+        candidates = ts.filter(None)
+        
+        ir = IndustryResearcherV2()
+        sectors = ir.analyze_candidates(candidates)
+        
+        tag = assembler.assemble_potential_report(candidates, sectors)
+        return tag
+
+    async def dispatch(self, ticker: str = None, mode: str = "auto"):
+        if ticker and mode != "scan":
+            print(f"[Orchestrator] Dispatching to V1: Standardized Deep Research for {ticker}")
+            session = create_test_session(ticker)
+            self.run(session)
+        else:
+            print(f"[Orchestrator] Dispatching to V2: Market Strategic Scan")
+            tag = self.run_v2()
+            print(tag)
 
 if __name__ == "__main__":
     import sys
     async def main():
-        ticker = sys.argv[1] if len(sys.argv) > 1 else "2330"
         orc = Orchestrator()
-        print(f"[Orchestrator] Starting analysis for ticker: {ticker}")
-        await orc.run_from_ticker(ticker)
+        arg = sys.argv[1] if len(sys.argv) > 1 else None
+        
+        if arg and (arg.isdigit() or (len(arg) >= 4 and arg[:4].isdigit())):
+            await orc.dispatch(ticker=arg)
+        else:
+            await orc.dispatch(mode="scan")
     
     asyncio.run(main())

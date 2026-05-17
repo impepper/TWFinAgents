@@ -1,13 +1,3 @@
-# TWFinAgents 共享模組
-from .data_models import (
-    FundamentalReport, TechnicalReport, SentimentReport,
-    ResearchDebate, TradeProposal, RiskDecision, AgentOutput
-)
-from .protocol import AgentMessage, MessageBus
-from .state import PortfolioState
-
-__all__ = [
-    "FundamentalReport", "TechnicalReport", "SentimentReport",
-    "ResearchDebate", "TradeProposal", "RiskDecision", "AgentOutput",
-    "AgentMessage", "MessageBus", "PortfolioState"
-]
+﻿# TWFinAgents 共享模組
+# 最小化 __init__.py 以避開導包路徑問題
+__all__ = []

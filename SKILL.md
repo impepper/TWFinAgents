@@ -7,8 +7,10 @@ description: 台股多智能體分析技能。支援以 Toolkit 模式 (CLI) 或
 
 本專案具備 **雙重使用模式**，透過多智能體 (Multi-Agent) 協作提供專業的台股量化分析：
 
-1.  **Toolkit 模式 (開發者工具箱)**: 透過終端機執行 python main.py <ticker>，自動生成標準化報告。
-2.  **Skill Mode (Antigravity 智能技能)**: 當用戶輸入 @tw-fin-agents <ticker> 時，Antigravity 會直接調用本專案邏輯。
+1.  **Toolkit 模式 (開發者工具箱)**: 透過終端機執行 `python main.py <ticker>` (V1) 或 `python main_v2.py` (V2)。
+2.  **Skill Mode (Antigravity 智能技能)**: 
+    - **個股研究 (V1)**: 當用戶輸入 `@tw-fin-agents <ticker>` 時，啟動深度研究流程。
+    - **市場掃描 (V2)**: 當用戶輸入 `@tw-fin-agents scan` 或提及「市場掃描/發現潛力股」時，調用 `StrategyAnalyst` 進行板塊挖掘。
 
 ## 嚴格操作規範 (Strict Operational Rules)
 
@@ -38,6 +40,11 @@ description: 台股多智能體分析技能。支援以 Toolkit 模式 (CLI) 或
 4. **執行軌跡 (Execution Tracing)**:
    - 必須在 reports/Tracing/ 下記錄 trace_{ticker}.md，詳述工具調用與 Agent 思維跳轉。
 
+5. **V2 隔離原則 (V2 Isolation)**:
+   - 所有 V2 階段的數據必須寫入 `v2/` 子目錄，與 V1 的單股研究文件嚴格隔離。
+   - 掃描任務必須調用 `shared/report_assembler.py` 進行統一報告分發。
+   - 歷史洞察 (Insight Memory) 必須存入 SQLite 中央存儲，供後續研究溯源。
+
 ## 核心流程 (Core Workflow)
 
 ### 階段 1：四路並行數據採集 (數據層)
@@ -51,7 +58,12 @@ description: 台股多智能體分析技能。支援以 Toolkit 模式 (CLI) 或
 
 ### 階段 3：決策與合成 (Tier 3)
 - **交易員 (Trader)**: 根據辯論結論合成交易參數 (Entry, TP, SL)。
-- **風險管理員 (Risk Manager)**: 執行資金、價格、集中度與交割安全四道審查，擁有最終否決權。
+- **風險管理員 (Risk Manager)**: 執行審查，擁有最終否決權。
+
+### 階段 4：V2 全市場掃描 (Strategic Scan)
+- **StrategyAnalyst**: 執行 `strategies/` 下的轉機股或成長股算法，篩選候選清單。
+- **IndustryResearcherV2**: 進行板塊聚類分析，識別「熱點板塊」與資金流向。
+- **ReportAssembler**: 合成《發現潛力股報告》並執行專業 PDF 渲染。
 
 ## 輸出與報告 (Reporting)
 

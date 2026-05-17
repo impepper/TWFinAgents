@@ -1,0 +1,49 @@
+# 發現潛力股 ({{ date }})
+
+> **分析引擎**: TWFinAgents StrategyAnalyst (V2)
+> **產業專家**: TWFinAgents IndustryResearcher (V2)
+> **篩選策略**: {{ strategy_name }}
+> **報告編號**: {{ report_id }}
+
+---
+
+## 📊 一、 熱點板塊摘要 (Sector Heatmap)
+本週期市場掃描偵測到以下具備「集體動能」與「產業鏈聯動」特徵的熱點板塊：
+
+{% for sector, stocks in sector_analysis.items() %}
+### **{{ sector }}**
+- **動能評級**: {% if stocks|length >= 3 %}🔥 強勁 (群聚效應){% else %}⚡ 溫和 (個體轉機){% endif %}
+- **板塊成員**: {{ stocks|join(', ') }}
+- **核心邏輯**: {{ sector_logic.get(sector, "板塊內多家公司展現同步技術面轉強或基本面改善。") }}
+{% endfor %}
+
+---
+
+## 🚀 二、 潛力股名單 (Candidate Details)
+以下為透過 `{{ strategy_name }}` 篩選出的核心候選名單：
+
+| 股票代號 | 股票名稱 | 產業板塊 | 目前股價 | 核心篩選理由 |
+| :--- | :--- | :--- | :--- | :--- |
+{% for stock in candidates -%}
+| {{ stock.symbol }} | {{ stock.name }} | {{ stock.sector }} | {{ stock.current_price }} | {{ stock.reason }} |
+{% endfor %}
+
+---
+
+## 🏗️ 三、 產業鏈聯動分析 (Supply Chain Insights)
+{% for insight in industry_insights %}
+### 【{{ insight.title }}】
+- **驅動因素**: {{ insight.driver }}
+- **關鍵觀察**: {{ insight.observation }}
+- **潛在風險**: {{ insight.risk }}
+{% endfor %}
+
+---
+
+## 🛡️ 四、 操作風險與警示
+1. **板塊過熱風險**: 部分熱點板塊近期漲幅已大，應留意追高風險。
+2. **數據延遲性**: 本掃描基於前一日收盤數據，盤中劇烈波動需即時確認。
+
+---
+
+**免責聲明**: 本報告由 TWFinAgents AI 系統自動生成，僅供產業研究與學術討論之用，不構成任何投資建議或買賣邀約。投資人應獨立評估風險並審慎決策。

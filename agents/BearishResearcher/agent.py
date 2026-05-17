@@ -1,4 +1,4 @@
-import os
+﻿import os
 from typing import Dict, Any, Optional
 from shared.base_agent import BaseAgent
 from shared.models import AnalysisSession, AnalystOutput
@@ -13,6 +13,9 @@ class BearishResearcher(BaseAgent):
         super().__init__("BearishResearcher", agents_dir)
 
     def run(self, session: AnalysisSession) -> AnalysisSession:
+        """
+        執行辯論邏輯
+        """
         # 決定目前是第幾輪
         is_round_2 = (session.tier2_debate.round_1.bull_thesis != "" and 
                       session.tier2_debate.round_1.bear_antithesis != "")
@@ -21,6 +24,21 @@ class BearishResearcher(BaseAgent):
             return self._run_round_1(session)
         else:
             return self._run_round_2(session)
+
+    def _get_relevant_memories(self, ticker: str, industry: str = None) -> str:
+        """
+        獲取與當前標的相關的歷史記憶 (優先尋找紅旗與風險教訓)
+        """
+        tags = [industry, "risk", "red_flag"] if industry else ["risk", "red_flag"]
+        insights = self.memory_mgr.get_v2_insights(ticker, tags=tags)
+        
+        if not insights:
+            return "尚無相關歷史風險案例記憶。"
+        
+        mem_str = "### 歷史風險案例與教訓 (Insight Memory):\n"
+        for i, ins in enumerate(insights[:3]):
+            mem_str += f"{i+1}. [{ins['symbol']}] {ins['content']} (警示權重: {ins['weight']})\n"
+        return mem_str
 
     def _run_round_1(self, session: AnalysisSession) -> AnalysisSession:
         self.log_step(session, "Debate Round 1", "Generating Bearish Antithesis using LLM...")
@@ -34,8 +52,11 @@ class BearishResearcher(BaseAgent):
         ### Tier 1 專家分析數據:
         {session.tier1_data.to_json() if hasattr(session.tier1_data, 'to_json') else str(session.tier1_data)}
         
+        {self._get_relevant_memories(session.metadata.ticker)}
+        
         ### 任務要求:
         {prompt_template}
+        請在你的論點中，引用上述「歷史教訓」來戳破多頭的樂觀泡沫。
         """
         
         # 獲取真實推理結果
@@ -45,8 +66,7 @@ class BearishResearcher(BaseAgent):
         )
 
         session.tier2_debate.round_1.bear_antithesis = antithesis
-        
-        self.log_step(session, "Round 1 Complete", "Bearish Antithesis submitted using real LLM reasoning.")
+        self.log_step(session, "Round 1 Complete", "Bearish Antithesis submitted.")
         return session
 
     def _run_round_2(self, session: AnalysisSession) -> AnalysisSession:
@@ -75,20 +95,5 @@ class BearishResearcher(BaseAgent):
         )
 
         session.tier2_debate.round_2.bear_rebuttal = rebuttal
-        
-        self.log_step(session, "Round 2 Complete", "Bearish Rebuttal submitted using real LLM reasoning.")
+        self.log_step(session, "Round 2 Complete", "Bearish Rebuttal submitted.")
         return session
-
-if __name__ == "__main__":
-    from shared.models import create_test_session
-    test_session = create_test_session("2330")
-    agent = BearishResearcher()
-    
-    # 測試 Round 1
-    test_session = agent.run(test_session)
-    print(f"Round 1 Bear: {test_session.tier2_debate.round_1.bear_antithesis}")
-    
-    # 手動填入多方 Round 1 以觸發空方 Round 2
-    test_session.tier2_debate.round_1.bull_thesis = "Fake Bull Thesis"
-    test_session = agent.run(test_session)
-    print(f"\nRound 2 Rebuttal: {test_session.tier2_debate.round_2.bear_rebuttal}")

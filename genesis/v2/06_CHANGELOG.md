@@ -9,6 +9,13 @@
 
 ---
 
+## 2026-05-11 - 微調變更
+- [CHANGE] T4.1: 重構 Orchestrator 為 V1/V2 統一進入點。
+  - 用戶原話: "讓V1/2一開始都是調用Orchestrator...由Orchestrator判斷去進行各自的工作流"
+  - 修改內容: 將 V2 啟動邏輯封裝進 Orchestrator.dispatch() 並更新 main.py。
+  - 影響範圍: `Orchestrator`, `main.py`, `ReportAssembler`
+  - PRD 追溯: [REQ-ORCH-01]
+
 ## 2026-05-11 - 初始化
 - [ADD] 啟動 Genesis v2 版本：FinMind 原生化與多策略掃描系統。
 - [ADD] 基於探索報告 `20260511_FinMind_Native_Skill_and_Turnaround_Scanner_Design.md` 啟動設計。

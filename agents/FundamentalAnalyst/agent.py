@@ -2,6 +2,7 @@ import os
 from typing import Dict, Any
 from shared.base_agent import BaseAgent
 from shared.models import AnalysisSession, AnalystOutput
+from shared.data_gateway import gateway
 
 class FundamentalAnalyst(BaseAgent):
     """
@@ -15,9 +16,12 @@ class FundamentalAnalyst(BaseAgent):
     def run(self, session: AnalysisSession) -> AnalysisSession:
         self.log_step(session, "Initialization", f"Starting fundamental analysis for {session.metadata.ticker}")
         
-        # 1. 檢索歷史經驗與事實
+        # 1. 檢索歷史經驗與事實 (結合 DataGateway 獲取最新數據)
         history = self.memory_mgr.get_stock_history(self.agent_name, session.metadata.ticker)
-        facts = self.memory_mgr.get_stock_facts(self.agent_name, session.metadata.ticker)
+        facts = gateway.get_financial_data(session.metadata.ticker)
+        # 加上記憶中的事實作為補充
+        mem_facts = self.memory_mgr.get_stock_facts(self.agent_name, session.metadata.ticker)
+        facts.update({"historical_context": mem_facts})
         
         # 2. 合成 Prompt (結合人格與 SOP)
         prompt_template = self._load_md("Prompt.md")

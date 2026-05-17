@@ -5,6 +5,7 @@ from typing import Dict, Any, Optional
 
 from shared.base_agent import BaseAgent
 from shared.models import AnalysisSession, AnalystOutput
+from shared.data_gateway import gateway
 
 class TechnicalAnalyst(BaseAgent):
     """
@@ -22,8 +23,9 @@ class TechnicalAnalyst(BaseAgent):
         ticker = session.metadata.ticker
         self.log_step(session, "Initialization", f"Running TechnicalAnalyst for {ticker}...")
 
-        # 1. 檢索歷史經驗與事實
+        # 1. 檢索歷史經驗與事實 (結合 DataGateway 獲取最新技術數據)
         history = self.memory_mgr.get_stock_history(self.agent_name, ticker)
+        tech_data = gateway.get_technical_data(ticker)
         
         # 2. 合成 Prompt
         prompt_template = self._load_md("Prompt.md")
@@ -42,6 +44,7 @@ class TechnicalAnalyst(BaseAgent):
         
         ### 當前任務數據:
         Ticker: {ticker}
+        Technical Data: {tech_data}
         History context: {history}
         
         ### 具體執行 SOP:

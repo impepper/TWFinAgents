@@ -1,6 +1,7 @@
 import os
 import json
 from typing import List, Dict, Optional
+from shared.storage import storage
 
 class MemoryManager:
     """
@@ -63,3 +64,22 @@ class MemoryManager:
         with open(path, "w", encoding="utf-8") as f:
             f.write(content)
         print(f"[MemoryManager] Updated Memory.md for {ticker} at {path}")
+
+    def get_v2_insights(self, symbol: str, tags: List[str] = None) -> List[Dict]:
+        """
+        [V2] 從 SQLite 中檢索相關洞察
+        """
+        # 這裡會從 storage.db 的 insight_memory 表中搜尋
+        # 暫時以 symbol 作為主要索引
+        with storage._get_connection() as conn:
+            query = "SELECT * FROM insight_memory WHERE symbol = ?"
+            params = [symbol]
+            
+            if tags:
+                # 簡單的標籤過濾邏輯
+                for tag in tags:
+                    query += " OR tags LIKE ?"
+                    params.append(f"%{tag}%")
+            
+            cursor = conn.execute(query, params)
+            return [dict(row) for row in cursor.fetchall()]
