@@ -73,6 +73,10 @@ class DataGateway:
     def get_standardized_metrics(self, symbol: str) -> dict:
         """嘗試從 Cache 讀取，否則從 API 獲取並寫入 Cache"""
         pass
+
+    def get_finmind_data(self, dataset: str, data_id: str, start_date: Optional[str] = None) -> dict:
+        """調用內置 finmind skill 獲取台美股盤後、籌碼、財報與總經數據作為備用與補充數據源"""
+        pass
 ```
 
 ## 6. 技術選型 (Technology Stack)

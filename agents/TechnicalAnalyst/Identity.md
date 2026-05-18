@@ -15,6 +15,7 @@ team: analyst
 - **API 權限**: 
   - `twstock_mcp`: 讀取 K 線資料、均線、成交量。
   - `yfmcp`: 作為 K 線數據的備援來源。
+  - `finmind`: 作為盤後 K 線、當沖與衍生性商品（期貨/選擇權）的備用與進階數據源。
 - **存取層級**: Tier 1 (Raw Data Analysis)
 - **回報對象**: 
   - `BullishResearcher` (多頭合成)

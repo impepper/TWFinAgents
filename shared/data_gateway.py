@@ -13,7 +13,8 @@ class DataGateway:
     
     LIMITS = {
         "yfinance": 10,  # 每分鐘最多 10 次
-        "twstock": 5     # 每分鐘最多 5 次
+        "twstock": 5,    # 每分鐘最多 5 次
+        "finmind": 10    # 每分鐘最多 10 次 (FinMind API，提供台美股盤後、籌碼、財報與總經數據)
     }
 
     def __init__(self):
@@ -72,6 +73,21 @@ class DataGateway:
             "symbol": symbol,
             "sentiment_score": "0.75",
             "top_news": "AI server demand remains strong."
+        }
+
+    def get_finmind_data(self, dataset: str, data_id: str, start_date: Optional[str] = None) -> Dict[str, Any]:
+        """
+        獲取 FinMind 財經數據 (備用數據源：股市盤後、籌碼、基本面、國際宏觀、衍生性商品)
+        """
+        self._check_rate_limit("finmind")
+        self.storage.log_request("finmind", f"query_{dataset}")
+        
+        # 實際調用內置 finmind skill 的查詢邏輯，此處回傳 Mock 結構供測試與備用
+        return {
+            "dataset": dataset,
+            "data_id": data_id,
+            "status": 200,
+            "source": "finmind_skill"
         }
 
 # 全域單例

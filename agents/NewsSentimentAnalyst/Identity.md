@@ -15,6 +15,7 @@ team: analyst
 - **API 權限**: 
   - `web_search` / `mcp_fetch`: 獲取 PTT 股版、鉅亨網、工商時報、法說會資料等文字內容。
   - `mcp_twstock: get_stock_codes`: 用於實體對齊（公司名稱 → 股票代碼）。
+  - `finmind`: 作為外資/法人進出籌碼面（三大法人、分點進出）與市場價格的交叉驗證數據源。
 - **存取層級**: Tier 1 (Raw Data Analysis)
 - **回報對象**: 
   - `BullishResearcher`

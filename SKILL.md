@@ -8,9 +8,10 @@ description: 台股多智能體分析技能。支援以 Toolkit 模式 (CLI) 或
 本專案具備 **雙重使用模式**，透過多智能體 (Multi-Agent) 協作提供專業的台股量化分析：
 
 1.  **Toolkit 模式 (開發者工具箱)**: 透過終端機執行 `python main.py <ticker>` (V1) 或 `python main_v2.py` (V2)。
-2.  **Skill Mode (Antigravity 智能技能)**: 
-    - **個股研究 (V1)**: 當用戶輸入 `@tw-fin-agents <ticker>` 時，啟動深度研究流程。
-    - **市場掃描 (V2)**: 當用戶輸入 `@tw-fin-agents scan` 或提及「市場掃描/發現潛力股」時，調用 `StrategyAnalyst` 進行板塊挖掘。
+2.  **Skill Mode (Antigravity 智能技能)**:
+    - 當用戶觸發 `@tw-fin-agents` 時，你 (AI Agent) 必須首先扮演 **Orchestrator (總管代理人)** 的角色，進行意圖識別與路由 (Command Router)。
+    - **個股研究 (V1)**: 若意圖為單股分析 (如 `@tw-fin-agents 2330`)，啟動 V1 深度研究流程。
+    - **市場掃描 (V2)**: 若意圖為市場掃描 (如 `@tw-fin-agents scan` 或提及「潛力股」)，必須嚴格切換至 V2 流程。在此流程下，**絕對禁止**加載 V1 相關的 Prompt (如 TechnicalAnalyst 單股分析)，並嚴格遵循 `docs/SCAN_METHODOLOGY.md` 的代理人協作流程。
 
 ## 嚴格操作規範 (Strict Operational Rules)
 
@@ -31,18 +32,24 @@ description: 台股多智能體分析技能。支援以 Toolkit 模式 (CLI) 或
    - Industry Researcher 必須先獲取股票所屬產業，並產出獨立的「產業觀察報告」（格式：`產業觀察_{Ticker}_{產業名稱}_{Date}.md`），篇幅 > 800 字。
 
 3. **輸出規範 (Output Standards)**:
-   - 檔名規範：投資策略_{股票代號}_{公司名稱}_{YYYYMMDD}.md (檔名不含「報告」二字)。
+   - 檔名規範：
+     - 個股投資策略：`投資策略_{股票代號}_{公司名稱}_{YYYYMMDD}.md` (檔名不含「報告」二字)。
+     - 發現潛力股報告：`發現潛力股_{YYYYMMDD}.md`。
    - 報告內 H1 標題：必須包含「報告」二字，例如 # 投資策略報告：{公司名稱} ({股票代號})。
    - 篇幅要求：主體分析 > 500 字，報告摘要 > 200 字 (詳見 docs/STANDARDS.md)。
-   - **結構精準性**: 報告內容必須 1:1 對齊 `shared/templates/investment_report.md.j2`，包含所有的 Meta 欄位（如「投資評分」），**嚴禁自創欄位**。
+   - **V2 專屬篇幅與排版規範 (V2 Standards)**:
+     - **板塊摘要核心邏輯**：`sector_logic` 描述需達約 100 字左右。
+     - **表格寬度控制**：精簡次產業名稱，並強制將理由欄位的分隔符 `|` 替換為 HTML `<br>` 實現自動折行，防止表格過寬。
+     - **產業鏈分析深度**：產業鏈聯動分析 (`industry_insights`) 單項文字描述必須達 250 字以上。
+   - **結構精準性**: 報告內容必須 1:1 對齊 `shared/templates/investment_report.md.j2` (V1) 或 `shared/templates/discovery_report.md.j2` (V2)，包含所有的 Meta 欄位（如「投資評分」），**嚴禁自創欄位**。
    - **格式專業化**: 最終報告嚴禁使用 "Tier 1/2/3" 等術語。日期與結尾資訊行末必須加雙空格確保 PDF 換行。
 
 4. **執行軌跡 (Execution Tracing)**:
    - 必須在 reports/Tracing/ 下記錄 trace_{ticker}.md，詳述工具調用與 Agent 思維跳轉。
 
 5. **V2 隔離原則 (V2 Isolation)**:
-   - 所有 V2 階段的數據必須寫入 `v2/` 子目錄，與 V1 的單股研究文件嚴格隔離。
-   - 掃描任務必須調用 `shared/report_assembler.py` 進行統一報告分發。
+   - 所有 V2 階段的數據必須寫入 `潛力股報告/` 子目錄，與 V1 的單股研究文件嚴格隔離。
+   - 掃描任務必須調用 `shared/report_generator.py` 進行統一報告分發。
    - 歷史洞察 (Insight Memory) 必須存入 SQLite 中央存儲，供後續研究溯源。
 
 ## 核心流程 (Core Workflow)
@@ -61,9 +68,9 @@ description: 台股多智能體分析技能。支援以 Toolkit 模式 (CLI) 或
 - **風險管理員 (Risk Manager)**: 執行審查，擁有最終否決權。
 
 ### 階段 4：V2 全市場掃描 (Strategic Scan)
-- **StrategyAnalyst**: 執行 `strategies/` 下的轉機股或成長股算法，篩選候選清單。
-- **IndustryResearcherV2**: 進行板塊聚類分析，識別「熱點板塊」與資金流向。
-- **ReportAssembler**: 合成《發現潛力股報告》並執行專業 PDF 渲染。
+- **StrategyAnalyst**: 執行 `strategies/` 下的轉機股或成長股算法，篩選候選清單。**若單一主板塊入選超過 15 檔，必須依據評分權重（FCF 自由現金流轉正為核心 3 分）降序排序，擇優保留前 2/3 數量的核心個股。**
+- **IndustryResearcherV2**: 進行板塊聚類分析，識別「熱點板塊」與資金流向。產出核心邏輯約 100 字、產業鏈洞察單項 > 250 字的深度內容。
+- **ReportGenerator**: 合成《發現潛力股報告》並執行專業 PDF 渲染，確保表格理由欄位套用 `<br>` 自動換行以控制寬度。
 
 ## 輸出與報告 (Reporting)
 

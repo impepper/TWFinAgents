@@ -1,13 +1,23 @@
 # 發現潛力股 ({{ date }})
 
-> **分析引擎**: TWFinAgents StrategyAnalyst (V2)
-> **產業專家**: TWFinAgents IndustryResearcher (V2)
-> **篩選策略**: {{ strategy_name }}
-> **報告編號**: {{ report_id }}
+> **分析引擎**: TWFinAgents StrategyAnalyst (V2)  
+> **產業專家**: TWFinAgents SectorAnalyst (V2)  
+> **篩選策略**: {{ strategy_name }}  
+> **報告編號**: {{ report_id }}  
 
 ---
 
-## 📊 一、 熱點板塊摘要 (Sector Heatmap)
+## 🏗️ 一、 熱門產業鏈聯動分析 (Supply Chain Insights)
+{% for insight in industry_insights %}
+### 【{{ insight.title }}】
+- **驅動因素**: {{ insight.driver }}
+- **關鍵觀察**: {{ insight.observation }}
+- **潛在風險**: {{ insight.risk }}
+{% endfor %}
+
+---
+
+## 📊 二、 熱點板塊摘要 (Sector Heatmap)
 本週期市場掃描偵測到以下具備「集體動能」與「產業鏈聯動」特徵的熱點板塊：
 
 {% for sector, stocks in sector_analysis.items() %}
@@ -15,27 +25,38 @@
 - **動能評級**: {% if stocks|length >= 3 %}🔥 強勁 (群聚效應){% else %}⚡ 溫和 (個體轉機){% endif %}
 - **板塊成員**: {{ stocks|join(', ') }}
 - **核心邏輯**: {{ sector_logic.get(sector, "板塊內多家公司展現同步技術面轉強或基本面改善。") }}
+
+#### 📌 產業鏈成員分布與上下游關聯圖
+{{ sector_charts.get(sector, "") }}
+
 {% endfor %}
 
 ---
 
-## 🚀 二、 潛力股名單 (Candidate Details)
-以下為透過 `{{ strategy_name }}` 篩選出的核心候選名單：
+## 🚀 三、 潛力股名單 (Candidate Details)
+以下為透過 `{{ strategy_name }}` 篩選出屬於熱點板塊的核心候選名單：
+
+<style>
+table {
+    width: 100% !important;
+    table-layout: fixed !important;
+    border-collapse: collapse;
+}
+th:nth-child(1), td:nth-child(1) { width: 11% !important; }
+th:nth-child(2), td:nth-child(2) { width: 15% !important; }
+th:nth-child(3), td:nth-child(3) { width: 32% !important; }
+th:nth-child(4), td:nth-child(4) { width: 12% !important; }
+th:nth-child(5), td:nth-child(5) { 
+    width: 30% !important; 
+    font-size: 0.8em !important; 
+    line-height: 1.35 !important; 
+}
+</style>
 
 | 股票代號 | 股票名稱 | 產業板塊 | 目前股價 | 核心篩選理由 |
 | :--- | :--- | :--- | :--- | :--- |
 {% for stock in candidates -%}
 | {{ stock.symbol }} | {{ stock.name }} | {{ stock.sector }} | {{ stock.current_price }} | {{ stock.reason }} |
-{% endfor %}
-
----
-
-## 🏗️ 三、 產業鏈聯動分析 (Supply Chain Insights)
-{% for insight in industry_insights %}
-### 【{{ insight.title }}】
-- **驅動因素**: {{ insight.driver }}
-- **關鍵觀察**: {{ insight.observation }}
-- **潛在風險**: {{ insight.risk }}
 {% endfor %}
 
 ---
@@ -46,4 +67,4 @@
 
 ---
 
-**免責聲明**: 本報告由 TWFinAgents AI 系統自動生成，僅供產業研究與學術討論之用，不構成任何投資建議或買賣邀約。投資人應獨立評估風險並審慎決策。
+**免責聲明**: 本報告由 TWFinAgents AI 系統自動生成，僅供產業研究與學術討論之用，不構成任何投資建議或買賣邀約。投資人應獨立評估風險並審慎決策。  

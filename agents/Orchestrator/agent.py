@@ -1,4 +1,4 @@
-﻿import os
+import os
 import asyncio
 import logging
 from typing import Tuple, List, Dict, Any
@@ -7,7 +7,7 @@ from shared.models import AnalysisSession, create_test_session
 from shared.tier1_engine import Tier1Engine
 from shared.debate_engine import DebateEngine
 from shared.synthesis_engine import SynthesisEngine
-from shared.report_assembler import assembler
+from shared.report_generator import generator
 
 logger = logging.getLogger(__name__)
 
@@ -43,12 +43,12 @@ class Orchestrator(BaseAgent):
         
         # 4. 統一報告組裝 (V2 流程導入)
         # 生成投資建議報告
-        tag_inv = assembler.assemble_investment_report(session)
+        tag_inv = generator.assemble_investment_report(session)
         print(tag_inv) # 輸出 PDF 標籤
         
         # 生成產業觀察報告
         ind_content = session.tier1_data.industry.report
-        tag_ind = assembler.assemble_industry_observation(
+        tag_ind = generator.assemble_industry_observation(
             ticker=ticker,
             industry_name="相關產業",
             content=ind_content
@@ -59,17 +59,17 @@ class Orchestrator(BaseAgent):
 
     def run_v2(self, strategy_name: str = "turnaround") -> str:
         from strategies.turnaround_strategy import TurnaroundStrategy
-        from agents.IndustryResearcher.v2.researcher import IndustryResearcherV2
+        from agents.SectorAnalyst.researcher import SectorAnalyst
         
         print(f"\n[Orchestrator] Starting V2 Market Scan (Strategy: {strategy_name})")
         
         ts = TurnaroundStrategy()
         candidates = ts.filter(None)
         
-        ir = IndustryResearcherV2()
+        ir = SectorAnalyst()
         sectors = ir.analyze_candidates(candidates)
         
-        tag = assembler.assemble_potential_report(candidates, sectors)
+        tag = generator.assemble_potential_report(candidates, sectors)
         return tag
 
     async def dispatch(self, ticker: str = None, mode: str = "auto"):

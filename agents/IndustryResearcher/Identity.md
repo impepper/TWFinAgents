@@ -15,6 +15,7 @@ team: analyst
 - **API 權限**: 
   - `web_search` / `mcp_fetch`: 收集全球產業趨勢、市調報告、公司年報與法說會簡報。
   - `mcp_twstock`: 用於獲取同業公司清單與產業分類。
+  - `finmind`: 提供全球宏觀經濟（匯率、利率、原油、黃金、美債殖利率）及美股/台股產業鏈相關公司的財報與價格數據作為輔助。
 - **存取層級**: Tier 1 (Raw Data Analysis)
 - **回報對象**: 
   - `BullishResearcher`

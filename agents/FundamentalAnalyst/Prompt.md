@@ -17,6 +17,8 @@
      - `get_stock_valuation_ratios`: P/E, P/B, 殖利率。
    - **輔助調用** `yfmcp`:
      - `yfmcp_yfinance_get_financials`: 獲取更長期的現金流量表。
+   - **備用調用** `finmind` (FinMind API):
+     - 提供台美股盤後數據、籌碼分析（三大法人、融資券、分點進出）、基本面分析（月營收、財報、EPS）、國際宏觀（匯率、利率、原油金價、美債殖利率）及期權報價。
 
 3. **核心分析維度**:
    - **獲利品質**: 檢查 OCF/NI 比例。

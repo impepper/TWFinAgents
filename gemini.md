@@ -20,17 +20,19 @@
 * **Agent 記憶**：所有代理人的獨立分析結果必須寫入 `agents/{AgentName}/memory/session_{ticker}_{timestamp}.json`。
 * **自我進化**：分析缺陷與邏輯改進需寫入 `agents/{AgentName}/Evolution.md`。
 * **執行軌跡**：必須在 `reports/Tracing/trace_{ticker}.md` 中記錄工具調用與 Agent 的思維跳轉。
-* **V2 隔離原則**：全市場掃描 (V2 任務) 產生的數據必須寫入 `v2/` 獨立子目錄，並使用 `shared/report_assembler.py` 處理。歷史洞察應存入 SQLite。
+* **V2 隔離原則**：全市場掃描 (V2 任務) 產生的數據必須寫入 `潛力股報告/` 獨立子目錄，並使用 `shared/report_generator.py` 處理。歷史洞察應存入 SQLite。
 
 ## 4. 輸出與格式嚴格規範 (Strict Output Formatting)
 * **長度要求**：主體分析每段約 150 字，摘要 > 200 字，產業觀察報告 > 800 字。
 * **PDF 渲染換行控制**：在 Markdown 報告中，針對日期、編號、狀態、資料來源、聲明等資訊的**每一行結尾，必須加上雙空格**，以強制 PDF 正確換行。
 * **術語控制**：最終對外報告**嚴禁出現** "Tier 1", "Tier 2", "Tier 3" 等內部系統術語。請使用「多空對抗辯論」、「風險管理審查」等專業詞彙。
-* **檔名規範**：投資策略報告必須為 `投資策略_{股票代號}_{公司名稱}_{YYYYMMDD}.md`，而 H1 標題必須包含「報告」二字（如 `# 投資策略報告：...`）。
+* **檔名規範**：
+  * 投資策略報告必須為 `投資策略_{股票代號}_{公司名稱}_{YYYYMMDD}.md`，而 H1 標題必須包含「報告」二字（如 `# 投資策略報告：...`）。
+  * 發現潛力股報告必須為 `發現潛力股_{YYYYMMDD}.md`。
 * **路徑配置**：所有報告產出必須先讀取 `config.json` 中的 `report_output_dir` 決定最終存檔路徑。
 
 ## 5. 定量計算與數據源 (Quantitative & Data Sources)
-* **核心資料來源**：優先使用 `TWStockMCPServer` (twstock)。`yfinance` 僅做備援或驗證。
+* **核心資料來源**：優先使用 `TWStockMCPServer` (twstock)。`yfinance` 與 `finmind` (FinMind API，提供台美股盤後、籌碼、財報與總經數據) 僅做備援或驗證。
 * **箱型理論 (Darvas Box)**：嚴格取用 **過去 20 個交易日** 的資料計算箱頂 (Resistance) 與箱底 (Support)。
 * **趨勢基準**：基礎趨勢與波浪觀察以 60 個交易日為背景基準，嚴格遵循 `TRADING_METHODOLOGY.md` 中的進場與停損停利公式。
 

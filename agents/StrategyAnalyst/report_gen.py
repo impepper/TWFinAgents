@@ -77,11 +77,11 @@ if __name__ == '__main__':
     sys.path.append("c:/My/CodeRepo/TWFinAgents/TWFinAgents-Skill")
     
     from strategies.turnaround_strategy import TurnaroundStrategy
-    from agents.IndustryResearcher.v2.researcher import IndustryResearcherV2
+    from agents.SectorAnalyst.researcher import SectorAnalyst
     
     ts = TurnaroundStrategy()
     candidates = ts.filter(None)
-    ir = IndustryResearcherV2()
+    ir = SectorAnalyst()
     sectors = ir.analyze_candidates(candidates)
     
     gen = PotentialReportGenerator()

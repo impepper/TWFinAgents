@@ -19,6 +19,7 @@ downstream: [Trader, RiskManager]
   - `AnalysisSession`: 讀取 Tier 1 所有數據。
   - `Evolution.md`: 讀取並寫入自身進化紀錄。
   - `Web Search (Search & Fetch)`: 在第 2 輪辯論時調用，用於挖掘利空的深層證據或質疑多頭數據。
+  - `finmind`: 在第 2 輪辯論時調用，用於查詢國際宏觀、籌碼流向或深度財報數據的備用工具。
 - **存取層級**: Tier 2 (Synthesis & Debate)
 
 ## 行為邊界

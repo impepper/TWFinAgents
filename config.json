@@ -7,5 +7,6 @@
     "base_url": "http://localhost:11434/v1",
     "model": "llama3",
     "api_key": "ollama"
-  }
+  },
+  "FINMIND_TOKEN": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoiaW1wZXBwZXIiLCJlbWFpbCI6ImltcGVwcGVyQGdtYWlsLmNvbSIsInRva2VuX3ZlcnNpb24iOjB9.1Q6mSmAbVyQSDV9nBzkFSrH4YEN_1GrV6UjHkx7MJmQ"
 }

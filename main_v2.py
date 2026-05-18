@@ -1,7 +1,11 @@
-﻿import os
+import os
 import sys
+import io
 import logging
-from typing import List, Dict, Any
+
+# 強制設定標準輸出與錯誤輸出為 utf-8，避免 Windows cmd/PowerShell 下 cp950 編碼錯誤
+sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
+sys.stderr = io.TextIOWrapper(sys.stderr.buffer, encoding='utf-8', errors='replace')
 
 # 設定日誌
 logging.basicConfig(level=logging.INFO)
@@ -18,8 +22,8 @@ def run_v2_discovery_flow():
     try:
         # 1. 載入組件
         from strategies.turnaround_strategy import TurnaroundStrategy
-        from agents.IndustryResearcher.v2.researcher import IndustryResearcherV2
-        from shared.report_assembler import assembler
+        from agents.SectorAnalyst.researcher import SectorAnalyst
+        from shared.report_generator import generator
         
         # 2. SA 掃描 (使用轉機股策略)
         print("\n[Step 1] StrategyAnalyst scanning market...")
@@ -27,14 +31,14 @@ def run_v2_discovery_flow():
         candidates = ts.filter(None)
         print(f" -> Found {len(candidates)} candidates.")
         
-        # 3. IR 分析 (板塊挖掘)
-        print("\n[Step 2] IndustryResearcher mining sector patterns...")
-        ir = IndustryResearcherV2()
+        # 3. SectorAnalyst 分析 (板塊挖掘)
+        print("\n[Step 2] SectorAnalyst mining sector patterns...")
+        ir = SectorAnalyst()
         sectors = ir.analyze_candidates(candidates)
         
-        # 4. Assembler 生成報告 (含 PDF 委派標籤)
+        # 4. Generator 生成報告 (含 PDF 委派標籤)
         print("\n[Step 3] Assembling final discovery report...")
-        delegate_tag = assembler.assemble_potential_report(candidates, sectors)
+        delegate_tag = generator.assemble_potential_report(candidates, sectors)
         
         print("\n" + "="*50)
         print("[SUCCESS] Discovery flow completed.")
