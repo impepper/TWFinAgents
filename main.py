@@ -1,5 +1,14 @@
-﻿import sys
+import sys
 import asyncio
+
+# Fix Windows console encoding issues for unicode and emojis
+if sys.platform.startswith('win'):
+    try:
+        sys.stdout.reconfigure(encoding='utf-8')
+        sys.stderr.reconfigure(encoding='utf-8')
+    except AttributeError:
+        pass
+
 from agents.Orchestrator.agent import Orchestrator
 
 async def main():

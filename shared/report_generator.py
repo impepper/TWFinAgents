@@ -1,4 +1,5 @@
 import os
+import re
 import json
 import datetime
 import subprocess
@@ -6,6 +7,18 @@ from typing import List, Dict, Any
 from jinja2 import Template, Environment, FileSystemLoader
 from shared.models import AnalysisSession
 from shared.utils import sanitize_report
+import openpyxl
+from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
+
+def clean_text(text: str) -> str:
+    """清理文字中的 HTML 標籤與不必要換行，以防 Excel 損壞"""
+    if not text:
+        return ""
+    # 去除 HTML 標籤
+    text = re.sub(r'<[^>]+>', '', text)
+    # 去除多餘換行
+    text = text.replace('\r', '').replace('\n', ' ')
+    return text.strip()
 
 class ReportGenerator:
     """
@@ -51,7 +64,7 @@ class ReportGenerator:
         
         content = self.generate_markdown(session)
         date_str = session.metadata.timestamp.split('T')[0].replace("-", "")
-        filename = f"投資建議_{session.metadata.ticker}_{date_str}.md"
+        filename = f"投資策略_{session.metadata.ticker}_{session.metadata.company_name}_{date_str}.md"
         filepath = os.path.join(base_dir, filename)
         
         with open(filepath, "w", encoding="utf-8") as f:
@@ -64,8 +77,155 @@ class ReportGenerator:
             with open(os.path.join(local_dir, filename), "w", encoding="utf-8") as f:
                 f.write(content)
         
+        # 自動將策略報告資訊填入彙整 Excel 之中
+        try:
+            self.append_to_excel_report(session)
+        except Exception as e:
+            print(f"[ReportGenerator] Failed to log report to Excel: {e}")
+        
         self.last_saved_path = filepath
         return filepath
+
+    def append_to_excel_report(self, session: AnalysisSession):
+        """
+        自動將 AnalysisSession 重要數據追加到投資策略報告清點彙整.xlsx 之中
+        """
+        excel_path = os.path.join(self.report_output_dir, "投資策略報告清點彙整.xlsx")
+        
+        # 確保 reports 目錄存在
+        os.makedirs(os.path.dirname(excel_path), exist_ok=True)
+        
+        # 若 Excel 檔案不存在，建立新的一個並加入表頭
+        headers = [
+            "股票代號", "公司名稱", "市場別", "報告日期", 
+            "投資建議摘要（100字內）", "投資評分", "最新價格", 
+            "建議進場價", "目標價 TP1", "目標價 TP2", "停損價 (SL) ", 
+            "投資建議", "風險等級", "報告製作日期"
+        ]
+        
+        if not os.path.exists(excel_path):
+            wb = openpyxl.Workbook()
+            ws = wb.active
+            ws.title = "投資策略報告彙整"
+            ws.views.sheetView[0].showGridLines = True
+            
+            # 設定表頭
+            font_header = Font(name="微軟正黑體", size=11, bold=True, color="FFFFFF")
+            fill_header = PatternFill(start_color="1F497D", end_color="1F497D", fill_type="solid")
+            align_center = Alignment(horizontal="center", vertical="center")
+            border_thin = Border(
+                left=Side(style='thin', color='D9D9D9'),
+                right=Side(style='thin', color='D9D9D9'),
+                top=Side(style='thin', color='D9D9D9'),
+                bottom=Side(style='thin', color='D9D9D9')
+            )
+            ws.append(headers)
+            for col_num in range(1, len(headers) + 1):
+                cell = ws.cell(row=1, column=col_num)
+                cell.font = font_header
+                cell.fill = fill_header
+                cell.alignment = align_center
+                cell.border = border_thin
+            ws.row_dimensions[1].height = 28
+            
+            # 設定欄寬
+            column_widths = {
+                1: 12, 2: 15, 3: 14, 4: 16, 5: 50, 6: 12, 
+                7: 18, 8: 18, 9: 18, 10: 18, 11: 16, 12: 18, 13: 16, 14: 26
+            }
+            for col_idx, width in column_widths.items():
+                from openpyxl.utils import get_column_letter
+                ws.column_dimensions[get_column_letter(col_idx)].width = width
+            wb.save(excel_path)
+        
+        # 載入 Excel 進行追加
+        wb = openpyxl.load_workbook(excel_path)
+        ws = wb.active
+        
+        # 欄位資料擷取與防呆處理
+        trader = session.tier3_synthesis.trader
+        risk = session.tier3_synthesis.risk_manager
+        
+        ticker = session.metadata.ticker
+        company_name = session.metadata.company_name
+        market = "US" if not ticker.isdigit() else "TW"
+        
+        # 報告日期
+        report_date = session.metadata.price_date
+        if not report_date:
+            report_date = session.metadata.timestamp.split('T')[0]
+            
+        # 摘要
+        summary = trader.logic_summary
+        if not summary:
+            summary = "無"
+        summary = clean_text(summary)
+        if len(summary) > 95:
+            summary = summary[:95] + "..."
+            
+        score = trader.investment_score
+        current_price = session.metadata.current_price
+        entry_price = trader.entry_price
+        tp1 = trader.target_price
+        tp2 = "無" # 預設無，後續若 session 支援再升級
+        sl = trader.stop_loss
+        recommendation = trader.recommendation
+        risk_level = risk.risk_level
+        created_date = session.metadata.timestamp
+        
+        rec_data = {
+            "股票代號": ticker,
+            "公司名稱": company_name,
+            "市場別": market,
+            "報告日期": report_date,
+            "投資建議摘要（100字內）": summary,
+            "投資評分": score,
+            "最新價格": current_price,
+            "建議進場價": entry_price,
+            "目標價 TP1": tp1,
+            "目標價 TP2": tp2,
+            "停損價 (SL) ": sl,
+            "投資建議": recommendation,
+            "風險等級": risk_level,
+            "報告製作日期": created_date
+        }
+        
+        curr_row = ws.max_row + 1
+        ws.row_dimensions[curr_row].height = 45
+        
+        font_body = Font(name="微軟正黑體", size=10)
+        align_center = Alignment(horizontal="center", vertical="center")
+        align_left = Alignment(horizontal="left", vertical="center", wrap_text=True)
+        align_right = Alignment(horizontal="right", vertical="center")
+        border_thin = Border(
+            left=Side(style='thin', color='D9D9D9'),
+            right=Side(style='thin', color='D9D9D9'),
+            top=Side(style='thin', color='D9D9D9'),
+            bottom=Side(style='thin', color='D9D9D9')
+        )
+        
+        for col_idx, key in enumerate(headers, start=1):
+            val = rec_data.get(key, "")
+            cell = ws.cell(row=curr_row, column=col_idx, value=val)
+            cell.border = border_thin
+            cell.font = font_body
+            
+            # 根據欄位設定對齊
+            if key in ["股票代號", "公司名稱", "市場別", "報告日期", "投資建議", "風險等級", "報告製作日期"]:
+                cell.alignment = align_center
+            elif key in ["投資建議摘要（100字內）"]:
+                cell.alignment = align_left
+            elif key in ["最新價格", "建議進場價", "目標價 TP1", "目標價 TP2", "停損價 (SL) "]:
+                if isinstance(val, (int, float)):
+                    cell.alignment = align_right
+                    cell.number_format = '#,##0.00'
+                else:
+                    cell.alignment = align_center
+            elif key in ["投資評分"]:
+                cell.alignment = align_center
+                
+        wb.save(excel_path)
+        print(f"[ReportGenerator] Logged session for {ticker} ({company_name}) to Excel at row {curr_row}.")
 
     def save_industry_report(self, ticker: str, industry_name: str, report_content: str, output_dir: str = "reports") -> str:
         """
@@ -135,14 +295,31 @@ class ReportGenerator:
     def convert_to_pdf(self, md_path: str) -> str:
         """
         將 Markdown 轉換為 PDF。
-        [修正協議]: 在 Antigravity 平台內優先使用原生 MCP 委派標籤。
+        [修正協議]: 優先使用本地 md2pdf-mermaid 轉換以支援 Mermaid 渲染，失敗時 Fallback 至平台委派標籤。
         """
         if not os.path.exists(md_path):
             return ""
             
         pdf_path = md_path.replace(".md", ".pdf")
         
-        # 1. 偵測環境：若在 Antigravity 平台內或作為 Skill 執行，使用原生委派標籤
+        # 1. 優先使用本地 md2pdf (HTML/Chromium 引擎) 以完美支援 Mermaid 繪圖
+        try:
+            print(f"[ReportGenerator] Attempting local PDF conversion with md2pdf-mermaid for {md_path}...")
+            # windows 下路徑標準化，避免路徑斜線問題
+            norm_md = os.path.normpath(md_path)
+            norm_pdf = os.path.normpath(pdf_path)
+            cmd = ["md2pdf", norm_md, "-o", norm_pdf, "--engine", "html"]
+            result = subprocess.run(cmd, capture_output=True, text=True)
+            if result.returncode == 0:
+                print(f"[ReportGenerator] Local PDF successfully created with Mermaid support: {pdf_path}")
+                return f"[[NATIVE_PDF_REQUEST: {pdf_path}]]"
+            else:
+                print(f"[ReportGenerator] Local md2pdf failed. Return code: {result.returncode}")
+                print(f"Stdout: {result.stdout}\nStderr: {result.stderr}")
+        except Exception as e:
+            print(f"[ReportGenerator] Local md2pdf execution error: {str(e)}")
+
+        # 2. 備援方案：使用 Antigravity 平台原生 MCP 委派標籤
         is_platform = os.getenv("ANTIGRAVITY_ENV") == "true" or True
         if is_platform:
             try:
@@ -164,19 +341,7 @@ class ReportGenerator:
             except Exception as e:
                 print(f"[ReportGenerator] Delegate preparation failed: {e}")
 
-        # 2. 本地備援方案 (或在 CLI 模式下執行)
-        try:
-            print(f"[ReportGenerator] Attempting local PDF conversion for {md_path}...")
-            result = subprocess.run(["md2pdf", md_path, pdf_path], capture_output=True, text=True)
-            if result.returncode == 0:
-                print(f"[ReportGenerator] Local PDF successfully created: {pdf_path}")
-                return pdf_path
-            else:
-                print(f"[ReportGenerator] Local conversion failed. Error 0x7e (libpango) is common on Windows.")
-                return f"[[NATIVE_PDF_REQUEST: {pdf_path}]]"
-        except Exception as e:
-            print(f"[ReportGenerator] Local PDF conversion error: {str(e)}")
-            return f"[[NATIVE_PDF_REQUEST: {pdf_path}]]"
+        return f"[[NATIVE_PDF_REQUEST: {pdf_path}]]"
 
     def finalize_report(self, filepath: str):
         """

@@ -3,7 +3,7 @@
   "llm_mode": "api",
   "_comment_api_settings": "目前未啟用",
   "api_settings": {
-    "provider": "openai_compatible",
+    "provider": "gemini",
     "base_url": "http://localhost:11434/v1",
     "model": "llama3",
     "api_key": "ollama"

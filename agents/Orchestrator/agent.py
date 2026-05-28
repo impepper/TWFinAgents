@@ -48,9 +48,16 @@ class Orchestrator(BaseAgent):
         
         # 生成產業觀察報告
         ind_content = session.tier1_data.industry.report
+        industry_map = {
+            "COHR": "科學與技術儀器",
+            "NVDA": "半導體與AI加速器",
+            "VST": "獨立電力與再生能源生產商"
+        }
+        industry_name = industry_map.get(ticker.upper(), "相關產業")
+        
         tag_ind = generator.assemble_industry_observation(
             ticker=ticker,
-            industry_name="相關產業",
+            industry_name=industry_name,
             content=ind_content
         )
         print(tag_ind) # 輸出 PDF 標籤

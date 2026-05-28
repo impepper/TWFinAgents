@@ -1,0 +1,25 @@
+{
+  "entities": [
+    { "name": "Market", "type": "Metadata", "necessity": "必须", "description": "標的所屬市場 (TW 或 US)，用於動態路由 DataGateway 邏輯" },
+    { "name": "WebhookService", "type": "常駐服務", "necessity": "必须", "description": "接收外部觸發指令的 API 伺服器" },
+    { "name": "SandboxProcess", "type": "執行緒", "necessity": "必须", "description": "為避免記憶體洩漏與狀態污染，Webhook 拉起 V1 工作流時的獨立沙盒進程 (例如 subprocess)" },
+    { "name": "TaskQueue", "type": "佇列", "necessity": "必须", "description": "控制併發數量的任務佇列，防止打穿外部 API (如 FinMind)" },
+    { "name": "ExcelConsolidator", "type": "模組", "necessity": "必须", "description": "將 SynthesisEngine 產出的結構化數據寫入 Excel 報表" },
+    { "name": "FileLock", "type": "鎖機制", "necessity": "必须", "description": "控制 Excel 並發寫入時的檔案鎖" }
+  ],
+  "flows": [
+    { "from": "ExternalCaller", "action": "發送分析請求", "to": "WebhookService", "data": "Ticker" },
+    { "from": "WebhookService", "action": "排入隊列", "to": "TaskQueue", "data": "Analysis Job" },
+    { "from": "TaskQueue", "action": "沙盒啟動 V1", "to": "SandboxProcess", "data": "CLI Command" },
+    { "from": "Orchestrator", "action": "識別市場", "to": "SessionMetadata", "data": "Market (TW/US)" },
+    { "from": "DataGateway", "action": "依市場路由調用", "to": "ExternalAPIs (twstock/yfmcp/finmind)", "data": "Data Requests" },
+    { "from": "Orchestrator (main_v2.py)", "action": "技術指標二次篩選", "to": "TechnicalAnalyst (DataGateway)", "data": "MA5/MA20, RSI" },
+    { "from": "SynthesisEngine", "action": "傳遞決策參數", "to": "ExcelConsolidator", "data": "TP/SL/Rating" },
+    { "from": "ExcelConsolidator", "action": "鎖定並寫入", "to": "ExcelReport", "data": "Structured Row" }
+  ],
+  "missing_components": [
+    { "component": "Webhook 認證機制", "category": "安全性", "priority": "中", "reason": "需要避免惡意呼叫耗盡系統資源與 API 額度" },
+    { "component": "依賴管理清單 (requirements.txt)", "category": "基礎設施", "priority": "高", "reason": "引入 Webhook (FastAPI) 與 Excel (openpyxl/pandas) 需要嚴格版本控制防止套件漂移" }
+  ],
+  "questions_for_user": []
+}

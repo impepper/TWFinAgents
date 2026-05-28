@@ -1,6 +1,9 @@
 # TWFinAgents Git Ignore
 # Ignore sensitive agent memory (Session data)
-agents/*/memory/*.json
+agents/*/memory/
+
+# Ignore sensitive agent evelution memory
+agents/*/Evolution.md
 
 # Node modules
 node_modules/
@@ -28,3 +31,15 @@ reports/
 
 # Scratch Scripts
 scratch/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Database Files
+*.db
+*.sqlite3
+*.sqlite
+

@@ -44,10 +44,15 @@ description: 台股多智能體分析技能。支援以 Toolkit 模式 (CLI) 或
    - **結構精準性**: 報告內容必須 1:1 對齊 `shared/templates/investment_report.md.j2` (V1) 或 `shared/templates/discovery_report.md.j2` (V2)，包含所有的 Meta 欄位（如「投資評分」），**嚴禁自創欄位**。
    - **格式專業化**: 最終報告嚴禁使用 "Tier 1/2/3" 等術語。日期與結尾資訊行末必須加雙空格確保 PDF 換行。
 
-4. **執行軌跡 (Execution Tracing)**:
+4. **自動彙整 Excel 登錄 (Excel Logging)**:
+   - **[強制登錄]**: 每次產生並儲存策略報告（V1）後，系統必須將其重要欄位追加寫入 `reports/投資策略報告清點彙整.xlsx` 中建立新列。
+   - 登錄的資訊包含：股票代號、公司名稱、市場別（台股 TW / 美股 US）、報告日期、投資建議摘要（100字內）、投資評分、最新價格、建議進場價、目標價 TP1、目標價 TP2、停損價、投資建議、風險等級、報告製作日期（ISO 格式）。
+   - 此操作已由 `ReportGenerator` 的 `append_to_excel_report` 進行自動化處理，系統需確保執行時無報錯。
+
+5. **執行軌跡 (Execution Tracing)**:
    - 必須在 reports/Tracing/ 下記錄 trace_{ticker}.md，詳述工具調用與 Agent 思維跳轉。
 
-5. **V2 隔離原則 (V2 Isolation)**:
+6. **V2 隔離原則 (V2 Isolation)**:
    - 所有 V2 階段的數據必須寫入 `潛力股報告/` 子目錄，與 V1 的單股研究文件嚴格隔離。
    - 掃描任務必須調用 `shared/report_generator.py` 進行統一報告分發。
    - 歷史洞察 (Insight Memory) 必須存入 SQLite 中央存儲，供後續研究溯源。
