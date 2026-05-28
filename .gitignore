@@ -12,6 +12,8 @@ dist/
 # Environment
 .env
 .env.local
+config.json
+config.gemini.json
 
 # IDE
 .vscode/
