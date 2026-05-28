@@ -33,6 +33,8 @@ reports/
 
 # Scratch Scripts
 scratch/
+explore/
+genesis/
 
 # Python Cache
 __pycache__/
