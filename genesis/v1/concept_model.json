@@ -1,0 +1,60 @@
+{
+  "entities": [
+    {
+      "name": "Ticker",
+      "description": "台灣上市櫃股票代碼，分析的核心對象。"
+    },
+    {
+      "name": "Agent",
+      "description": "系統中的獨立工作單元，擁有定義好的角色 (Agent.md)、靈魂 (Soul.md)、特質 (Identity.md) 與指令 (Prompt.md)。"
+    },
+    {
+      "name": "Tier",
+      "description": "Agent 的邏輯分層，分為數據採集 (Tier 1)、對抗式辯論 (Tier 2) 與決策合成 (Tier 3)。"
+    },
+    {
+      "name": "Session",
+      "description": "單次針對特定 Ticker 的完整分析流程實例。"
+    },
+    {
+      "name": "Evolution",
+      "description": "Agent 的持久化記憶，記錄過往 Session 的進化軌跡。"
+    },
+    {
+      "name": "Protocol",
+      "description": "Agent 間通訊的標準格式與傳輸機制。"
+    },
+    {
+      "name": "Report",
+      "description": "最終產出的分析結果，包含投資策略報告與產業觀察報告。"
+    },
+    {
+      "name": "Trace",
+      "description": "工具調用的執行蹤跡，用於審計與流程透明化。"
+    }
+  ],
+  "flows": [
+    {
+      "name": "Data Gathering Flow",
+      "description": "四路分析師並行採集基本面、技術面、新聞情緒與產業數據。"
+    },
+    {
+      "name": "Adversarial Debate Flow",
+      "description": "看多與看空研究員基於採集數據進行深度辯論。"
+    },
+    {
+      "name": "Decision Flow",
+      "description": "交易員提案，風控員執行四道硬邊界檢查並做最終決定。"
+    }
+  ],
+  "missing": [
+    {
+      "name": "Unified Configuration Management",
+      "description": "目前配置分散在 config.json 與各個 MD 文件中，缺乏統一管理的 Dev Spec。"
+    },
+    {
+      "name": "Dependency Lock",
+      "description": "缺乏標準的 Python 環境鎖定機制。"
+    }
+  ]
+}

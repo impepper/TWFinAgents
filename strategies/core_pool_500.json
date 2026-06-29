@@ -1,0 +1,3502 @@
+[
+  {
+    "stock_id": "1471",
+    "stock_name": "首利",
+    "industry_category": "電子工業",
+    "sector": "電子代工與週邊",
+    "sub_sector": "電子零組件與系統"
+  },
+  {
+    "stock_id": "1582",
+    "stock_name": "信錦",
+    "industry_category": "電子工業",
+    "sector": "電機機械",
+    "sub_sector": "顯示器底座與軸承龍頭"
+  },
+  {
+    "stock_id": "2302",
+    "stock_name": "麗正",
+    "industry_category": "電子工業",
+    "sector": "電子代工與週邊",
+    "sub_sector": "電子零組件與系統"
+  },
+  {
+    "stock_id": "2305",
+    "stock_name": "全友",
+    "industry_category": "電子工業",
+    "sector": "電子代工與週邊",
+    "sub_sector": "電子零組件與系統"
+  },
+  {
+    "stock_id": "2308",
+    "stock_name": "台達電",
+    "industry_category": "電子工業",
+    "sector": "電子零組件",
+    "sub_sector": "AI伺服器電源與水冷散熱龍頭"
+  },
+  {
+    "stock_id": "2313",
+    "stock_name": "華通",
+    "industry_category": "電子工業",
+    "sector": "電子零組件",
+    "sub_sector": "HDI板與低軌衛星PCB龍頭"
+  },
+  {
+    "stock_id": "2324",
+    "stock_name": "仁寶",
+    "industry_category": "電子工業",
+    "sector": "電腦設備",
+    "sub_sector": "AI PC與伺服器代工"
+  },
+  {
+    "stock_id": "2327",
+    "stock_name": "國巨*",
+    "industry_category": "電子工業",
+    "sector": "電子零組件",
+    "sub_sector": "全球被動元件積層陶瓷電容龍頭"
+  },
+  {
+    "stock_id": "2328",
+    "stock_name": "廣宇",
+    "industry_category": "電子工業",
+    "sector": "電子代工與週邊",
+    "sub_sector": "電子零組件與系統"
+  },
+  {
+    "stock_id": "2331",
+    "stock_name": "精英",
+    "industry_category": "電子工業",
+    "sector": "電子代工與週邊",
+    "sub_sector": "電子零組件與系統"
+  },
+  {
+    "stock_id": "2347",
+    "stock_name": "聯強",
+    "industry_category": "電子工業",
+    "sector": "電子代工與週邊",
+    "sub_sector": "電子零組件與系統"
+  },
+  {
+    "stock_id": "2351",
+    "stock_name": "順德",
+    "industry_category": "電子工業",
+    "sector": "半導體",
+    "sub_sector": "功率半導體導線架龍頭"
+  },
+  {
+    "stock_id": "2355",
+    "stock_name": "敬鵬",
+    "industry_category": "電子工業",
+    "sector": "電子代工與週邊",
+    "sub_sector": "電子零組件與系統"
+  },
+  {
+    "stock_id": "2356",
+    "stock_name": "英業達",
+    "industry_category": "電子工業",
+    "sector": "電腦設備",
+    "sub_sector": "AI伺服器主機板大廠"
+  },
+  {
+    "stock_id": "2357",
+    "stock_name": "華碩",
+    "industry_category": "電子工業",
+    "sector": "電腦設備",
+    "sub_sector": "AI PC與伺服器品牌"
+  },
+  {
+    "stock_id": "2303",
+    "stock_name": "聯電",
+    "industry_category": "半導體業",
+    "sector": "半導體",
+    "sub_sector": "成熟製程代工"
+  },
+  {
+    "stock_id": "2311",
+    "stock_name": "日月光",
+    "industry_category": "半導體業",
+    "sector": "半導體",
+    "sub_sector": "半導體製程與零組件"
+  },
+  {
+    "stock_id": "2325",
+    "stock_name": "矽品",
+    "industry_category": "半導體業",
+    "sector": "半導體",
+    "sub_sector": "半導體製程與零組件"
+  },
+  {
+    "stock_id": "2329",
+    "stock_name": "華泰",
+    "industry_category": "半導體業",
+    "sector": "半導體",
+    "sub_sector": "半導體製程與零組件"
+  },
+  {
+    "stock_id": "2330",
+    "stock_name": "台積電",
+    "industry_category": "半導體業",
+    "sector": "半導體",
+    "sub_sector": "先進製程代工龍頭"
+  },
+  {
+    "stock_id": "2337",
+    "stock_name": "旺宏",
+    "industry_category": "半導體業",
+    "sector": "半導體",
+    "sub_sector": "半導體製程與零組件"
+  },
+  {
+    "stock_id": "2338",
+    "stock_name": "光罩",
+    "industry_category": "半導體業",
+    "sector": "半導體",
+    "sub_sector": "半導體製程與零組件"
+  },
+  {
+    "stock_id": "2342",
+    "stock_name": "茂矽",
+    "industry_category": "半導體業",
+    "sector": "半導體",
+    "sub_sector": "半導體製程與零組件"
+  },
+  {
+    "stock_id": "2344",
+    "stock_name": "華邦電",
+    "industry_category": "半導體業",
+    "sector": "半導體",
+    "sub_sector": "利基型記憶體"
+  },
+  {
+    "stock_id": "2363",
+    "stock_name": "矽統",
+    "industry_category": "半導體業",
+    "sector": "半導體",
+    "sub_sector": "半導體製程與零組件"
+  },
+  {
+    "stock_id": "2369",
+    "stock_name": "菱生",
+    "industry_category": "半導體業",
+    "sector": "半導體",
+    "sub_sector": "半導體製程與零組件"
+  },
+  {
+    "stock_id": "2379",
+    "stock_name": "瑞昱",
+    "industry_category": "半導體業",
+    "sector": "半導體",
+    "sub_sector": "網通IC設計龍頭"
+  },
+  {
+    "stock_id": "2388",
+    "stock_name": "威盛",
+    "industry_category": "半導體業",
+    "sector": "半導體",
+    "sub_sector": "半導體製程與零組件"
+  },
+  {
+    "stock_id": "2401",
+    "stock_name": "凌陽",
+    "industry_category": "半導體業",
+    "sector": "半導體",
+    "sub_sector": "車用與多媒體IC"
+  },
+  {
+    "stock_id": "2408",
+    "stock_name": "南亞科",
+    "industry_category": "半導體業",
+    "sector": "半導體",
+    "sub_sector": "DRAM記憶體"
+  },
+  {
+    "stock_id": "1336",
+    "stock_name": "台翰",
+    "industry_category": "電子零組件業",
+    "sector": "電子零組件",
+    "sub_sector": "電子零組件與材料"
+  },
+  {
+    "stock_id": "1595",
+    "stock_name": "川寶",
+    "industry_category": "電子零組件業",
+    "sector": "電子零組件",
+    "sub_sector": "電子零組件與材料"
+  },
+  {
+    "stock_id": "1815",
+    "stock_name": "富喬",
+    "industry_category": "電子零組件業",
+    "sector": "電子零組件",
+    "sub_sector": "電子零組件與材料"
+  },
+  {
+    "stock_id": "2059",
+    "stock_name": "川湖",
+    "industry_category": "電子零組件業",
+    "sector": "電子零組件",
+    "sub_sector": "AI伺服器導軌全球龍頭"
+  },
+  {
+    "stock_id": "2316",
+    "stock_name": "楠梓電",
+    "industry_category": "電子零組件業",
+    "sector": "電子零組件",
+    "sub_sector": "電子零組件與材料"
+  },
+  {
+    "stock_id": "2392",
+    "stock_name": "正崴",
+    "industry_category": "電子零組件業",
+    "sector": "電子零組件",
+    "sub_sector": "電子零組件與材料"
+  },
+  {
+    "stock_id": "2431",
+    "stock_name": "聯昌",
+    "industry_category": "電子零組件業",
+    "sector": "電子零組件",
+    "sub_sector": "電子零組件與材料"
+  },
+  {
+    "stock_id": "2456",
+    "stock_name": "奇力新",
+    "industry_category": "電子零組件業",
+    "sector": "電子零組件",
+    "sub_sector": "電子零組件與材料"
+  },
+  {
+    "stock_id": "2472",
+    "stock_name": "立隆電",
+    "industry_category": "電子零組件業",
+    "sector": "電子零組件",
+    "sub_sector": "電子零組件與材料"
+  },
+  {
+    "stock_id": "2476",
+    "stock_name": "鉅祥",
+    "industry_category": "電子零組件業",
+    "sector": "電子零組件",
+    "sub_sector": "電子零組件與材料"
+  },
+  {
+    "stock_id": "3021",
+    "stock_name": "鴻名",
+    "industry_category": "電子零組件業",
+    "sector": "電子零組件",
+    "sub_sector": "電子零組件與材料"
+  },
+  {
+    "stock_id": "3044",
+    "stock_name": "健鼎",
+    "industry_category": "電子零組件業",
+    "sector": "電子零組件",
+    "sub_sector": "伺服器與記憶體模組PCB"
+  },
+  {
+    "stock_id": "3078",
+    "stock_name": "僑威",
+    "industry_category": "電子零組件業",
+    "sector": "電子零組件",
+    "sub_sector": "電子零組件與材料"
+  },
+  {
+    "stock_id": "3090",
+    "stock_name": "日電貿",
+    "industry_category": "電子零組件業",
+    "sector": "電子零組件",
+    "sub_sector": "被動元件通路龍頭"
+  },
+  {
+    "stock_id": "3092",
+    "stock_name": "鴻碩",
+    "industry_category": "電子零組件業",
+    "sector": "電子零組件",
+    "sub_sector": "連接線材"
+  },
+  {
+    "stock_id": "2323",
+    "stock_name": "中環",
+    "industry_category": "光電業",
+    "sector": "光電",
+    "sub_sector": "光學鏡頭與光電元件"
+  },
+  {
+    "stock_id": "2349",
+    "stock_name": "錸德",
+    "industry_category": "光電業",
+    "sector": "光電",
+    "sub_sector": "光學鏡頭與光電元件"
+  },
+  {
+    "stock_id": "2374",
+    "stock_name": "佳能",
+    "industry_category": "光電業",
+    "sector": "光電",
+    "sub_sector": "光學鏡頭與光電元件"
+  },
+  {
+    "stock_id": "2406",
+    "stock_name": "國碩",
+    "industry_category": "光電業",
+    "sector": "光電",
+    "sub_sector": "光學鏡頭與光電元件"
+  },
+  {
+    "stock_id": "2409",
+    "stock_name": "友達",
+    "industry_category": "光電業",
+    "sector": "光電",
+    "sub_sector": "MicroLED與車用面板"
+  },
+  {
+    "stock_id": "2426",
+    "stock_name": "鼎元",
+    "industry_category": "光電業",
+    "sector": "光電",
+    "sub_sector": "AI零組件與半導體設備"
+  },
+  {
+    "stock_id": "2438",
+    "stock_name": "翔耀",
+    "industry_category": "光電業",
+    "sector": "光電",
+    "sub_sector": "光學鏡頭與光電元件"
+  },
+  {
+    "stock_id": "2448",
+    "stock_name": "晶電",
+    "industry_category": "光電業",
+    "sector": "光電",
+    "sub_sector": "光學鏡頭與光電元件"
+  },
+  {
+    "stock_id": "2466",
+    "stock_name": "冠西電",
+    "industry_category": "光電業",
+    "sector": "光電",
+    "sub_sector": "光學鏡頭與光電元件"
+  },
+  {
+    "stock_id": "2475",
+    "stock_name": "華映",
+    "industry_category": "光電業",
+    "sector": "光電",
+    "sub_sector": "光學鏡頭與光電元件"
+  },
+  {
+    "stock_id": "2486",
+    "stock_name": "一詮",
+    "industry_category": "光電業",
+    "sector": "光電",
+    "sub_sector": "光學鏡頭與光電元件"
+  },
+  {
+    "stock_id": "2489",
+    "stock_name": "瑞軒",
+    "industry_category": "光電業",
+    "sector": "光電",
+    "sub_sector": "光學鏡頭與光電元件"
+  },
+  {
+    "stock_id": "2491",
+    "stock_name": "吉祥全",
+    "industry_category": "光電業",
+    "sector": "光電",
+    "sub_sector": "光學鏡頭與光電元件"
+  },
+  {
+    "stock_id": "2499",
+    "stock_name": "東貝",
+    "industry_category": "光電業",
+    "sector": "光電",
+    "sub_sector": "光學鏡頭與光電元件"
+  },
+  {
+    "stock_id": "3008",
+    "stock_name": "大立光",
+    "industry_category": "光電業",
+    "sector": "光電",
+    "sub_sector": "高階智慧手機鏡頭全球龍頭"
+  },
+  {
+    "stock_id": "1503",
+    "stock_name": "士電",
+    "industry_category": "電機機械",
+    "sector": "電機機械",
+    "sub_sector": "變壓器與重電工程大廠"
+  },
+  {
+    "stock_id": "1504",
+    "stock_name": "東元",
+    "industry_category": "電機機械",
+    "sector": "電機機械",
+    "sub_sector": "工業馬達與微電網龍頭"
+  },
+  {
+    "stock_id": "1506",
+    "stock_name": "正道",
+    "industry_category": "電機機械",
+    "sector": "電機機械",
+    "sub_sector": "電機與自動化設備"
+  },
+  {
+    "stock_id": "1507",
+    "stock_name": "永大",
+    "industry_category": "電機機械",
+    "sector": "電機機械",
+    "sub_sector": "電機與自動化設備"
+  },
+  {
+    "stock_id": "1513",
+    "stock_name": "中興電",
+    "industry_category": "電機機械",
+    "sector": "電機機械",
+    "sub_sector": "GIS重電設備與氫能龍頭"
+  },
+  {
+    "stock_id": "1514",
+    "stock_name": "亞力",
+    "industry_category": "電機機械",
+    "sector": "電機機械",
+    "sub_sector": "台電強韌網設備大廠"
+  },
+  {
+    "stock_id": "1515",
+    "stock_name": "力山",
+    "industry_category": "電機機械",
+    "sector": "電機機械",
+    "sub_sector": "電機與自動化設備"
+  },
+  {
+    "stock_id": "1517",
+    "stock_name": "利奇",
+    "industry_category": "電機機械",
+    "sector": "電機機械",
+    "sub_sector": "電機與自動化設備"
+  },
+  {
+    "stock_id": "1519",
+    "stock_name": "華城",
+    "industry_category": "電機機械",
+    "sector": "電機機械",
+    "sub_sector": "外銷變壓器與重電龍頭"
+  },
+  {
+    "stock_id": "1526",
+    "stock_name": "日馳",
+    "industry_category": "電機機械",
+    "sector": "電機機械",
+    "sub_sector": "電機與自動化設備"
+  },
+  {
+    "stock_id": "1527",
+    "stock_name": "鑽全",
+    "industry_category": "電機機械",
+    "sector": "電機機械",
+    "sub_sector": "氣動打釘機全球大廠"
+  },
+  {
+    "stock_id": "1528",
+    "stock_name": "恩德",
+    "industry_category": "電機機械",
+    "sector": "電機機械",
+    "sub_sector": "電機與自動化設備"
+  },
+  {
+    "stock_id": "1529",
+    "stock_name": "樂事綠能",
+    "industry_category": "電機機械",
+    "sector": "電機機械",
+    "sub_sector": "電機與自動化設備"
+  },
+  {
+    "stock_id": "1530",
+    "stock_name": "亞崴",
+    "industry_category": "電機機械",
+    "sector": "電機機械",
+    "sub_sector": "大型龍門機與工具機"
+  },
+  {
+    "stock_id": "1531",
+    "stock_name": "高林股",
+    "industry_category": "電機機械",
+    "sector": "電機機械",
+    "sub_sector": "電機與自動化設備"
+  },
+  {
+    "stock_id": "1565",
+    "stock_name": "精華",
+    "industry_category": "生技醫療業",
+    "sector": "生技醫療",
+    "sub_sector": "製藥與醫療器材"
+  },
+  {
+    "stock_id": "1777",
+    "stock_name": "生泰",
+    "industry_category": "生技醫療業",
+    "sector": "生技醫療",
+    "sub_sector": "製藥與醫療器材"
+  },
+  {
+    "stock_id": "1781",
+    "stock_name": "合世",
+    "industry_category": "生技醫療業",
+    "sector": "生技醫療",
+    "sub_sector": "製藥與醫療器材"
+  },
+  {
+    "stock_id": "1784",
+    "stock_name": "訊聯",
+    "industry_category": "生技醫療業",
+    "sector": "生技醫療",
+    "sub_sector": "製藥與醫療器材"
+  },
+  {
+    "stock_id": "1788",
+    "stock_name": "杏昌",
+    "industry_category": "生技醫療業",
+    "sector": "生技醫療",
+    "sub_sector": "製藥與醫療器材"
+  },
+  {
+    "stock_id": "1799",
+    "stock_name": "易威",
+    "industry_category": "生技醫療業",
+    "sector": "生技醫療",
+    "sub_sector": "製藥與醫療器材"
+  },
+  {
+    "stock_id": "1813",
+    "stock_name": "寶利徠",
+    "industry_category": "生技醫療業",
+    "sector": "生技醫療",
+    "sub_sector": "製藥與醫療器材"
+  },
+  {
+    "stock_id": "3118",
+    "stock_name": "進階",
+    "industry_category": "生技醫療業",
+    "sector": "生技醫療",
+    "sub_sector": "製藥與醫療器材"
+  },
+  {
+    "stock_id": "3176",
+    "stock_name": "基亞",
+    "industry_category": "生技醫療業",
+    "sector": "生技醫療",
+    "sub_sector": "製藥與醫療器材"
+  },
+  {
+    "stock_id": "3205",
+    "stock_name": "佰研",
+    "industry_category": "生技醫療業",
+    "sector": "生技醫療",
+    "sub_sector": "製藥與醫療器材"
+  },
+  {
+    "stock_id": "3218",
+    "stock_name": "大學光",
+    "industry_category": "生技醫療業",
+    "sector": "生技醫療",
+    "sub_sector": "製藥與醫療器材"
+  },
+  {
+    "stock_id": "4102",
+    "stock_name": "永日",
+    "industry_category": "生技醫療業",
+    "sector": "生技醫療",
+    "sub_sector": "製藥與醫療器材"
+  },
+  {
+    "stock_id": "4105",
+    "stock_name": "東洋",
+    "industry_category": "生技醫療業",
+    "sector": "生技醫療",
+    "sub_sector": "製藥與醫療器材"
+  },
+  {
+    "stock_id": "4107",
+    "stock_name": "邦特",
+    "industry_category": "生技醫療業",
+    "sector": "生技醫療",
+    "sub_sector": "血液透析與TPU高階導管"
+  },
+  {
+    "stock_id": "4109",
+    "stock_name": "加捷生醫",
+    "industry_category": "生技醫療業",
+    "sector": "生技醫療",
+    "sub_sector": "製藥與醫療器材"
+  },
+  {
+    "stock_id": "1262",
+    "stock_name": "綠悅-KY",
+    "industry_category": "其他",
+    "sector": "其他",
+    "sub_sector": "其他相關產業鏈"
+  },
+  {
+    "stock_id": "1342",
+    "stock_name": "八貫",
+    "industry_category": "其他",
+    "sector": "其他",
+    "sub_sector": "其他相關產業鏈"
+  },
+  {
+    "stock_id": "1416",
+    "stock_name": "廣豐",
+    "industry_category": "其他",
+    "sector": "其他",
+    "sub_sector": "其他相關產業鏈"
+  },
+  {
+    "stock_id": "1435",
+    "stock_name": "中福",
+    "industry_category": "其他",
+    "sector": "其他",
+    "sub_sector": "其他相關產業鏈"
+  },
+  {
+    "stock_id": "1437",
+    "stock_name": "勤益控",
+    "industry_category": "其他",
+    "sector": "其他",
+    "sub_sector": "其他相關產業鏈"
+  },
+  {
+    "stock_id": "1516",
+    "stock_name": "川飛",
+    "industry_category": "其他",
+    "sector": "其他",
+    "sub_sector": "其他相關產業鏈"
+  },
+  {
+    "stock_id": "1584",
+    "stock_name": "精剛",
+    "industry_category": "其他",
+    "sector": "其他",
+    "sub_sector": "其他相關產業鏈"
+  },
+  {
+    "stock_id": "2221",
+    "stock_name": "大甲",
+    "industry_category": "其他",
+    "sector": "其他",
+    "sub_sector": "其他相關產業鏈"
+  },
+  {
+    "stock_id": "2348",
+    "stock_name": "海悅",
+    "industry_category": "其他",
+    "sector": "其他",
+    "sub_sector": "其他相關產業鏈"
+  },
+  {
+    "stock_id": "2358",
+    "stock_name": "廷鑫",
+    "industry_category": "其他",
+    "sector": "其他",
+    "sub_sector": "其他相關產業鏈"
+  },
+  {
+    "stock_id": "2443",
+    "stock_name": "昶虹",
+    "industry_category": "其他",
+    "sector": "其他",
+    "sub_sector": "其他相關產業鏈"
+  },
+  {
+    "stock_id": "2496",
+    "stock_name": "卓越",
+    "industry_category": "其他",
+    "sector": "其他",
+    "sub_sector": "其他相關產業鏈"
+  },
+  {
+    "stock_id": "2514",
+    "stock_name": "龍邦",
+    "industry_category": "其他",
+    "sector": "其他",
+    "sub_sector": "其他相關產業鏈"
+  },
+  {
+    "stock_id": "2904",
+    "stock_name": "匯僑",
+    "industry_category": "其他",
+    "sector": "其他",
+    "sub_sector": "其他相關產業鏈"
+  },
+  {
+    "stock_id": "3040",
+    "stock_name": "遠見",
+    "industry_category": "其他",
+    "sector": "其他",
+    "sub_sector": "其他相關產業鏈"
+  },
+  {
+    "stock_id": "2314",
+    "stock_name": "台揚",
+    "industry_category": "通信網路業",
+    "sector": "通信網路",
+    "sub_sector": "網通設備與通訊模組"
+  },
+  {
+    "stock_id": "2321",
+    "stock_name": "東訊",
+    "industry_category": "通信網路業",
+    "sector": "通信網路",
+    "sub_sector": "網通設備與通訊模組"
+  },
+  {
+    "stock_id": "2332",
+    "stock_name": "友訊",
+    "industry_category": "通信網路業",
+    "sector": "通信網路",
+    "sub_sector": "網通設備與通訊模組"
+  },
+  {
+    "stock_id": "2345",
+    "stock_name": "智邦",
+    "industry_category": "通信網路業",
+    "sector": "通信網路",
+    "sub_sector": "800G高階AI白牌交換器龍頭"
+  },
+  {
+    "stock_id": "2412",
+    "stock_name": "中華電",
+    "industry_category": "通信網路業",
+    "sector": "通信網路",
+    "sub_sector": "國內電信固網龍頭"
+  },
+  {
+    "stock_id": "2419",
+    "stock_name": "仲琦",
+    "industry_category": "通信網路業",
+    "sector": "通信網路",
+    "sub_sector": "有線電視與寬頻網通設備"
+  },
+  {
+    "stock_id": "2439",
+    "stock_name": "美律",
+    "industry_category": "通信網路業",
+    "sector": "電子零組件",
+    "sub_sector": "電聲元件與耳機大廠"
+  },
+  {
+    "stock_id": "2444",
+    "stock_name": "兆勁",
+    "industry_category": "通信網路業",
+    "sector": "通信網路",
+    "sub_sector": "網通設備與通訊模組"
+  },
+  {
+    "stock_id": "2450",
+    "stock_name": "神腦",
+    "industry_category": "通信網路業",
+    "sector": "通信網路",
+    "sub_sector": "網通設備與通訊模組"
+  },
+  {
+    "stock_id": "2485",
+    "stock_name": "兆赫",
+    "industry_category": "通信網路業",
+    "sector": "通信網路",
+    "sub_sector": "衛星通訊與有線電視設備"
+  },
+  {
+    "stock_id": "2498",
+    "stock_name": "宏達電",
+    "industry_category": "通信網路業",
+    "sector": "通信網路",
+    "sub_sector": "網通設備與通訊模組"
+  },
+  {
+    "stock_id": "3025",
+    "stock_name": "星通",
+    "industry_category": "通信網路業",
+    "sector": "通信網路",
+    "sub_sector": "網通設備與通訊模組"
+  },
+  {
+    "stock_id": "3062",
+    "stock_name": "建漢",
+    "industry_category": "通信網路業",
+    "sector": "通信網路",
+    "sub_sector": "網通與低軌衛星設備"
+  },
+  {
+    "stock_id": "3081",
+    "stock_name": "聯亞",
+    "industry_category": "通信網路業",
+    "sector": "通信網路",
+    "sub_sector": "矽光子光通訊磊晶大廠"
+  },
+  {
+    "stock_id": "3095",
+    "stock_name": "及成",
+    "industry_category": "通信網路業",
+    "sector": "通信網路",
+    "sub_sector": "網通設備與通訊模組"
+  },
+  {
+    "stock_id": "1316",
+    "stock_name": "上曜",
+    "industry_category": "建材營造",
+    "sector": "建材營造",
+    "sub_sector": "營建與地產開發"
+  },
+  {
+    "stock_id": "1436",
+    "stock_name": "華友聯",
+    "industry_category": "建材營造",
+    "sector": "建材營造",
+    "sub_sector": "營建與地產開發"
+  },
+  {
+    "stock_id": "1438",
+    "stock_name": "三地開發",
+    "industry_category": "建材營造",
+    "sector": "建材營造",
+    "sub_sector": "營建與地產開發"
+  },
+  {
+    "stock_id": "1442",
+    "stock_name": "名軒",
+    "industry_category": "建材營造",
+    "sector": "建材營造",
+    "sub_sector": "營建與地產開發"
+  },
+  {
+    "stock_id": "1805",
+    "stock_name": "寶徠",
+    "industry_category": "建材營造",
+    "sector": "建材營造",
+    "sub_sector": "營建與地產開發"
+  },
+  {
+    "stock_id": "1808",
+    "stock_name": "潤隆",
+    "industry_category": "建材營造",
+    "sector": "建材營造",
+    "sub_sector": "營建與地產開發"
+  },
+  {
+    "stock_id": "2501",
+    "stock_name": "國建",
+    "industry_category": "建材營造",
+    "sector": "建材營造",
+    "sub_sector": "老牌品牌建商與地產開發"
+  },
+  {
+    "stock_id": "2504",
+    "stock_name": "國產",
+    "industry_category": "建材營造",
+    "sector": "建材營造",
+    "sub_sector": "預拌混凝土國內龍頭"
+  },
+  {
+    "stock_id": "2505",
+    "stock_name": "國揚",
+    "industry_category": "建材營造",
+    "sector": "建材營造",
+    "sub_sector": "營建與地產開發"
+  },
+  {
+    "stock_id": "2506",
+    "stock_name": "太設",
+    "industry_category": "建材營造",
+    "sector": "建材營造",
+    "sub_sector": "營建與地產開發"
+  },
+  {
+    "stock_id": "2509",
+    "stock_name": "全坤建",
+    "industry_category": "建材營造",
+    "sector": "建材營造",
+    "sub_sector": "營建與地產開發"
+  },
+  {
+    "stock_id": "2511",
+    "stock_name": "太子",
+    "industry_category": "建材營造",
+    "sector": "建材營造",
+    "sub_sector": "營建與地產開發"
+  },
+  {
+    "stock_id": "2515",
+    "stock_name": "中工",
+    "industry_category": "建材營造",
+    "sector": "建材營造",
+    "sub_sector": "營建與地產開發"
+  },
+  {
+    "stock_id": "2516",
+    "stock_name": "新建",
+    "industry_category": "建材營造",
+    "sector": "建材營造",
+    "sub_sector": "營建與地產開發"
+  },
+  {
+    "stock_id": "2520",
+    "stock_name": "冠德",
+    "industry_category": "建材營造",
+    "sector": "建材營造",
+    "sub_sector": "捷運共構與環球購物中心"
+  },
+  {
+    "stock_id": "1569",
+    "stock_name": "濱川",
+    "industry_category": "電腦及週邊設備業",
+    "sector": "電腦及週邊設備",
+    "sub_sector": "電腦設備與週邊"
+  },
+  {
+    "stock_id": "2301",
+    "stock_name": "光寶科",
+    "industry_category": "電腦及週邊設備業",
+    "sector": "電子零組件",
+    "sub_sector": "AI伺服器電源大廠"
+  },
+  {
+    "stock_id": "2352",
+    "stock_name": "佳世達",
+    "industry_category": "電腦及週邊設備業",
+    "sector": "電腦及週邊設備",
+    "sub_sector": "電腦設備與週邊"
+  },
+  {
+    "stock_id": "2353",
+    "stock_name": "宏碁",
+    "industry_category": "電腦及週邊設備業",
+    "sector": "電腦設備",
+    "sub_sector": "AI PC國際品牌"
+  },
+  {
+    "stock_id": "2405",
+    "stock_name": "輔信",
+    "industry_category": "電腦及週邊設備業",
+    "sector": "電腦及週邊設備",
+    "sub_sector": "電腦設備與週邊"
+  },
+  {
+    "stock_id": "3002",
+    "stock_name": "歐格",
+    "industry_category": "電腦及週邊設備業",
+    "sector": "電腦及週邊設備",
+    "sub_sector": "電腦設備與週邊"
+  },
+  {
+    "stock_id": "3046",
+    "stock_name": "建碁",
+    "industry_category": "電腦及週邊設備業",
+    "sector": "電腦及週邊設備",
+    "sub_sector": "電腦設備與週邊"
+  },
+  {
+    "stock_id": "3071",
+    "stock_name": "協禧",
+    "industry_category": "電腦及週邊設備業",
+    "sector": "電腦及週邊設備",
+    "sub_sector": "電腦設備與週邊"
+  },
+  {
+    "stock_id": "3088",
+    "stock_name": "艾訊",
+    "industry_category": "電腦及週邊設備業",
+    "sector": "電腦及週邊設備",
+    "sub_sector": "電腦設備與週邊"
+  },
+  {
+    "stock_id": "3211",
+    "stock_name": "順達",
+    "industry_category": "電腦及週邊設備業",
+    "sector": "電腦及週邊設備",
+    "sub_sector": "電腦設備與週邊"
+  },
+  {
+    "stock_id": "3213",
+    "stock_name": "茂訊",
+    "industry_category": "電腦及週邊設備業",
+    "sector": "電腦及週邊設備",
+    "sub_sector": "電腦設備與週邊"
+  },
+  {
+    "stock_id": "3272",
+    "stock_name": "東碩",
+    "industry_category": "電腦及週邊設備業",
+    "sector": "電腦及週邊設備",
+    "sub_sector": "電腦設備與週邊"
+  },
+  {
+    "stock_id": "3287",
+    "stock_name": "廣寰科",
+    "industry_category": "電腦及週邊設備業",
+    "sector": "電腦及週邊設備",
+    "sub_sector": "電腦設備與週邊"
+  },
+  {
+    "stock_id": "3323",
+    "stock_name": "加百裕",
+    "industry_category": "電腦及週邊設備業",
+    "sector": "電腦及週邊設備",
+    "sub_sector": "電腦設備與週邊"
+  },
+  {
+    "stock_id": "3325",
+    "stock_name": "旭品",
+    "industry_category": "電腦及週邊設備業",
+    "sector": "電腦及週邊設備",
+    "sub_sector": "電腦設備與週邊"
+  },
+  {
+    "stock_id": "1701",
+    "stock_name": "中化",
+    "industry_category": "化學生技醫療",
+    "sector": "化學生技醫療",
+    "sub_sector": "化學生技醫療相關產業鏈"
+  },
+  {
+    "stock_id": "1704",
+    "stock_name": "榮化",
+    "industry_category": "化學生技醫療",
+    "sector": "化學生技醫療",
+    "sub_sector": "化學生技醫療相關產業鏈"
+  },
+  {
+    "stock_id": "1707",
+    "stock_name": "葡萄王",
+    "industry_category": "化學生技醫療",
+    "sector": "生技醫療",
+    "sub_sector": "保健食品與傳銷龍頭"
+  },
+  {
+    "stock_id": "1708",
+    "stock_name": "東鹼",
+    "industry_category": "化學生技醫療",
+    "sector": "化學生技醫療",
+    "sub_sector": "化學生技醫療相關產業鏈"
+  },
+  {
+    "stock_id": "1720",
+    "stock_name": "生達",
+    "industry_category": "化學生技醫療",
+    "sector": "生技醫療",
+    "sub_sector": "老牌學名藥與通路大廠"
+  },
+  {
+    "stock_id": "1724",
+    "stock_name": "台硝",
+    "industry_category": "化學生技醫療",
+    "sector": "化學生技醫療",
+    "sub_sector": "化學生技醫療相關產業鏈"
+  },
+  {
+    "stock_id": "1725",
+    "stock_name": "元禎",
+    "industry_category": "化學生技醫療",
+    "sector": "化學生技醫療",
+    "sub_sector": "化學生技醫療相關產業鏈"
+  },
+  {
+    "stock_id": "1726",
+    "stock_name": "永記",
+    "industry_category": "化學生技醫療",
+    "sector": "化學生技醫療",
+    "sub_sector": "化學生技醫療相關產業鏈"
+  },
+  {
+    "stock_id": "1727",
+    "stock_name": "中華化",
+    "industry_category": "化學生技醫療",
+    "sector": "化學生技醫療",
+    "sub_sector": "化學生技醫療相關產業鏈"
+  },
+  {
+    "stock_id": "1729",
+    "stock_name": "必翔",
+    "industry_category": "化學生技醫療",
+    "sector": "化學生技醫療",
+    "sub_sector": "化學生技醫療相關產業鏈"
+  },
+  {
+    "stock_id": "1731",
+    "stock_name": "美吾華",
+    "industry_category": "化學生技醫療",
+    "sector": "化學生技醫療",
+    "sub_sector": "化學生技醫療相關產業鏈"
+  },
+  {
+    "stock_id": "1733",
+    "stock_name": "五鼎",
+    "industry_category": "化學生技醫療",
+    "sector": "生技醫療",
+    "sub_sector": "血糖測試儀與試片"
+  },
+  {
+    "stock_id": "1734",
+    "stock_name": "杏輝",
+    "industry_category": "化學生技醫療",
+    "sector": "化學生技醫療",
+    "sub_sector": "化學生技醫療相關產業鏈"
+  },
+  {
+    "stock_id": "1752",
+    "stock_name": "南光",
+    "industry_category": "化學生技醫療",
+    "sector": "化學生技醫療",
+    "sub_sector": "化學生技醫療相關產業鏈"
+  },
+  {
+    "stock_id": "1760",
+    "stock_name": "寶齡富錦",
+    "industry_category": "化學生技醫療",
+    "sector": "化學生技醫療",
+    "sub_sector": "化學生技醫療相關產業鏈"
+  },
+  {
+    "stock_id": "1402",
+    "stock_name": "遠東新",
+    "industry_category": "紡織纖維",
+    "sector": "紡織纖維",
+    "sub_sector": "環保回收酯粒與化纖龍頭"
+  },
+  {
+    "stock_id": "1409",
+    "stock_name": "新纖",
+    "industry_category": "紡織纖維",
+    "sector": "紡織纖維",
+    "sub_sector": "機能成衣與紡織"
+  },
+  {
+    "stock_id": "1410",
+    "stock_name": "南染",
+    "industry_category": "紡織纖維",
+    "sector": "紡織纖維",
+    "sub_sector": "機能成衣與紡織"
+  },
+  {
+    "stock_id": "1413",
+    "stock_name": "宏洲",
+    "industry_category": "紡織纖維",
+    "sector": "紡織纖維",
+    "sub_sector": "機能成衣與紡織"
+  },
+  {
+    "stock_id": "1414",
+    "stock_name": "東和",
+    "industry_category": "紡織纖維",
+    "sector": "紡織纖維",
+    "sub_sector": "機能成衣與紡織"
+  },
+  {
+    "stock_id": "1417",
+    "stock_name": "嘉裕",
+    "industry_category": "紡織纖維",
+    "sector": "紡織纖維",
+    "sub_sector": "機能成衣與紡織"
+  },
+  {
+    "stock_id": "1418",
+    "stock_name": "東華",
+    "industry_category": "紡織纖維",
+    "sector": "紡織纖維",
+    "sub_sector": "機能成衣與紡織"
+  },
+  {
+    "stock_id": "1419",
+    "stock_name": "新紡",
+    "industry_category": "紡織纖維",
+    "sector": "紡織纖維",
+    "sub_sector": "機能成衣與紡織"
+  },
+  {
+    "stock_id": "1423",
+    "stock_name": "利華",
+    "industry_category": "紡織纖維",
+    "sector": "紡織纖維",
+    "sub_sector": "機能成衣與紡織"
+  },
+  {
+    "stock_id": "1434",
+    "stock_name": "福懋",
+    "industry_category": "紡織纖維",
+    "sector": "紡織纖維",
+    "sub_sector": "輪胎簾布與運動布料大廠"
+  },
+  {
+    "stock_id": "1440",
+    "stock_name": "南紡",
+    "industry_category": "紡織纖維",
+    "sector": "紡織纖維",
+    "sub_sector": "機能成衣與紡織"
+  },
+  {
+    "stock_id": "1441",
+    "stock_name": "大東",
+    "industry_category": "紡織纖維",
+    "sector": "紡織纖維",
+    "sub_sector": "機能成衣與紡織"
+  },
+  {
+    "stock_id": "1444",
+    "stock_name": "力麗",
+    "industry_category": "紡織纖維",
+    "sector": "紡織纖維",
+    "sub_sector": "機能成衣與紡織"
+  },
+  {
+    "stock_id": "1445",
+    "stock_name": "大宇",
+    "industry_category": "紡織纖維",
+    "sector": "紡織纖維",
+    "sub_sector": "機能成衣與紡織"
+  },
+  {
+    "stock_id": "1446",
+    "stock_name": "宏和",
+    "industry_category": "紡織纖維",
+    "sector": "紡織纖維",
+    "sub_sector": "機能成衣與紡織"
+  },
+  {
+    "stock_id": "1785",
+    "stock_name": "光洋科",
+    "industry_category": "其他電子類",
+    "sector": "其他電子類",
+    "sub_sector": "其他電子類相關產業鏈"
+  },
+  {
+    "stock_id": "3067",
+    "stock_name": "全域",
+    "industry_category": "其他電子類",
+    "sector": "其他電子類",
+    "sub_sector": "其他電子類相關產業鏈"
+  },
+  {
+    "stock_id": "3093",
+    "stock_name": "港建*",
+    "industry_category": "其他電子類",
+    "sector": "其他電子類",
+    "sub_sector": "其他電子類相關產業鏈"
+  },
+  {
+    "stock_id": "3131",
+    "stock_name": "弘塑",
+    "industry_category": "其他電子類",
+    "sector": "其他電子類",
+    "sub_sector": "其他電子類相關產業鏈"
+  },
+  {
+    "stock_id": "3285",
+    "stock_name": "微端",
+    "industry_category": "其他電子類",
+    "sector": "其他電子類",
+    "sub_sector": "其他電子類相關產業鏈"
+  },
+  {
+    "stock_id": "3289",
+    "stock_name": "宜特",
+    "industry_category": "其他電子類",
+    "sector": "其他電子類",
+    "sub_sector": "其他電子類相關產業鏈"
+  },
+  {
+    "stock_id": "3303",
+    "stock_name": "岱稜",
+    "industry_category": "其他電子類",
+    "sector": "其他電子類",
+    "sub_sector": "其他電子類相關產業鏈"
+  },
+  {
+    "stock_id": "3324",
+    "stock_name": "雙鴻",
+    "industry_category": "其他電子類",
+    "sector": "電子零組件",
+    "sub_sector": "液冷散熱模組大廠"
+  },
+  {
+    "stock_id": "3373",
+    "stock_name": "熱映",
+    "industry_category": "其他電子類",
+    "sector": "其他電子類",
+    "sub_sector": "其他電子類相關產業鏈"
+  },
+  {
+    "stock_id": "3402",
+    "stock_name": "漢科",
+    "industry_category": "其他電子類",
+    "sector": "其他電子類",
+    "sub_sector": "其他電子類相關產業鏈"
+  },
+  {
+    "stock_id": "3498",
+    "stock_name": "陽程",
+    "industry_category": "其他電子類",
+    "sector": "其他電子類",
+    "sub_sector": "其他電子類相關產業鏈"
+  },
+  {
+    "stock_id": "3508",
+    "stock_name": "位速",
+    "industry_category": "其他電子類",
+    "sector": "其他電子類",
+    "sub_sector": "其他電子類相關產業鏈"
+  },
+  {
+    "stock_id": "3541",
+    "stock_name": "西柏",
+    "industry_category": "其他電子類",
+    "sector": "其他電子類",
+    "sub_sector": "其他電子類相關產業鏈"
+  },
+  {
+    "stock_id": "3552",
+    "stock_name": "同致",
+    "industry_category": "其他電子類",
+    "sector": "其他電子類",
+    "sub_sector": "其他電子類相關產業鏈"
+  },
+  {
+    "stock_id": "3580",
+    "stock_name": "友威科",
+    "industry_category": "其他電子類",
+    "sector": "其他電子類",
+    "sub_sector": "其他電子類相關產業鏈"
+  },
+  {
+    "stock_id": "2002",
+    "stock_name": "中鋼",
+    "industry_category": "鋼鐵工業",
+    "sector": "鋼鐵",
+    "sub_sector": "高爐煉鋼國內龍頭"
+  },
+  {
+    "stock_id": "2006",
+    "stock_name": "東和鋼鐵",
+    "industry_category": "鋼鐵工業",
+    "sector": "鋼鐵工業",
+    "sub_sector": "鋼鐵冶煉與金屬加工"
+  },
+  {
+    "stock_id": "2007",
+    "stock_name": "燁興",
+    "industry_category": "鋼鐵工業",
+    "sector": "鋼鐵工業",
+    "sub_sector": "鋼鐵冶煉與金屬加工"
+  },
+  {
+    "stock_id": "2008",
+    "stock_name": "高興昌",
+    "industry_category": "鋼鐵工業",
+    "sector": "鋼鐵工業",
+    "sub_sector": "鋼鐵冶煉與金屬加工"
+  },
+  {
+    "stock_id": "2009",
+    "stock_name": "第一銅",
+    "industry_category": "鋼鐵工業",
+    "sector": "鋼鐵工業",
+    "sub_sector": "鋼鐵冶煉與金屬加工"
+  },
+  {
+    "stock_id": "2010",
+    "stock_name": "春源",
+    "industry_category": "鋼鐵工業",
+    "sector": "鋼鐵工業",
+    "sub_sector": "鋼鐵冶煉與金屬加工"
+  },
+  {
+    "stock_id": "2012",
+    "stock_name": "春雨",
+    "industry_category": "鋼鐵工業",
+    "sector": "鋼鐵工業",
+    "sub_sector": "鋼鐵冶煉與金屬加工"
+  },
+  {
+    "stock_id": "2013",
+    "stock_name": "中鋼構",
+    "industry_category": "鋼鐵工業",
+    "sector": "鋼鐵工業",
+    "sub_sector": "鋼鐵冶煉與金屬加工"
+  },
+  {
+    "stock_id": "2014",
+    "stock_name": "中鴻",
+    "industry_category": "鋼鐵工業",
+    "sector": "鋼鐵工業",
+    "sub_sector": "鋼鐵冶煉與金屬加工"
+  },
+  {
+    "stock_id": "2015",
+    "stock_name": "豐興",
+    "industry_category": "鋼鐵工業",
+    "sector": "鋼鐵",
+    "sub_sector": "電爐煉鋼與條線大廠"
+  },
+  {
+    "stock_id": "2017",
+    "stock_name": "官田鋼",
+    "industry_category": "鋼鐵工業",
+    "sector": "鋼鐵工業",
+    "sub_sector": "鋼鐵冶煉與金屬加工"
+  },
+  {
+    "stock_id": "2020",
+    "stock_name": "美亞",
+    "industry_category": "鋼鐵工業",
+    "sector": "鋼鐵工業",
+    "sub_sector": "鋼鐵冶煉與金屬加工"
+  },
+  {
+    "stock_id": "2022",
+    "stock_name": "聚亨",
+    "industry_category": "鋼鐵工業",
+    "sector": "鋼鐵工業",
+    "sub_sector": "鋼鐵冶煉與金屬加工"
+  },
+  {
+    "stock_id": "2023",
+    "stock_name": "燁輝",
+    "industry_category": "鋼鐵工業",
+    "sector": "鋼鐵工業",
+    "sub_sector": "鋼鐵冶煉與金屬加工"
+  },
+  {
+    "stock_id": "2024",
+    "stock_name": "志聯",
+    "industry_category": "鋼鐵工業",
+    "sector": "鋼鐵工業",
+    "sub_sector": "鋼鐵冶煉與金屬加工"
+  },
+  {
+    "stock_id": "1319",
+    "stock_name": "東陽",
+    "industry_category": "汽車工業",
+    "sector": "汽車零件",
+    "sub_sector": "AM塑膠件全球龍頭"
+  },
+  {
+    "stock_id": "1338",
+    "stock_name": "廣華-KY",
+    "industry_category": "汽車工業",
+    "sector": "汽車工業",
+    "sub_sector": "汽車工業相關產業鏈"
+  },
+  {
+    "stock_id": "1339",
+    "stock_name": "昭輝",
+    "industry_category": "汽車工業",
+    "sector": "汽車零件",
+    "sub_sector": "AM保險桿與塑膠件"
+  },
+  {
+    "stock_id": "1512",
+    "stock_name": "瑞利",
+    "industry_category": "汽車工業",
+    "sector": "汽車工業",
+    "sub_sector": "汽車工業相關產業鏈"
+  },
+  {
+    "stock_id": "1521",
+    "stock_name": "大億",
+    "industry_category": "汽車工業",
+    "sector": "汽車零件",
+    "sub_sector": "OEM車燈國內大廠"
+  },
+  {
+    "stock_id": "1522",
+    "stock_name": "堤維西",
+    "industry_category": "汽車工業",
+    "sector": "汽車零件",
+    "sub_sector": "AM車燈外銷大廠"
+  },
+  {
+    "stock_id": "1524",
+    "stock_name": "耿鼎",
+    "industry_category": "汽車工業",
+    "sector": "汽車零件",
+    "sub_sector": "AM鈑金件外銷大廠"
+  },
+  {
+    "stock_id": "1525",
+    "stock_name": "江申",
+    "industry_category": "汽車工業",
+    "sector": "汽車工業",
+    "sub_sector": "汽車工業相關產業鏈"
+  },
+  {
+    "stock_id": "1533",
+    "stock_name": "車王電",
+    "industry_category": "汽車工業",
+    "sector": "汽車零件",
+    "sub_sector": "電動巴士與車用電子"
+  },
+  {
+    "stock_id": "1536",
+    "stock_name": "和大",
+    "industry_category": "汽車工業",
+    "sector": "汽車零件",
+    "sub_sector": "電動車減速機構與齒輪大廠"
+  },
+  {
+    "stock_id": "1563",
+    "stock_name": "巧新",
+    "industry_category": "汽車工業",
+    "sector": "汽車工業",
+    "sub_sector": "汽車工業相關產業鏈"
+  },
+  {
+    "stock_id": "1568",
+    "stock_name": "倉佑",
+    "industry_category": "汽車工業",
+    "sector": "汽車零件",
+    "sub_sector": "變速箱零組件大廠"
+  },
+  {
+    "stock_id": "1587",
+    "stock_name": "吉茂",
+    "industry_category": "汽車工業",
+    "sector": "汽車工業",
+    "sub_sector": "汽車工業相關產業鏈"
+  },
+  {
+    "stock_id": "1592",
+    "stock_name": "英瑞-KY",
+    "industry_category": "汽車工業",
+    "sector": "汽車工業",
+    "sub_sector": "汽車工業相關產業鏈"
+  },
+  {
+    "stock_id": "2115",
+    "stock_name": "六暉-KY",
+    "industry_category": "汽車工業",
+    "sector": "汽車工業",
+    "sub_sector": "汽車工業相關產業鏈"
+  },
+  {
+    "stock_id": "2427",
+    "stock_name": "三商電",
+    "industry_category": "資訊服務業",
+    "sector": "資訊服務業",
+    "sub_sector": "資訊服務業相關產業鏈"
+  },
+  {
+    "stock_id": "2453",
+    "stock_name": "凌群",
+    "industry_category": "資訊服務業",
+    "sector": "資訊服務業",
+    "sub_sector": "資訊服務業相關產業鏈"
+  },
+  {
+    "stock_id": "2468",
+    "stock_name": "華經",
+    "industry_category": "資訊服務業",
+    "sector": "資訊服務業",
+    "sub_sector": "資訊服務業相關產業鏈"
+  },
+  {
+    "stock_id": "2471",
+    "stock_name": "資通",
+    "industry_category": "資訊服務業",
+    "sector": "資訊服務業",
+    "sub_sector": "資訊服務業相關產業鏈"
+  },
+  {
+    "stock_id": "2480",
+    "stock_name": "敦陽科",
+    "industry_category": "資訊服務業",
+    "sector": "資訊服務業",
+    "sub_sector": "資訊服務業相關產業鏈"
+  },
+  {
+    "stock_id": "3029",
+    "stock_name": "零壹",
+    "industry_category": "資訊服務業",
+    "sector": "資訊服務業",
+    "sub_sector": "資訊服務業相關產業鏈"
+  },
+  {
+    "stock_id": "3147",
+    "stock_name": "大綜",
+    "industry_category": "資訊服務業",
+    "sector": "資訊服務業",
+    "sub_sector": "資訊服務業相關產業鏈"
+  },
+  {
+    "stock_id": "3158",
+    "stock_name": "嘉實",
+    "industry_category": "資訊服務業",
+    "sector": "資訊服務業",
+    "sub_sector": "資訊服務業相關產業鏈"
+  },
+  {
+    "stock_id": "3570",
+    "stock_name": "大塚",
+    "industry_category": "資訊服務業",
+    "sector": "資訊服務業",
+    "sub_sector": "資訊服務業相關產業鏈"
+  },
+  {
+    "stock_id": "4953",
+    "stock_name": "緯軟",
+    "industry_category": "資訊服務業",
+    "sector": "資訊服務業",
+    "sub_sector": "資訊服務業相關產業鏈"
+  },
+  {
+    "stock_id": "5201",
+    "stock_name": "凱衛",
+    "industry_category": "資訊服務業",
+    "sector": "資訊服務業",
+    "sub_sector": "資訊服務業相關產業鏈"
+  },
+  {
+    "stock_id": "5202",
+    "stock_name": "力新",
+    "industry_category": "資訊服務業",
+    "sector": "資訊服務業",
+    "sub_sector": "資訊服務業相關產業鏈"
+  },
+  {
+    "stock_id": "5210",
+    "stock_name": "寶碩",
+    "industry_category": "資訊服務業",
+    "sector": "資訊服務業",
+    "sub_sector": "資訊服務業相關產業鏈"
+  },
+  {
+    "stock_id": "5211",
+    "stock_name": "蒙恬",
+    "industry_category": "資訊服務業",
+    "sector": "資訊服務業",
+    "sub_sector": "資訊服務業相關產業鏈"
+  },
+  {
+    "stock_id": "5212",
+    "stock_name": "凌網",
+    "industry_category": "資訊服務業",
+    "sector": "資訊服務業",
+    "sub_sector": "資訊服務業相關產業鏈"
+  },
+  {
+    "stock_id": "2801",
+    "stock_name": "彰銀",
+    "industry_category": "金融保險",
+    "sector": "金融保險",
+    "sub_sector": "銀行與壽險金控"
+  },
+  {
+    "stock_id": "2809",
+    "stock_name": "京城銀",
+    "industry_category": "金融保險",
+    "sector": "金融保險",
+    "sub_sector": "銀行與壽險金控"
+  },
+  {
+    "stock_id": "2812",
+    "stock_name": "台中銀",
+    "industry_category": "金融保險",
+    "sector": "金融保險",
+    "sub_sector": "銀行與壽險金控"
+  },
+  {
+    "stock_id": "2816",
+    "stock_name": "旺旺保",
+    "industry_category": "金融保險",
+    "sector": "金融保險",
+    "sub_sector": "銀行與壽險金控"
+  },
+  {
+    "stock_id": "2820",
+    "stock_name": "華票",
+    "industry_category": "金融保險",
+    "sector": "金融保險",
+    "sub_sector": "銀行與壽險金控"
+  },
+  {
+    "stock_id": "2823",
+    "stock_name": "中壽",
+    "industry_category": "金融保險",
+    "sector": "金融保險",
+    "sub_sector": "銀行與壽險金控"
+  },
+  {
+    "stock_id": "2832",
+    "stock_name": "台產",
+    "industry_category": "金融保險",
+    "sector": "金融保險",
+    "sub_sector": "銀行與壽險金控"
+  },
+  {
+    "stock_id": "2834",
+    "stock_name": "臺企銀",
+    "industry_category": "金融保險",
+    "sector": "金融保險",
+    "sub_sector": "銀行與壽險金控"
+  },
+  {
+    "stock_id": "2836",
+    "stock_name": "高雄銀",
+    "industry_category": "金融保險",
+    "sector": "金融保險",
+    "sub_sector": "銀行與壽險金控"
+  },
+  {
+    "stock_id": "2838",
+    "stock_name": "聯邦銀",
+    "industry_category": "金融保險",
+    "sector": "金融保險",
+    "sub_sector": "銀行與壽險金控"
+  },
+  {
+    "stock_id": "2845",
+    "stock_name": "遠東銀",
+    "industry_category": "金融保險",
+    "sector": "金融保險",
+    "sub_sector": "銀行與壽險金控"
+  },
+  {
+    "stock_id": "2849",
+    "stock_name": "安泰銀",
+    "industry_category": "金融保險",
+    "sector": "金融保險",
+    "sub_sector": "銀行與壽險金控"
+  },
+  {
+    "stock_id": "2850",
+    "stock_name": "新產",
+    "industry_category": "金融保險",
+    "sector": "金融保險",
+    "sub_sector": "銀行與壽險金控"
+  },
+  {
+    "stock_id": "2851",
+    "stock_name": "中再保",
+    "industry_category": "金融保險",
+    "sector": "金融保險",
+    "sub_sector": "銀行與壽險金控"
+  },
+  {
+    "stock_id": "2852",
+    "stock_name": "第一保",
+    "industry_category": "金融保險",
+    "sector": "金融保險",
+    "sub_sector": "銀行與壽險金控"
+  },
+  {
+    "stock_id": "1709",
+    "stock_name": "和益",
+    "industry_category": "化學工業",
+    "sector": "化學工業",
+    "sub_sector": "特用化學與材料"
+  },
+  {
+    "stock_id": "1710",
+    "stock_name": "東聯",
+    "industry_category": "化學工業",
+    "sector": "化學工業",
+    "sub_sector": "特用化學與材料"
+  },
+  {
+    "stock_id": "1711",
+    "stock_name": "永光",
+    "industry_category": "化學工業",
+    "sector": "化學工業",
+    "sub_sector": "特用化學與材料"
+  },
+  {
+    "stock_id": "1712",
+    "stock_name": "興農",
+    "industry_category": "化學工業",
+    "sector": "化學工業",
+    "sub_sector": "特用化學與材料"
+  },
+  {
+    "stock_id": "1713",
+    "stock_name": "國化",
+    "industry_category": "化學工業",
+    "sector": "化學工業",
+    "sub_sector": "特用化學與材料"
+  },
+  {
+    "stock_id": "1714",
+    "stock_name": "和桐",
+    "industry_category": "化學工業",
+    "sector": "化學工業",
+    "sub_sector": "特用化學與材料"
+  },
+  {
+    "stock_id": "1717",
+    "stock_name": "長興",
+    "industry_category": "化學工業",
+    "sector": "化學",
+    "sub_sector": "合成樹脂與半導體材料大廠"
+  },
+  {
+    "stock_id": "1718",
+    "stock_name": "中纖",
+    "industry_category": "化學工業",
+    "sector": "化學工業",
+    "sub_sector": "特用化學與材料"
+  },
+  {
+    "stock_id": "1721",
+    "stock_name": "三晃",
+    "industry_category": "化學工業",
+    "sector": "化學工業",
+    "sub_sector": "特用化學與材料"
+  },
+  {
+    "stock_id": "1722",
+    "stock_name": "台肥",
+    "industry_category": "化學工業",
+    "sector": "化學工業",
+    "sub_sector": "特用化學與材料"
+  },
+  {
+    "stock_id": "1723",
+    "stock_name": "中碳",
+    "industry_category": "化學工業",
+    "sector": "化學工業",
+    "sub_sector": "特用化學與材料"
+  },
+  {
+    "stock_id": "1730",
+    "stock_name": "花仙子",
+    "industry_category": "化學工業",
+    "sector": "化學工業",
+    "sub_sector": "特用化學與材料"
+  },
+  {
+    "stock_id": "1732",
+    "stock_name": "毛寶",
+    "industry_category": "化學工業",
+    "sector": "化學工業",
+    "sub_sector": "特用化學與材料"
+  },
+  {
+    "stock_id": "1735",
+    "stock_name": "日勝化",
+    "industry_category": "化學工業",
+    "sector": "化學工業",
+    "sub_sector": "特用化學與材料"
+  },
+  {
+    "stock_id": "1742",
+    "stock_name": "台蠟",
+    "industry_category": "化學工業",
+    "sector": "化學工業",
+    "sub_sector": "特用化學與材料"
+  },
+  {
+    "stock_id": "2312",
+    "stock_name": "金寶",
+    "industry_category": "其他電子業",
+    "sector": "其他電子業",
+    "sub_sector": "其他電子業相關產業鏈"
+  },
+  {
+    "stock_id": "2317",
+    "stock_name": "鴻海",
+    "industry_category": "其他電子業",
+    "sector": "電子代工",
+    "sub_sector": "AI伺服器與電動車龍頭"
+  },
+  {
+    "stock_id": "2354",
+    "stock_name": "鴻準",
+    "industry_category": "其他電子業",
+    "sector": "其他電子業",
+    "sub_sector": "其他電子業相關產業鏈"
+  },
+  {
+    "stock_id": "2359",
+    "stock_name": "所羅門",
+    "industry_category": "其他電子業",
+    "sector": "電機機械",
+    "sub_sector": "AI視覺與機器人自動化"
+  },
+  {
+    "stock_id": "2360",
+    "stock_name": "致茂",
+    "industry_category": "其他電子業",
+    "sector": "其他電子業",
+    "sub_sector": "其他電子業相關產業鏈"
+  },
+  {
+    "stock_id": "2390",
+    "stock_name": "云辰",
+    "industry_category": "其他電子業",
+    "sector": "其他電子業",
+    "sub_sector": "其他電子業相關產業鏈"
+  },
+  {
+    "stock_id": "2404",
+    "stock_name": "漢唐",
+    "industry_category": "其他電子業",
+    "sector": "其他電子業",
+    "sub_sector": "其他電子業相關產業鏈"
+  },
+  {
+    "stock_id": "2423",
+    "stock_name": "固緯",
+    "industry_category": "其他電子業",
+    "sector": "其他電子業",
+    "sub_sector": "其他電子業相關產業鏈"
+  },
+  {
+    "stock_id": "2433",
+    "stock_name": "互盛電",
+    "industry_category": "其他電子業",
+    "sector": "其他電子業",
+    "sub_sector": "其他電子業相關產業鏈"
+  },
+  {
+    "stock_id": "2461",
+    "stock_name": "光群雷",
+    "industry_category": "其他電子業",
+    "sector": "其他電子業",
+    "sub_sector": "其他電子業相關產業鏈"
+  },
+  {
+    "stock_id": "2464",
+    "stock_name": "盟立",
+    "industry_category": "其他電子業",
+    "sector": "其他電子業",
+    "sub_sector": "其他電子業相關產業鏈"
+  },
+  {
+    "stock_id": "2477",
+    "stock_name": "美隆電",
+    "industry_category": "其他電子業",
+    "sector": "其他電子業",
+    "sub_sector": "其他電子業相關產業鏈"
+  },
+  {
+    "stock_id": "2482",
+    "stock_name": "連宇",
+    "industry_category": "其他電子業",
+    "sector": "其他電子業",
+    "sub_sector": "其他電子業相關產業鏈"
+  },
+  {
+    "stock_id": "2488",
+    "stock_name": "漢平",
+    "industry_category": "其他電子業",
+    "sector": "其他電子業",
+    "sub_sector": "其他電子業相關產業鏈"
+  },
+  {
+    "stock_id": "3018",
+    "stock_name": "隆銘綠能",
+    "industry_category": "其他電子業",
+    "sector": "其他電子業",
+    "sub_sector": "其他電子業相關產業鏈"
+  },
+  {
+    "stock_id": "2208",
+    "stock_name": "台船",
+    "industry_category": "航運業",
+    "sector": "航運物流",
+    "sub_sector": "貨櫃與散裝航運"
+  },
+  {
+    "stock_id": "2603",
+    "stock_name": "長榮",
+    "industry_category": "航運業",
+    "sector": "航運",
+    "sub_sector": "遠洋貨櫃航運龍頭"
+  },
+  {
+    "stock_id": "2605",
+    "stock_name": "新興",
+    "industry_category": "航運業",
+    "sector": "航運",
+    "sub_sector": "海岬型散裝與油輪"
+  },
+  {
+    "stock_id": "2606",
+    "stock_name": "裕民",
+    "industry_category": "航運業",
+    "sector": "航運",
+    "sub_sector": "海岬型散裝航運龍頭"
+  },
+  {
+    "stock_id": "2607",
+    "stock_name": "榮運",
+    "industry_category": "航運業",
+    "sector": "航運物流",
+    "sub_sector": "貨櫃與散裝航運"
+  },
+  {
+    "stock_id": "2608",
+    "stock_name": "嘉里大榮",
+    "industry_category": "航運業",
+    "sector": "航運物流",
+    "sub_sector": "貨櫃與散裝航運"
+  },
+  {
+    "stock_id": "2609",
+    "stock_name": "陽明",
+    "industry_category": "航運業",
+    "sector": "航運",
+    "sub_sector": "遠洋貨櫃航運大廠"
+  },
+  {
+    "stock_id": "2610",
+    "stock_name": "華航",
+    "industry_category": "航運業",
+    "sector": "航運",
+    "sub_sector": "國際航空客貨運大廠"
+  },
+  {
+    "stock_id": "2611",
+    "stock_name": "志信",
+    "industry_category": "航運業",
+    "sector": "航運物流",
+    "sub_sector": "貨櫃與散裝航運"
+  },
+  {
+    "stock_id": "2612",
+    "stock_name": "中航",
+    "industry_category": "航運業",
+    "sector": "航運",
+    "sub_sector": "海岬型散裝與內陸物流"
+  },
+  {
+    "stock_id": "2613",
+    "stock_name": "中櫃",
+    "industry_category": "航運業",
+    "sector": "航運",
+    "sub_sector": "碼頭裝卸與貨櫃集散"
+  },
+  {
+    "stock_id": "2615",
+    "stock_name": "萬海",
+    "industry_category": "航運業",
+    "sector": "航運",
+    "sub_sector": "近洋與遠洋貨櫃大廠"
+  },
+  {
+    "stock_id": "2617",
+    "stock_name": "台航",
+    "industry_category": "航運業",
+    "sector": "航運",
+    "sub_sector": "散裝航運與客運"
+  },
+  {
+    "stock_id": "2618",
+    "stock_name": "長榮航",
+    "industry_category": "航運業",
+    "sector": "航運",
+    "sub_sector": "國際航空客貨運大廠"
+  },
+  {
+    "stock_id": "2630",
+    "stock_name": "亞航",
+    "industry_category": "航運業",
+    "sector": "航運物流",
+    "sub_sector": "貨櫃與散裝航運"
+  },
+  {
+    "stock_id": "1201",
+    "stock_name": "味全",
+    "industry_category": "食品工業",
+    "sector": "食品工業",
+    "sub_sector": "食品製造與流通"
+  },
+  {
+    "stock_id": "1203",
+    "stock_name": "味王",
+    "industry_category": "食品工業",
+    "sector": "食品工業",
+    "sub_sector": "食品製造與流通"
+  },
+  {
+    "stock_id": "1210",
+    "stock_name": "大成",
+    "industry_category": "食品工業",
+    "sector": "食品工業",
+    "sub_sector": "食品製造與流通"
+  },
+  {
+    "stock_id": "1213",
+    "stock_name": "大飲",
+    "industry_category": "食品工業",
+    "sector": "食品工業",
+    "sub_sector": "食品製造與流通"
+  },
+  {
+    "stock_id": "1215",
+    "stock_name": "卜蜂",
+    "industry_category": "食品工業",
+    "sector": "食品工業",
+    "sub_sector": "食品製造與流通"
+  },
+  {
+    "stock_id": "1216",
+    "stock_name": "統一",
+    "industry_category": "食品工業",
+    "sector": "食品",
+    "sub_sector": "食品製造與流通霸主"
+  },
+  {
+    "stock_id": "1217",
+    "stock_name": "愛之味",
+    "industry_category": "食品工業",
+    "sector": "食品工業",
+    "sub_sector": "食品製造與流通"
+  },
+  {
+    "stock_id": "1218",
+    "stock_name": "泰山",
+    "industry_category": "食品工業",
+    "sector": "食品工業",
+    "sub_sector": "食品製造與流通"
+  },
+  {
+    "stock_id": "1219",
+    "stock_name": "福壽",
+    "industry_category": "食品工業",
+    "sector": "食品工業",
+    "sub_sector": "食品製造與流通"
+  },
+  {
+    "stock_id": "1220",
+    "stock_name": "台榮",
+    "industry_category": "食品工業",
+    "sector": "食品工業",
+    "sub_sector": "食品製造與流通"
+  },
+  {
+    "stock_id": "1225",
+    "stock_name": "福懋油",
+    "industry_category": "食品工業",
+    "sector": "食品工業",
+    "sub_sector": "食品製造與流通"
+  },
+  {
+    "stock_id": "1227",
+    "stock_name": "佳格",
+    "industry_category": "食品工業",
+    "sector": "食品",
+    "sub_sector": "穀物與保健食品大廠"
+  },
+  {
+    "stock_id": "1229",
+    "stock_name": "聯華",
+    "industry_category": "食品工業",
+    "sector": "食品工業",
+    "sub_sector": "食品製造與流通"
+  },
+  {
+    "stock_id": "1231",
+    "stock_name": "聯華食",
+    "industry_category": "食品工業",
+    "sector": "食品工業",
+    "sub_sector": "食品製造與流通"
+  },
+  {
+    "stock_id": "1232",
+    "stock_name": "大統益",
+    "industry_category": "食品工業",
+    "sector": "食品工業",
+    "sub_sector": "食品製造與流通"
+  },
+  {
+    "stock_id": "1301",
+    "stock_name": "台塑",
+    "industry_category": "塑膠工業",
+    "sector": "塑膠",
+    "sub_sector": "PVC與石化上游龍頭"
+  },
+  {
+    "stock_id": "1303",
+    "stock_name": "南亞",
+    "industry_category": "塑膠工業",
+    "sector": "塑膠",
+    "sub_sector": "電子材料與塑化大廠"
+  },
+  {
+    "stock_id": "1304",
+    "stock_name": "台聚",
+    "industry_category": "塑膠工業",
+    "sector": "塑膠",
+    "sub_sector": "PE與EVA太陽能膠膜樹脂"
+  },
+  {
+    "stock_id": "1305",
+    "stock_name": "華夏",
+    "industry_category": "塑膠工業",
+    "sector": "塑膠工業",
+    "sub_sector": "塑化原料與加工"
+  },
+  {
+    "stock_id": "1307",
+    "stock_name": "三芳",
+    "industry_category": "塑膠工業",
+    "sector": "塑膠工業",
+    "sub_sector": "塑化原料與加工"
+  },
+  {
+    "stock_id": "1308",
+    "stock_name": "亞聚",
+    "industry_category": "塑膠工業",
+    "sector": "塑膠",
+    "sub_sector": "PE與EVA樹脂製造"
+  },
+  {
+    "stock_id": "1309",
+    "stock_name": "台達化",
+    "industry_category": "塑膠工業",
+    "sector": "塑膠工業",
+    "sub_sector": "塑化原料與加工"
+  },
+  {
+    "stock_id": "1310",
+    "stock_name": "台苯",
+    "industry_category": "塑膠工業",
+    "sector": "塑膠工業",
+    "sub_sector": "塑化原料與加工"
+  },
+  {
+    "stock_id": "1312",
+    "stock_name": "國喬",
+    "industry_category": "塑膠工業",
+    "sector": "塑膠工業",
+    "sub_sector": "塑化原料與加工"
+  },
+  {
+    "stock_id": "1313",
+    "stock_name": "聯成",
+    "industry_category": "塑膠工業",
+    "sector": "塑膠工業",
+    "sub_sector": "塑化原料與加工"
+  },
+  {
+    "stock_id": "1314",
+    "stock_name": "中石化",
+    "industry_category": "塑膠工業",
+    "sector": "塑膠工業",
+    "sub_sector": "塑化原料與加工"
+  },
+  {
+    "stock_id": "1315",
+    "stock_name": "達新",
+    "industry_category": "塑膠工業",
+    "sector": "塑膠工業",
+    "sub_sector": "塑化原料與加工"
+  },
+  {
+    "stock_id": "1321",
+    "stock_name": "大洋",
+    "industry_category": "塑膠工業",
+    "sector": "塑膠工業",
+    "sub_sector": "塑化原料與加工"
+  },
+  {
+    "stock_id": "1323",
+    "stock_name": "永裕",
+    "industry_category": "塑膠工業",
+    "sector": "塑膠工業",
+    "sub_sector": "塑化原料與加工"
+  },
+  {
+    "stock_id": "1324",
+    "stock_name": "地球",
+    "industry_category": "塑膠工業",
+    "sector": "塑膠工業",
+    "sub_sector": "塑化原料與加工"
+  },
+  {
+    "stock_id": "2926",
+    "stock_name": "誠品生活",
+    "industry_category": "文化創意業",
+    "sector": "文化創意業",
+    "sub_sector": "文化創意業相關產業鏈"
+  },
+  {
+    "stock_id": "3064",
+    "stock_name": "泰偉",
+    "industry_category": "文化創意業",
+    "sector": "文化創意業",
+    "sub_sector": "文化創意業相關產業鏈"
+  },
+  {
+    "stock_id": "3083",
+    "stock_name": "網龍",
+    "industry_category": "文化創意業",
+    "sector": "文化創意業",
+    "sub_sector": "文化創意業相關產業鏈"
+  },
+  {
+    "stock_id": "3086",
+    "stock_name": "華義*",
+    "industry_category": "文化創意業",
+    "sector": "文化創意業",
+    "sub_sector": "文化創意業相關產業鏈"
+  },
+  {
+    "stock_id": "3293",
+    "stock_name": "鈊象",
+    "industry_category": "文化創意業",
+    "sector": "文化創意業",
+    "sub_sector": "文化創意業相關產業鏈"
+  },
+  {
+    "stock_id": "3546",
+    "stock_name": "宇峻",
+    "industry_category": "文化創意業",
+    "sector": "文化創意業",
+    "sub_sector": "文化創意業相關產業鏈"
+  },
+  {
+    "stock_id": "4806",
+    "stock_name": "桂田文創",
+    "industry_category": "文化創意業",
+    "sector": "文化創意業",
+    "sub_sector": "文化創意業相關產業鏈"
+  },
+  {
+    "stock_id": "4946",
+    "stock_name": "辣椒",
+    "industry_category": "文化創意業",
+    "sector": "文化創意業",
+    "sub_sector": "文化創意業相關產業鏈"
+  },
+  {
+    "stock_id": "5263",
+    "stock_name": "智崴",
+    "industry_category": "文化創意業",
+    "sector": "文化創意業",
+    "sub_sector": "文化創意業相關產業鏈"
+  },
+  {
+    "stock_id": "5478",
+    "stock_name": "智冠",
+    "industry_category": "文化創意業",
+    "sector": "文化創意業",
+    "sub_sector": "文化創意業相關產業鏈"
+  },
+  {
+    "stock_id": "6101",
+    "stock_name": "寬魚國際",
+    "industry_category": "文化創意業",
+    "sector": "文化創意業",
+    "sub_sector": "文化創意業相關產業鏈"
+  },
+  {
+    "stock_id": "6111",
+    "stock_name": "光聚晶電",
+    "industry_category": "文化創意業",
+    "sector": "文化創意業",
+    "sub_sector": "文化創意業相關產業鏈"
+  },
+  {
+    "stock_id": "6144",
+    "stock_name": "得利影",
+    "industry_category": "文化創意業",
+    "sector": "文化創意業",
+    "sub_sector": "文化創意業相關產業鏈"
+  },
+  {
+    "stock_id": "6169",
+    "stock_name": "昱泉",
+    "industry_category": "文化創意業",
+    "sector": "文化創意業",
+    "sub_sector": "文化創意業相關產業鏈"
+  },
+  {
+    "stock_id": "6180",
+    "stock_name": "橘子",
+    "industry_category": "文化創意業",
+    "sector": "文化創意業",
+    "sub_sector": "文化創意業相關產業鏈"
+  },
+  {
+    "stock_id": "2601",
+    "stock_name": "益航",
+    "industry_category": "貿易百貨",
+    "sector": "貿易百貨",
+    "sub_sector": "百貨零售與連鎖通路"
+  },
+  {
+    "stock_id": "2901",
+    "stock_name": "欣欣",
+    "industry_category": "貿易百貨",
+    "sector": "貿易百貨",
+    "sub_sector": "百貨零售與連鎖通路"
+  },
+  {
+    "stock_id": "2903",
+    "stock_name": "遠百",
+    "industry_category": "貿易百貨",
+    "sector": "貿易百貨",
+    "sub_sector": "百貨零售與連鎖通路"
+  },
+  {
+    "stock_id": "2905",
+    "stock_name": "三商",
+    "industry_category": "貿易百貨",
+    "sector": "貿易百貨",
+    "sub_sector": "百貨零售與連鎖通路"
+  },
+  {
+    "stock_id": "2906",
+    "stock_name": "高林",
+    "industry_category": "貿易百貨",
+    "sector": "貿易百貨",
+    "sub_sector": "百貨零售與連鎖通路"
+  },
+  {
+    "stock_id": "2908",
+    "stock_name": "特力",
+    "industry_category": "貿易百貨",
+    "sector": "貿易百貨",
+    "sub_sector": "百貨零售與連鎖通路"
+  },
+  {
+    "stock_id": "2910",
+    "stock_name": "統領",
+    "industry_category": "貿易百貨",
+    "sector": "貿易百貨",
+    "sub_sector": "百貨零售與連鎖通路"
+  },
+  {
+    "stock_id": "2911",
+    "stock_name": "麗嬰房",
+    "industry_category": "貿易百貨",
+    "sector": "貿易百貨",
+    "sub_sector": "百貨零售與連鎖通路"
+  },
+  {
+    "stock_id": "2912",
+    "stock_name": "統一超",
+    "industry_category": "貿易百貨",
+    "sector": "貿易百貨",
+    "sub_sector": "7-11超商連鎖帝國龍頭"
+  },
+  {
+    "stock_id": "2913",
+    "stock_name": "農林",
+    "industry_category": "貿易百貨",
+    "sector": "貿易百貨",
+    "sub_sector": "百貨零售與連鎖通路"
+  },
+  {
+    "stock_id": "2915",
+    "stock_name": "潤泰全",
+    "industry_category": "貿易百貨",
+    "sector": "貿易百貨",
+    "sub_sector": "百貨零售與連鎖通路"
+  },
+  {
+    "stock_id": "2929",
+    "stock_name": "淘帝-KY",
+    "industry_category": "貿易百貨",
+    "sector": "貿易百貨",
+    "sub_sector": "百貨零售與連鎖通路"
+  },
+  {
+    "stock_id": "2936",
+    "stock_name": "客思達-KY",
+    "industry_category": "貿易百貨",
+    "sector": "貿易百貨",
+    "sub_sector": "百貨零售與連鎖通路"
+  },
+  {
+    "stock_id": "2939",
+    "stock_name": "永邑-KY",
+    "industry_category": "貿易百貨",
+    "sector": "貿易百貨",
+    "sub_sector": "百貨零售與連鎖通路"
+  },
+  {
+    "stock_id": "2945",
+    "stock_name": "三商家購",
+    "industry_category": "貿易百貨",
+    "sector": "貿易百貨",
+    "sub_sector": "百貨零售與連鎖通路"
+  },
+  {
+    "stock_id": "3028",
+    "stock_name": "增你強",
+    "industry_category": "電子通路業",
+    "sector": "電子通路業",
+    "sub_sector": "電子通路業相關產業鏈"
+  },
+  {
+    "stock_id": "3048",
+    "stock_name": "益登",
+    "industry_category": "電子通路業",
+    "sector": "電子通路業",
+    "sub_sector": "電子通路業相關產業鏈"
+  },
+  {
+    "stock_id": "3224",
+    "stock_name": "三顧",
+    "industry_category": "電子通路業",
+    "sector": "電子通路業",
+    "sub_sector": "電子通路業相關產業鏈"
+  },
+  {
+    "stock_id": "3232",
+    "stock_name": "昱捷",
+    "industry_category": "電子通路業",
+    "sector": "電子通路業",
+    "sub_sector": "電子通路業相關產業鏈"
+  },
+  {
+    "stock_id": "3360",
+    "stock_name": "尚立",
+    "industry_category": "電子通路業",
+    "sector": "電子通路業",
+    "sub_sector": "電子通路業相關產業鏈"
+  },
+  {
+    "stock_id": "3444",
+    "stock_name": "利機",
+    "industry_category": "電子通路業",
+    "sector": "電子通路業",
+    "sub_sector": "電子通路業相關產業鏈"
+  },
+  {
+    "stock_id": "6113",
+    "stock_name": "亞矽",
+    "industry_category": "電子通路業",
+    "sector": "電子通路業",
+    "sub_sector": "電子通路業相關產業鏈"
+  },
+  {
+    "stock_id": "6118",
+    "stock_name": "建達",
+    "industry_category": "電子通路業",
+    "sector": "電子通路業",
+    "sub_sector": "電子通路業相關產業鏈"
+  },
+  {
+    "stock_id": "6154",
+    "stock_name": "順發",
+    "industry_category": "電子通路業",
+    "sector": "電子通路業",
+    "sub_sector": "電子通路業相關產業鏈"
+  },
+  {
+    "stock_id": "6227",
+    "stock_name": "茂綸",
+    "industry_category": "電子通路業",
+    "sector": "電子通路業",
+    "sub_sector": "電子通路業相關產業鏈"
+  },
+  {
+    "stock_id": "6265",
+    "stock_name": "方土昶",
+    "industry_category": "電子通路業",
+    "sector": "電子通路業",
+    "sub_sector": "電子通路業相關產業鏈"
+  },
+  {
+    "stock_id": "6270",
+    "stock_name": "倍微",
+    "industry_category": "電子通路業",
+    "sector": "電子通路業",
+    "sub_sector": "電子通路業相關產業鏈"
+  },
+  {
+    "stock_id": "6474",
+    "stock_name": "華豫寧",
+    "industry_category": "電子通路業",
+    "sector": "電子通路業",
+    "sub_sector": "電子通路業相關產業鏈"
+  },
+  {
+    "stock_id": "8032",
+    "stock_name": "光菱",
+    "industry_category": "電子通路業",
+    "sector": "電子通路業",
+    "sub_sector": "電子通路業相關產業鏈"
+  },
+  {
+    "stock_id": "8067",
+    "stock_name": "志旭",
+    "industry_category": "電子通路業",
+    "sector": "電子通路業",
+    "sub_sector": "電子通路業相關產業鏈"
+  },
+  {
+    "stock_id": "1603",
+    "stock_name": "華電",
+    "industry_category": "電器電纜",
+    "sector": "電器電纜",
+    "sub_sector": "電器電纜相關產業鏈"
+  },
+  {
+    "stock_id": "1604",
+    "stock_name": "聲寶",
+    "industry_category": "電器電纜",
+    "sector": "電器電纜",
+    "sub_sector": "電器電纜相關產業鏈"
+  },
+  {
+    "stock_id": "1605",
+    "stock_name": "華新",
+    "industry_category": "電器電纜",
+    "sector": "電器電纜",
+    "sub_sector": "電器電纜相關產業鏈"
+  },
+  {
+    "stock_id": "1608",
+    "stock_name": "華榮",
+    "industry_category": "電器電纜",
+    "sector": "電器電纜",
+    "sub_sector": "電器電纜相關產業鏈"
+  },
+  {
+    "stock_id": "1609",
+    "stock_name": "大亞",
+    "industry_category": "電器電纜",
+    "sector": "電器電纜",
+    "sub_sector": "電器電纜相關產業鏈"
+  },
+  {
+    "stock_id": "1611",
+    "stock_name": "中電",
+    "industry_category": "電器電纜",
+    "sector": "電器電纜",
+    "sub_sector": "電器電纜相關產業鏈"
+  },
+  {
+    "stock_id": "1612",
+    "stock_name": "宏泰",
+    "industry_category": "電器電纜",
+    "sector": "電器電纜",
+    "sub_sector": "電器電纜相關產業鏈"
+  },
+  {
+    "stock_id": "1613",
+    "stock_name": "台一",
+    "industry_category": "電器電纜",
+    "sector": "電器電纜",
+    "sub_sector": "電器電纜相關產業鏈"
+  },
+  {
+    "stock_id": "1614",
+    "stock_name": "三洋電",
+    "industry_category": "電器電纜",
+    "sector": "電器電纜",
+    "sub_sector": "電器電纜相關產業鏈"
+  },
+  {
+    "stock_id": "1615",
+    "stock_name": "大山",
+    "industry_category": "電器電纜",
+    "sector": "電器電纜",
+    "sub_sector": "電器電纜相關產業鏈"
+  },
+  {
+    "stock_id": "1616",
+    "stock_name": "億泰",
+    "industry_category": "電器電纜",
+    "sector": "電器電纜",
+    "sub_sector": "電器電纜相關產業鏈"
+  },
+  {
+    "stock_id": "1617",
+    "stock_name": "榮星",
+    "industry_category": "電器電纜",
+    "sector": "電器電纜",
+    "sub_sector": "電器電纜相關產業鏈"
+  },
+  {
+    "stock_id": "1618",
+    "stock_name": "合機",
+    "industry_category": "電器電纜",
+    "sector": "電器電纜",
+    "sub_sector": "電器電纜相關產業鏈"
+  },
+  {
+    "stock_id": "1623",
+    "stock_name": "大東電",
+    "industry_category": "電器電纜",
+    "sector": "電器電纜",
+    "sub_sector": "電器電纜相關產業鏈"
+  },
+  {
+    "stock_id": "1626",
+    "stock_name": "艾美特-KY",
+    "industry_category": "電器電纜",
+    "sector": "電器電纜",
+    "sub_sector": "電器電纜相關產業鏈"
+  },
+  {
+    "stock_id": "2616",
+    "stock_name": "山隆",
+    "industry_category": "油電燃氣業",
+    "sector": "油電燃氣",
+    "sub_sector": "煉油與天然氣"
+  },
+  {
+    "stock_id": "6505",
+    "stock_name": "台塑化",
+    "industry_category": "油電燃氣業",
+    "sector": "油電燃氣",
+    "sub_sector": "煉油與石化烯烴龍頭"
+  },
+  {
+    "stock_id": "8908",
+    "stock_name": "欣雄",
+    "industry_category": "油電燃氣業",
+    "sector": "油電燃氣",
+    "sub_sector": "煉油與天然氣"
+  },
+  {
+    "stock_id": "8917",
+    "stock_name": "欣泰",
+    "industry_category": "油電燃氣業",
+    "sector": "油電燃氣",
+    "sub_sector": "煉油與天然氣"
+  },
+  {
+    "stock_id": "8926",
+    "stock_name": "台汽電",
+    "industry_category": "油電燃氣業",
+    "sector": "油電燃氣",
+    "sub_sector": "煉油與天然氣"
+  },
+  {
+    "stock_id": "8927",
+    "stock_name": "北基",
+    "industry_category": "油電燃氣業",
+    "sector": "油電燃氣",
+    "sub_sector": "煉油與天然氣"
+  },
+  {
+    "stock_id": "8931",
+    "stock_name": "大汽電",
+    "industry_category": "油電燃氣業",
+    "sector": "油電燃氣",
+    "sub_sector": "煉油與天然氣"
+  },
+  {
+    "stock_id": "9908",
+    "stock_name": "大台北",
+    "industry_category": "油電燃氣業",
+    "sector": "油電燃氣",
+    "sub_sector": "煉油與天然氣"
+  },
+  {
+    "stock_id": "9918",
+    "stock_name": "欣天然",
+    "industry_category": "油電燃氣業",
+    "sector": "油電燃氣",
+    "sub_sector": "煉油與天然氣"
+  },
+  {
+    "stock_id": "9926",
+    "stock_name": "新海",
+    "industry_category": "油電燃氣業",
+    "sector": "油電燃氣",
+    "sub_sector": "煉油與天然氣"
+  },
+  {
+    "stock_id": "9931",
+    "stock_name": "欣高",
+    "industry_category": "油電燃氣業",
+    "sector": "油電燃氣",
+    "sub_sector": "煉油與天然氣"
+  },
+  {
+    "stock_id": "9937",
+    "stock_name": "全國",
+    "industry_category": "油電燃氣業",
+    "sector": "油電燃氣",
+    "sub_sector": "煉油與天然氣"
+  },
+  {
+    "stock_id": "2101",
+    "stock_name": "南港",
+    "industry_category": "橡膠工業",
+    "sector": "橡膠工業",
+    "sub_sector": "橡膠工業相關產業鏈"
+  },
+  {
+    "stock_id": "2102",
+    "stock_name": "泰豐",
+    "industry_category": "橡膠工業",
+    "sector": "橡膠工業",
+    "sub_sector": "橡膠工業相關產業鏈"
+  },
+  {
+    "stock_id": "2103",
+    "stock_name": "台橡",
+    "industry_category": "橡膠工業",
+    "sector": "橡膠工業",
+    "sub_sector": "橡膠工業相關產業鏈"
+  },
+  {
+    "stock_id": "2104",
+    "stock_name": "國際中橡",
+    "industry_category": "橡膠工業",
+    "sector": "橡膠工業",
+    "sub_sector": "橡膠工業相關產業鏈"
+  },
+  {
+    "stock_id": "2105",
+    "stock_name": "正新",
+    "industry_category": "橡膠工業",
+    "sector": "橡膠",
+    "sub_sector": "輪胎製造全球前十大廠"
+  },
+  {
+    "stock_id": "2106",
+    "stock_name": "建大",
+    "industry_category": "橡膠工業",
+    "sector": "橡膠",
+    "sub_sector": "自行車與機車輪胎大廠"
+  },
+  {
+    "stock_id": "2107",
+    "stock_name": "厚生",
+    "industry_category": "橡膠工業",
+    "sector": "橡膠工業",
+    "sub_sector": "橡膠工業相關產業鏈"
+  },
+  {
+    "stock_id": "2108",
+    "stock_name": "南帝",
+    "industry_category": "橡膠工業",
+    "sector": "橡膠工業",
+    "sub_sector": "橡膠工業相關產業鏈"
+  },
+  {
+    "stock_id": "2109",
+    "stock_name": "華豐",
+    "industry_category": "橡膠工業",
+    "sector": "橡膠工業",
+    "sub_sector": "橡膠工業相關產業鏈"
+  },
+  {
+    "stock_id": "2114",
+    "stock_name": "鑫永銓",
+    "industry_category": "橡膠工業",
+    "sector": "橡膠工業",
+    "sub_sector": "橡膠工業相關產業鏈"
+  },
+  {
+    "stock_id": "6582",
+    "stock_name": "申豐",
+    "industry_category": "橡膠工業",
+    "sector": "橡膠工業",
+    "sub_sector": "橡膠工業相關產業鏈"
+  },
+  {
+    "stock_id": "2949",
+    "stock_name": "欣新網",
+    "industry_category": "數位雲端類",
+    "sector": "數位雲端類",
+    "sub_sector": "數位雲端類相關產業鏈"
+  },
+  {
+    "stock_id": "6870",
+    "stock_name": "騰雲",
+    "industry_category": "數位雲端類",
+    "sector": "數位雲端類",
+    "sub_sector": "數位雲端類相關產業鏈"
+  },
+  {
+    "stock_id": "6910",
+    "stock_name": "德鴻",
+    "industry_category": "數位雲端類",
+    "sector": "數位雲端類",
+    "sub_sector": "數位雲端類相關產業鏈"
+  },
+  {
+    "stock_id": "6925",
+    "stock_name": "意藍",
+    "industry_category": "數位雲端類",
+    "sector": "數位雲端類",
+    "sub_sector": "數位雲端類相關產業鏈"
+  },
+  {
+    "stock_id": "6997",
+    "stock_name": "博弘",
+    "industry_category": "數位雲端類",
+    "sector": "數位雲端類",
+    "sub_sector": "數位雲端類相關產業鏈"
+  },
+  {
+    "stock_id": "7547",
+    "stock_name": "碩網",
+    "industry_category": "數位雲端類",
+    "sector": "數位雲端類",
+    "sub_sector": "數位雲端類相關產業鏈"
+  },
+  {
+    "stock_id": "7714",
+    "stock_name": "創泓科技",
+    "industry_category": "數位雲端類",
+    "sector": "數位雲端類",
+    "sub_sector": "數位雲端類相關產業鏈"
+  },
+  {
+    "stock_id": "7738",
+    "stock_name": "東聯互動",
+    "industry_category": "數位雲端類",
+    "sector": "數位雲端類",
+    "sub_sector": "數位雲端類相關產業鏈"
+  },
+  {
+    "stock_id": "7747",
+    "stock_name": "昕奇雲端",
+    "industry_category": "數位雲端類",
+    "sector": "數位雲端類",
+    "sub_sector": "數位雲端類相關產業鏈"
+  },
+  {
+    "stock_id": "7805",
+    "stock_name": "威聯通",
+    "industry_category": "數位雲端類",
+    "sector": "數位雲端類",
+    "sub_sector": "數位雲端類相關產業鏈"
+  },
+  {
+    "stock_id": "5864",
+    "stock_name": "致和證",
+    "industry_category": "金融業",
+    "sector": "金融業",
+    "sub_sector": "金融業相關產業鏈"
+  },
+  {
+    "stock_id": "5878",
+    "stock_name": "台名",
+    "industry_category": "金融業",
+    "sector": "金融業",
+    "sub_sector": "金融業相關產業鏈"
+  },
+  {
+    "stock_id": "6015",
+    "stock_name": "宏遠證",
+    "industry_category": "金融業",
+    "sector": "金融業",
+    "sub_sector": "金融業相關產業鏈"
+  },
+  {
+    "stock_id": "6016",
+    "stock_name": "康和證",
+    "industry_category": "金融業",
+    "sector": "金融業",
+    "sub_sector": "金融業相關產業鏈"
+  },
+  {
+    "stock_id": "6020",
+    "stock_name": "大展證",
+    "industry_category": "金融業",
+    "sector": "金融業",
+    "sub_sector": "金融業相關產業鏈"
+  },
+  {
+    "stock_id": "6021",
+    "stock_name": "美好證",
+    "industry_category": "金融業",
+    "sector": "金融業",
+    "sub_sector": "金融業相關產業鏈"
+  },
+  {
+    "stock_id": "6023",
+    "stock_name": "元大期",
+    "industry_category": "金融業",
+    "sector": "金融業",
+    "sub_sector": "金融業相關產業鏈"
+  },
+  {
+    "stock_id": "6026",
+    "stock_name": "福邦證",
+    "industry_category": "金融業",
+    "sector": "金融業",
+    "sub_sector": "金融業相關產業鏈"
+  },
+  {
+    "stock_id": "6028",
+    "stock_name": "公勝保經",
+    "industry_category": "金融業",
+    "sector": "金融業",
+    "sub_sector": "金融業相關產業鏈"
+  },
+  {
+    "stock_id": "1902",
+    "stock_name": "台紙",
+    "industry_category": "造紙工業",
+    "sector": "造紙工業",
+    "sub_sector": "工紙與紙箱包裝"
+  },
+  {
+    "stock_id": "1903",
+    "stock_name": "士紙",
+    "industry_category": "造紙工業",
+    "sector": "造紙工業",
+    "sub_sector": "工紙與紙箱包裝"
+  },
+  {
+    "stock_id": "1904",
+    "stock_name": "正隆",
+    "industry_category": "造紙工業",
+    "sector": "造紙",
+    "sub_sector": "工紙與紙箱包裝國內龍頭"
+  },
+  {
+    "stock_id": "1905",
+    "stock_name": "華紙",
+    "industry_category": "造紙工業",
+    "sector": "造紙工業",
+    "sub_sector": "工紙與紙箱包裝"
+  },
+  {
+    "stock_id": "1906",
+    "stock_name": "寶隆",
+    "industry_category": "造紙工業",
+    "sector": "造紙工業",
+    "sub_sector": "工紙與紙箱包裝"
+  },
+  {
+    "stock_id": "1907",
+    "stock_name": "永豐餘",
+    "industry_category": "造紙工業",
+    "sector": "造紙",
+    "sub_sector": "造紙與永續循環投資控股"
+  },
+  {
+    "stock_id": "1909",
+    "stock_name": "榮成",
+    "industry_category": "造紙工業",
+    "sector": "造紙工業",
+    "sub_sector": "工紙與紙箱包裝"
+  },
+  {
+    "stock_id": "6790",
+    "stock_name": "永豐實",
+    "industry_category": "造紙工業",
+    "sector": "造紙工業",
+    "sub_sector": "工紙與紙箱包裝"
+  },
+  {
+    "stock_id": "2072",
+    "stock_name": "世紀風電",
+    "industry_category": "綠能環保",
+    "sector": "綠能環保",
+    "sub_sector": "綠能發電與環保工程"
+  },
+  {
+    "stock_id": "5292",
+    "stock_name": "華懋",
+    "industry_category": "綠能環保",
+    "sector": "綠能環保",
+    "sub_sector": "綠能發電與環保工程"
+  },
+  {
+    "stock_id": "6887",
+    "stock_name": "寶綠特-KY",
+    "industry_category": "綠能環保",
+    "sector": "綠能環保",
+    "sub_sector": "綠能發電與環保工程"
+  },
+  {
+    "stock_id": "6923",
+    "stock_name": "中台",
+    "industry_category": "綠能環保",
+    "sector": "綠能環保",
+    "sub_sector": "綠能發電與環保工程"
+  },
+  {
+    "stock_id": "6944",
+    "stock_name": "兆聯實業",
+    "industry_category": "綠能環保",
+    "sector": "綠能環保",
+    "sub_sector": "綠能發電與環保工程"
+  },
+  {
+    "stock_id": "6994",
+    "stock_name": "富威電力",
+    "industry_category": "綠能環保",
+    "sector": "綠能環保",
+    "sub_sector": "綠能發電與環保工程"
+  },
+  {
+    "stock_id": "7786",
+    "stock_name": "東方風能",
+    "industry_category": "綠能環保",
+    "sector": "綠能環保",
+    "sub_sector": "綠能發電與環保工程"
+  },
+  {
+    "stock_id": "2751",
+    "stock_name": "王座",
+    "industry_category": "觀光餐旅",
+    "sector": "觀光餐旅",
+    "sub_sector": "觀光餐旅相關產業鏈"
+  },
+  {
+    "stock_id": "6961",
+    "stock_name": "旅天下",
+    "industry_category": "觀光餐旅",
+    "sector": "觀光餐旅",
+    "sub_sector": "觀光餐旅相關產業鏈"
+  },
+  {
+    "stock_id": "7705",
+    "stock_name": "三商餐飲",
+    "industry_category": "觀光餐旅",
+    "sector": "觀光餐旅",
+    "sub_sector": "觀光餐旅相關產業鏈"
+  },
+  {
+    "stock_id": "7708",
+    "stock_name": "全家餐飲",
+    "industry_category": "觀光餐旅",
+    "sector": "觀光餐旅",
+    "sub_sector": "觀光餐旅相關產業鏈"
+  },
+  {
+    "stock_id": "7723",
+    "stock_name": "築間",
+    "industry_category": "觀光餐旅",
+    "sector": "觀光餐旅",
+    "sub_sector": "觀光餐旅相關產業鏈"
+  },
+  {
+    "stock_id": "7757",
+    "stock_name": "金色三麥",
+    "industry_category": "觀光餐旅",
+    "sector": "觀光餐旅",
+    "sub_sector": "觀光餐旅相關產業鏈"
+  },
+  {
+    "stock_id": "7760",
+    "stock_name": "享溫馨",
+    "industry_category": "觀光餐旅",
+    "sector": "觀光餐旅",
+    "sub_sector": "觀光餐旅相關產業鏈"
+  },
+  {
+    "stock_id": "4195",
+    "stock_name": "基米-創",
+    "industry_category": "創新板股票",
+    "sector": "創新板股票",
+    "sub_sector": "創新板股票相關產業鏈"
+  },
+  {
+    "stock_id": "4590",
+    "stock_name": "富田-創",
+    "industry_category": "創新板股票",
+    "sector": "創新板股票",
+    "sub_sector": "創新板股票相關產業鏈"
+  },
+  {
+    "stock_id": "6908",
+    "stock_name": "宏碁遊戲-創",
+    "industry_category": "創新板股票",
+    "sector": "創新板股票",
+    "sub_sector": "創新板股票相關產業鏈"
+  },
+  {
+    "stock_id": "6955",
+    "stock_name": "邦睿生技-創",
+    "industry_category": "創新板股票",
+    "sector": "創新板股票",
+    "sub_sector": "創新板股票相關產業鏈"
+  },
+  {
+    "stock_id": "7610",
+    "stock_name": "聯友金屬-創",
+    "industry_category": "創新板股票",
+    "sector": "創新板股票",
+    "sub_sector": "創新板股票相關產業鏈"
+  },
+  {
+    "stock_id": "7740",
+    "stock_name": "熙特爾-創",
+    "industry_category": "創新板股票",
+    "sector": "創新板股票",
+    "sub_sector": "創新板股票相關產業鏈"
+  },
+  {
+    "stock_id": "7823",
+    "stock_name": "奧義賽博-KY創",
+    "industry_category": "創新板股票",
+    "sector": "創新板股票",
+    "sub_sector": "創新板股票相關產業鏈"
+  },
+  {
+    "stock_id": "1101",
+    "stock_name": "台泥",
+    "industry_category": "水泥工業",
+    "sector": "水泥",
+    "sub_sector": "低碳水泥與儲能電池龍頭"
+  },
+  {
+    "stock_id": "1102",
+    "stock_name": "亞泥",
+    "industry_category": "水泥工業",
+    "sector": "水泥",
+    "sub_sector": "水泥製造與綠能投資大廠"
+  },
+  {
+    "stock_id": "1103",
+    "stock_name": "嘉泥",
+    "industry_category": "水泥工業",
+    "sector": "水泥工業",
+    "sub_sector": "水泥工業相關產業鏈"
+  },
+  {
+    "stock_id": "1104",
+    "stock_name": "環泥",
+    "industry_category": "水泥工業",
+    "sector": "水泥工業",
+    "sub_sector": "水泥工業相關產業鏈"
+  },
+  {
+    "stock_id": "1108",
+    "stock_name": "幸福",
+    "industry_category": "水泥工業",
+    "sector": "水泥工業",
+    "sub_sector": "水泥工業相關產業鏈"
+  },
+  {
+    "stock_id": "1109",
+    "stock_name": "信大",
+    "industry_category": "水泥工業",
+    "sector": "水泥工業",
+    "sub_sector": "水泥工業相關產業鏈"
+  },
+  {
+    "stock_id": "1110",
+    "stock_name": "東泥",
+    "industry_category": "水泥工業",
+    "sector": "水泥工業",
+    "sub_sector": "水泥工業相關產業鏈"
+  },
+  {
+    "stock_id": "6692",
+    "stock_name": "進能服",
+    "industry_category": "綠能環保類",
+    "sector": "綠能環保類",
+    "sub_sector": "綠能環保類相關產業鏈"
+  },
+  {
+    "stock_id": "6894",
+    "stock_name": "衛司特",
+    "industry_category": "綠能環保類",
+    "sector": "綠能環保類",
+    "sub_sector": "綠能環保類相關產業鏈"
+  },
+  {
+    "stock_id": "6971",
+    "stock_name": "惠民實業",
+    "industry_category": "綠能環保類",
+    "sector": "綠能環保類",
+    "sub_sector": "綠能環保類相關產業鏈"
+  },
+  {
+    "stock_id": "7715",
+    "stock_name": "裕山",
+    "industry_category": "綠能環保類",
+    "sector": "綠能環保類",
+    "sub_sector": "綠能環保類相關產業鏈"
+  },
+  {
+    "stock_id": "7820",
+    "stock_name": "立盈",
+    "industry_category": "綠能環保類",
+    "sector": "綠能環保類",
+    "sub_sector": "綠能環保類相關產業鏈"
+  },
+  {
+    "stock_id": "7842",
+    "stock_name": "天能綠電",
+    "industry_category": "綠能環保類",
+    "sector": "綠能環保類",
+    "sub_sector": "綠能環保類相關產業鏈"
+  },
+  {
+    "stock_id": "6614",
+    "stock_name": "資拓宏宇",
+    "industry_category": "數位雲端",
+    "sector": "數位雲端",
+    "sub_sector": "雲端服務與電商"
+  },
+  {
+    "stock_id": "6906",
+    "stock_name": "現觀科",
+    "industry_category": "數位雲端",
+    "sector": "數位雲端",
+    "sub_sector": "雲端服務與電商"
+  },
+  {
+    "stock_id": "7721",
+    "stock_name": "微程式",
+    "industry_category": "數位雲端",
+    "sector": "數位雲端",
+    "sub_sector": "雲端服務與電商"
+  },
+  {
+    "stock_id": "7722",
+    "stock_name": "LINEPAY",
+    "industry_category": "數位雲端",
+    "sector": "數位雲端",
+    "sub_sector": "雲端服務與電商"
+  },
+  {
+    "stock_id": "7765",
+    "stock_name": "中華資安",
+    "industry_category": "數位雲端",
+    "sector": "數位雲端",
+    "sub_sector": "雲端服務與電商"
+  },
+  {
+    "stock_id": "2941",
+    "stock_name": "米斯特",
+    "industry_category": "居家生活類",
+    "sector": "居家生活類",
+    "sub_sector": "居家生活類相關產業鏈"
+  },
+  {
+    "stock_id": "2948",
+    "stock_name": "寶陞",
+    "industry_category": "居家生活類",
+    "sector": "居家生活類",
+    "sub_sector": "居家生活類相關產業鏈"
+  },
+  {
+    "stock_id": "6968",
+    "stock_name": "萬達寵物",
+    "industry_category": "居家生活類",
+    "sector": "居家生活類",
+    "sub_sector": "居家生活類相關產業鏈"
+  },
+  {
+    "stock_id": "7782",
+    "stock_name": "光速火箭",
+    "industry_category": "居家生活類",
+    "sector": "居家生活類",
+    "sub_sector": "居家生活類相關產業鏈"
+  },
+  {
+    "stock_id": "7794",
+    "stock_name": "宏碁智新",
+    "industry_category": "居家生活類",
+    "sector": "居家生活類",
+    "sub_sector": "居家生活類相關產業鏈"
+  },
+  {
+    "stock_id": "1802",
+    "stock_name": "台玻",
+    "industry_category": "玻璃陶瓷",
+    "sector": "玻璃陶瓷",
+    "sub_sector": "玻璃陶瓷相關產業鏈"
+  },
+  {
+    "stock_id": "1806",
+    "stock_name": "冠軍",
+    "industry_category": "玻璃陶瓷",
+    "sector": "玻璃陶瓷",
+    "sub_sector": "玻璃陶瓷相關產業鏈"
+  },
+  {
+    "stock_id": "1809",
+    "stock_name": "中釉",
+    "industry_category": "玻璃陶瓷",
+    "sector": "玻璃陶瓷",
+    "sub_sector": "玻璃陶瓷相關產業鏈"
+  },
+  {
+    "stock_id": "1810",
+    "stock_name": "和成",
+    "industry_category": "玻璃陶瓷",
+    "sector": "玻璃陶瓷",
+    "sub_sector": "玻璃陶瓷相關產業鏈"
+  },
+  {
+    "stock_id": "1817",
+    "stock_name": "凱撒衛",
+    "industry_category": "玻璃陶瓷",
+    "sector": "玻璃陶瓷",
+    "sub_sector": "玻璃陶瓷相關產業鏈"
+  },
+  {
+    "stock_id": "1240",
+    "stock_name": "茂生農經",
+    "industry_category": "農業科技業",
+    "sector": "農業科技業",
+    "sub_sector": "農業科技業相關產業鏈"
+  },
+  {
+    "stock_id": "4171",
+    "stock_name": "瑞基",
+    "industry_category": "農業科技業",
+    "sector": "農業科技業",
+    "sub_sector": "農業科技業相關產業鏈"
+  },
+  {
+    "stock_id": "6508",
+    "stock_name": "惠光",
+    "industry_category": "農業科技業",
+    "sector": "農業科技業",
+    "sub_sector": "農業科技業相關產業鏈"
+  },
+  {
+    "stock_id": "6578",
+    "stock_name": "達邦蛋白",
+    "industry_category": "農業科技業",
+    "sector": "農業科技業",
+    "sub_sector": "農業科技業相關產業鏈"
+  },
+  {
+    "stock_id": "2762",
+    "stock_name": "世界健身-KY",
+    "industry_category": "運動休閒",
+    "sector": "運動休閒",
+    "sub_sector": "運動器材與自行車"
+  },
+  {
+    "stock_id": "6890",
+    "stock_name": "來億-KY",
+    "industry_category": "運動休閒",
+    "sector": "運動休閒",
+    "sub_sector": "運動器材與自行車"
+  },
+  {
+    "stock_id": "6965",
+    "stock_name": "中傑-KY",
+    "industry_category": "運動休閒",
+    "sector": "運動休閒",
+    "sub_sector": "運動器材與自行車"
+  },
+  {
+    "stock_id": "7811",
+    "stock_name": "民盛",
+    "industry_category": "運動休閒類",
+    "sector": "運動休閒類",
+    "sub_sector": "運動休閒類相關產業鏈"
+  },
+  {
+    "stock_id": "2362",
+    "stock_name": "藍天",
+    "industry_category": "電子工業",
+    "sector": "電子代工與週邊",
+    "sub_sector": "電子零組件與系統"
+  },
+  {
+    "stock_id": "2364",
+    "stock_name": "倫飛",
+    "industry_category": "電子工業",
+    "sector": "電子代工與週邊",
+    "sub_sector": "電子零組件與系統"
+  },
+  {
+    "stock_id": "2365",
+    "stock_name": "昆盈",
+    "industry_category": "電子工業",
+    "sector": "電子代工與週邊",
+    "sub_sector": "電子零組件與系統"
+  }
+]

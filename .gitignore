@@ -1,22 +1,49 @@
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-venv/
-.env
+# TWFinAgents Git Ignore
+# Ignore sensitive agent memory (Session data)
+agents/*/memory/
 
-# OpenClaw / Log
-.openclaw/
-*.log
-sessions/
-memo/
-**/memory/*.json
-reports/
+# Ignore sensitive agent evelution memory
+agents/*/Evolution.md
+
+# Node modules
+node_modules/
+dist/
+
+# Environment
+.env
+.env.local
+config.json
+config.gemini.json
 
 # IDE
 .vscode/
 .idea/
+.spec-workflow/
+.agent/
 
 # OS
-.DS_Store
 Thumbs.db
+.DS_Store
+
+# VS Code Workspace
+*.code-workspace
+
+# Skill Reports
+reports/
+
+# Scratch Scripts
+scratch/
+explore/
+genesis/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Database Files
+*.db
+*.sqlite3
+*.sqlite
+
