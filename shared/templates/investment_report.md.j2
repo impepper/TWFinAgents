@@ -1,10 +1,9 @@
-# 投資分析報告 - {{ session.metadata.company_name }}（{{ session.metadata.ticker }}）
-
-> **報告日期**: {{ session.metadata.timestamp.split('T')[0] }}  
-> **最新股價**: {{ session.metadata.current_price }}（根據 {{ session.metadata.price_date }} 收盤價格）  
-> **決策狀態**: {{ session.tier3_synthesis.risk_manager.status }}  
-> **投資評分**: {{ session.tier3_synthesis.trader.investment_score }} / 100  
-> **建議持有**: {{ session.tier3_synthesis.trader.holding_period }}
+# 投資策略報告：{{ session.metadata.company_name }} ({{ session.metadata.ticker }})
+報告日期: {{ session.metadata.timestamp.split('T')[0] }}  
+當前股價: {{ session.metadata.current_price }} 元 (截至 {{ session.metadata.price_date }} 收盤)  
+決策狀態: {{ session.tier3_synthesis.risk_manager.status }}  
+投資評分: {{ session.tier3_synthesis.trader.investment_score }} / 100  
+建議持有: {{ session.tier3_synthesis.trader.holding_period }}  
 
 ---
 
@@ -68,5 +67,5 @@
 **風控建議**:
 {{ session.tier3_synthesis.risk_manager.mitigation_advice }}
 
----
-*本報告由 TWFinAgents 自動生成，僅供參考，投資有風險，入市需謹慎。*  
+**[系統簽章]**: TWFinAgents Multi-Agent Protocol Executed.  
+**[風險聲明]**: 本報告由 AI 智能多動能分析模型生成，包含市場耳語與前瞻模型預測。高動能熱門股具備高度波動風險，請投資人嚴守 {{ session.tier3_synthesis.trader.stop_loss }} 元之無條件停損紀律。  

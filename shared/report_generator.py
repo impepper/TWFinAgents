@@ -190,7 +190,9 @@ class ReportGenerator:
             "報告製作日期": created_date
         }
         
-        curr_row = ws.max_row + 1
+        curr_row = 2
+        while ws.cell(row=curr_row, column=1).value is not None:
+            curr_row += 1
         ws.row_dimensions[curr_row].height = 45
         
         font_body = Font(name="微軟正黑體", size=10)
